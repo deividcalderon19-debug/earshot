@@ -1,0 +1,3448 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationInFrames": 3155,
+ "duration": 105.167,
+ "scenes": [
+  {
+   "id": "s01",
+   "name": "Las ciudades que perdieron su color",
+   "start": 0.0,
+   "end": 11.6,
+   "voiceStart": 0.8,
+   "voiceEnd": 11.267,
+   "from": 0,
+   "durationInFrames": 348,
+   "onScreen": [
+    "MESOAMÉRICA ERA",
+    "UN MUNDO DE COLOR"
+   ],
+   "words": [
+    {
+     "word": "Cuando",
+     "start": 0.893,
+     "end": 1.1
+    },
+    {
+     "word": "pensamos",
+     "start": 1.111,
+     "end": 1.513
+    },
+    {
+     "word": "en",
+     "start": 1.524,
+     "end": 1.578
+    },
+    {
+     "word": "las",
+     "start": 1.589,
+     "end": 1.73
+    },
+    {
+     "word": "antiguas",
+     "start": 1.741,
+     "end": 2.1
+    },
+    {
+     "word": "ciudades",
+     "start": 2.111,
+     "end": 2.48
+    },
+    {
+     "word": "de",
+     "start": 2.491,
+     "end": 2.556
+    },
+    {
+     "word": "Mesoamérica,",
+     "start": 2.567,
+     "end": 3.176
+    },
+    {
+     "word": "solemos",
+     "start": 3.459,
+     "end": 3.85
+    },
+    {
+     "word": "imaginar",
+     "start": 3.861,
+     "end": 4.328
+    },
+    {
+     "word": "grandes",
+     "start": 4.339,
+     "end": 4.665
+    },
+    {
+     "word": "construcciones",
+     "start": 4.676,
+     "end": 5.339
+    },
+    {
+     "word": "de",
+     "start": 5.35,
+     "end": 5.437
+    },
+    {
+     "word": "piedra.",
+     "start": 5.448,
+     "end": 5.828
+    },
+    {
+     "word": "Sin",
+     "start": 6.583,
+     "end": 6.735
+    },
+    {
+     "word": "embargo,",
+     "start": 6.746,
+     "end": 7.115
+    },
+    {
+     "word": "muchas",
+     "start": 7.409,
+     "end": 7.67
+    },
+    {
+     "word": "de",
+     "start": 7.68,
+     "end": 7.822
+    },
+    {
+     "word": "ellas",
+     "start": 7.833,
+     "end": 8.061
+    },
+    {
+     "word": "estuvieron",
+     "start": 8.072,
+     "end": 8.452
+    },
+    {
+     "word": "cubiertas",
+     "start": 8.463,
+     "end": 8.887
+    },
+    {
+     "word": "de",
+     "start": 8.898,
+     "end": 8.974
+    },
+    {
+     "word": "colores",
+     "start": 8.985,
+     "end": 9.333
+    },
+    {
+     "word": "que",
+     "start": 9.343,
+     "end": 9.441
+    },
+    {
+     "word": "transformaban",
+     "start": 9.452,
+     "end": 10.05
+    },
+    {
+     "word": "por",
+     "start": 10.061,
+     "end": 10.191
+    },
+    {
+     "word": "completo",
+     "start": 10.202,
+     "end": 10.593
+    },
+    {
+     "word": "su",
+     "start": 10.604,
+     "end": 10.691
+    },
+    {
+     "word": "apariencia.",
+     "start": 10.702,
+     "end": 11.267
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "name": "El lenguaje de los muros",
+   "start": 11.6,
+   "end": 22.933333333333334,
+   "voiceStart": 11.9,
+   "voiceEnd": 22.628,
+   "from": 348,
+   "durationInFrames": 340,
+   "onScreen": [
+    "La pintura",
+    "como lenguaje"
+   ],
+   "words": [
+    {
+     "word": "La",
+     "start": 11.993,
+     "end": 12.113
+    },
+    {
+     "word": "pintura",
+     "start": 12.124,
+     "end": 12.45
+    },
+    {
+     "word": "mural",
+     "start": 12.461,
+     "end": 12.787
+    },
+    {
+     "word": "fue",
+     "start": 12.798,
+     "end": 13.004
+    },
+    {
+     "word": "un",
+     "start": 13.015,
+     "end": 13.167
+    },
+    {
+     "word": "medio",
+     "start": 13.178,
+     "end": 13.461
+    },
+    {
+     "word": "de",
+     "start": 13.472,
+     "end": 13.559
+    },
+    {
+     "word": "comunicación.",
+     "start": 13.57,
+     "end": 14.254
+    },
+    {
+     "word": "En",
+     "start": 14.998,
+     "end": 15.139
+    },
+    {
+     "word": "templos,",
+     "start": 15.15,
+     "end": 15.574
+    },
+    {
+     "word": "palacios",
+     "start": 15.802,
+     "end": 16.291
+    },
+    {
+     "word": "y",
+     "start": 16.302,
+     "end": 16.356
+    },
+    {
+     "word": "recintos",
+     "start": 16.367,
+     "end": 16.759
+    },
+    {
+     "word": "funerarios,",
+     "start": 16.77,
+     "end": 17.367
+    },
+    {
+     "word": "los",
+     "start": 17.617,
+     "end": 17.737
+    },
+    {
+     "word": "artistas",
+     "start": 17.748,
+     "end": 18.161
+    },
+    {
+     "word": "representaron",
+     "start": 18.172,
+     "end": 18.737
+    },
+    {
+     "word": "acontecimientos",
+     "start": 18.748,
+     "end": 19.487
+    },
+    {
+     "word": "históricos,",
+     "start": 19.498,
+     "end": 20.041
+    },
+    {
+     "word": "ceremonias",
+     "start": 20.335,
+     "end": 20.824
+    },
+    {
+     "word": "religiosas",
+     "start": 20.835,
+     "end": 21.422
+    },
+    {
+     "word": "y",
+     "start": 21.433,
+     "end": 21.476
+    },
+    {
+     "word": "seres",
+     "start": 21.487,
+     "end": 21.737
+    },
+    {
+     "word": "sobrenaturales.",
+     "start": 21.748,
+     "end": 22.628
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "name": "Las técnicas de los pintores",
+   "start": 22.933333333333334,
+   "end": 33.1,
+   "voiceStart": 23.233333333333334,
+   "voiceEnd": 32.788,
+   "from": 688,
+   "durationInFrames": 305,
+   "onScreen": [
+    "Cal · Pigmentos · Fresco"
+   ],
+   "words": [
+    {
+     "word": "Los",
+     "start": 23.327,
+     "end": 23.49
+    },
+    {
+     "word": "artistas",
+     "start": 23.501,
+     "end": 23.925
+    },
+    {
+     "word": "utilizaron",
+     "start": 23.935,
+     "end": 24.457
+    },
+    {
+     "word": "materiales",
+     "start": 24.468,
+     "end": 25.001
+    },
+    {
+     "word": "como",
+     "start": 25.012,
+     "end": 25.207
+    },
+    {
+     "word": "la",
+     "start": 25.218,
+     "end": 25.327
+    },
+    {
+     "word": "cal",
+     "start": 25.338,
+     "end": 25.533
+    },
+    {
+     "word": "y",
+     "start": 25.544,
+     "end": 25.599
+    },
+    {
+     "word": "diversos",
+     "start": 25.609,
+     "end": 26.077
+    },
+    {
+     "word": "pigmentos",
+     "start": 26.088,
+     "end": 26.555
+    },
+    {
+     "word": "minerales.",
+     "start": 26.566,
+     "end": 27.218
+    },
+    {
+     "word": "En",
+     "start": 27.972,
+     "end": 28.07
+    },
+    {
+     "word": "Teotihuacán",
+     "start": 28.081,
+     "end": 28.57
+    },
+    {
+     "word": "perfeccionaron",
+     "start": 28.581,
+     "end": 29.244
+    },
+    {
+     "word": "técnicas",
+     "start": 29.255,
+     "end": 29.657
+    },
+    {
+     "word": "de",
+     "start": 29.668,
+     "end": 29.744
+    },
+    {
+     "word": "pintura",
+     "start": 29.755,
+     "end": 30.092
+    },
+    {
+     "word": "al",
+     "start": 30.103,
+     "end": 30.19
+    },
+    {
+     "word": "fresco",
+     "start": 30.201,
+     "end": 30.516
+    },
+    {
+     "word": "y",
+     "start": 30.527,
+     "end": 30.559
+    },
+    {
+     "word": "pulimento",
+     "start": 30.57,
+     "end": 31.07
+    },
+    {
+     "word": "que",
+     "start": 31.081,
+     "end": 31.179
+    },
+    {
+     "word": "daban",
+     "start": 31.19,
+     "end": 31.407
+    },
+    {
+     "word": "luminosidad",
+     "start": 31.418,
+     "end": 32.016
+    },
+    {
+     "word": "a",
+     "start": 32.027,
+     "end": 32.059
+    },
+    {
+     "word": "sus",
+     "start": 32.07,
+     "end": 32.233
+    },
+    {
+     "word": "murales.",
+     "start": 32.244,
+     "end": 32.788
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "name": "Teotihuacán",
+   "start": 33.1,
+   "end": 42.3,
+   "voiceStart": 33.4,
+   "voiceEnd": 41.983,
+   "from": 993,
+   "durationInFrames": 276,
+   "onScreen": [
+    "TEOTIHUACÁN",
+    "El lenguaje de lo sobrenatural"
+   ],
+   "words": [
+    {
+     "word": "En",
+     "start": 33.493,
+     "end": 33.613
+    },
+    {
+     "word": "Teotihuacán,",
+     "start": 33.624,
+     "end": 34.178
+    },
+    {
+     "word": "los",
+     "start": 34.472,
+     "end": 34.602
+    },
+    {
+     "word": "muros",
+     "start": 34.613,
+     "end": 34.852
+    },
+    {
+     "word": "de",
+     "start": 34.863,
+     "end": 34.928
+    },
+    {
+     "word": "conjuntos",
+     "start": 34.939,
+     "end": 35.439
+    },
+    {
+     "word": "como",
+     "start": 35.45,
+     "end": 35.624
+    },
+    {
+     "word": "Tetitla,",
+     "start": 35.635,
+     "end": 36.048
+    },
+    {
+     "word": "Tepantitla",
+     "start": 36.341,
+     "end": 36.874
+    },
+    {
+     "word": "y",
+     "start": 36.885,
+     "end": 36.961
+    },
+    {
+     "word": "Atetelco",
+     "start": 36.972,
+     "end": 37.428
+    },
+    {
+     "word": "fueron",
+     "start": 37.439,
+     "end": 37.678
+    },
+    {
+     "word": "decorados",
+     "start": 37.689,
+     "end": 38.135
+    },
+    {
+     "word": "con",
+     "start": 38.146,
+     "end": 38.265
+    },
+    {
+     "word": "felinos,",
+     "start": 38.276,
+     "end": 38.754
+    },
+    {
+     "word": "personajes",
+     "start": 38.907,
+     "end": 39.428
+    },
+    {
+     "word": "rituales",
+     "start": 39.439,
+     "end": 39.896
+    },
+    {
+     "word": "y",
+     "start": 39.907,
+     "end": 39.95
+    },
+    {
+     "word": "seres",
+     "start": 39.961,
+     "end": 40.222
+    },
+    {
+     "word": "vinculados",
+     "start": 40.233,
+     "end": 40.798
+    },
+    {
+     "word": "con",
+     "start": 40.809,
+     "end": 40.939
+    },
+    {
+     "word": "el",
+     "start": 40.95,
+     "end": 41.059
+    },
+    {
+     "word": "mundo",
+     "start": 41.07,
+     "end": 41.309
+    },
+    {
+     "word": "sobrenatural.",
+     "start": 41.32,
+     "end": 41.983
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "name": "Cacaxtla",
+   "start": 42.3,
+   "end": 52.03333333333333,
+   "voiceStart": 42.599999999999994,
+   "voiceEnd": 51.715,
+   "from": 1269,
+   "durationInFrames": 292,
+   "onScreen": [
+    "CACAXTLA",
+    "Guerra y simbolismo"
+   ],
+   "words": [
+    {
+     "word": "En",
+     "start": 42.693,
+     "end": 42.813
+    },
+    {
+     "word": "Cacaxtla,",
+     "start": 42.824,
+     "end": 43.27
+    },
+    {
+     "word": "las",
+     "start": 43.552,
+     "end": 43.661
+    },
+    {
+     "word": "pinturas",
+     "start": 43.672,
+     "end": 44.02
+    },
+    {
+     "word": "muestran",
+     "start": 44.03,
+     "end": 44.346
+    },
+    {
+     "word": "enfrentamientos",
+     "start": 44.357,
+     "end": 44.954
+    },
+    {
+     "word": "guerreros",
+     "start": 44.965,
+     "end": 45.356
+    },
+    {
+     "word": "y",
+     "start": 45.367,
+     "end": 45.4
+    },
+    {
+     "word": "personajes",
+     "start": 45.411,
+     "end": 45.965
+    },
+    {
+     "word": "asociados",
+     "start": 45.976,
+     "end": 46.487
+    },
+    {
+     "word": "con",
+     "start": 46.498,
+     "end": 46.661
+    },
+    {
+     "word": "aves",
+     "start": 46.672,
+     "end": 46.922
+    },
+    {
+     "word": "y",
+     "start": 46.933,
+     "end": 46.965
+    },
+    {
+     "word": "jaguares,",
+     "start": 46.976,
+     "end": 47.465
+    },
+    {
+     "word": "en",
+     "start": 47.65,
+     "end": 47.748
+    },
+    {
+     "word": "composiciones",
+     "start": 47.759,
+     "end": 48.324
+    },
+    {
+     "word": "que",
+     "start": 48.335,
+     "end": 48.433
+    },
+    {
+     "word": "presentan",
+     "start": 48.443,
+     "end": 48.813
+    },
+    {
+     "word": "afinidades",
+     "start": 48.824,
+     "end": 49.389
+    },
+    {
+     "word": "con",
+     "start": 49.4,
+     "end": 49.552
+    },
+    {
+     "word": "otras",
+     "start": 49.563,
+     "end": 49.791
+    },
+    {
+     "word": "tradiciones",
+     "start": 49.802,
+     "end": 50.302
+    },
+    {
+     "word": "pictóricas",
+     "start": 50.313,
+     "end": 50.835
+    },
+    {
+     "word": "mesoamericanas.",
+     "start": 50.846,
+     "end": 51.715
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "name": "Monte Albán",
+   "start": 52.03333333333333,
+   "end": 62.7,
+   "voiceStart": 52.33333333333333,
+   "voiceEnd": 62.377,
+   "from": 1561,
+   "durationInFrames": 320,
+   "onScreen": [
+    "MONTE ALBÁN",
+    "El mundo funerario"
+   ],
+   "words": [
+    {
+     "word": "Entre",
+     "start": 52.427,
+     "end": 52.644
+    },
+    {
+     "word": "los",
+     "start": 52.655,
+     "end": 52.753
+    },
+    {
+     "word": "zapotecos,",
+     "start": 52.764,
+     "end": 53.34
+    },
+    {
+     "word": "la",
+     "start": 53.622,
+     "end": 53.688
+    },
+    {
+     "word": "pintura",
+     "start": 53.699,
+     "end": 54.003
+    },
+    {
+     "word": "mural",
+     "start": 54.014,
+     "end": 54.307
+    },
+    {
+     "word": "estuvo",
+     "start": 54.318,
+     "end": 54.601
+    },
+    {
+     "word": "estrechamente",
+     "start": 54.612,
+     "end": 55.231
+    },
+    {
+     "word": "relacionada",
+     "start": 55.242,
+     "end": 55.84
+    },
+    {
+     "word": "con",
+     "start": 55.851,
+     "end": 55.992
+    },
+    {
+     "word": "el",
+     "start": 56.003,
+     "end": 56.112
+    },
+    {
+     "word": "mundo",
+     "start": 56.122,
+     "end": 56.383
+    },
+    {
+     "word": "funerario.",
+     "start": 56.394,
+     "end": 56.959
+    },
+    {
+     "word": "Las",
+     "start": 57.714,
+     "end": 57.866
+    },
+    {
+     "word": "tumbas",
+     "start": 57.877,
+     "end": 58.105
+    },
+    {
+     "word": "de",
+     "start": 58.116,
+     "end": 58.17
+    },
+    {
+     "word": "Monte",
+     "start": 58.181,
+     "end": 58.409
+    },
+    {
+     "word": "Albán",
+     "start": 58.42,
+     "end": 58.681
+    },
+    {
+     "word": "conservaron",
+     "start": 58.692,
+     "end": 59.181
+    },
+    {
+     "word": "imágenes",
+     "start": 59.192,
+     "end": 59.714
+    },
+    {
+     "word": "y",
+     "start": 59.725,
+     "end": 59.768
+    },
+    {
+     "word": "glifos",
+     "start": 59.779,
+     "end": 60.116
+    },
+    {
+     "word": "asociados",
+     "start": 60.127,
+     "end": 60.649
+    },
+    {
+     "word": "con",
+     "start": 60.659,
+     "end": 60.79
+    },
+    {
+     "word": "sus",
+     "start": 60.801,
+     "end": 60.953
+    },
+    {
+     "word": "ocupantes",
+     "start": 60.964,
+     "end": 61.496
+    },
+    {
+     "word": "y",
+     "start": 61.507,
+     "end": 61.551
+    },
+    {
+     "word": "sus",
+     "start": 61.562,
+     "end": 61.714
+    },
+    {
+     "word": "creencias.",
+     "start": 61.725,
+     "end": 62.377
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "name": "El Tajín",
+   "start": 62.7,
+   "end": 72.93333333333334,
+   "voiceStart": 63.0,
+   "voiceEnd": 72.615,
+   "from": 1881,
+   "durationInFrames": 307,
+   "onScreen": [
+    "EL TAJÍN",
+    "Color y geometría"
+   ],
+   "words": [
+    {
+     "word": "En",
+     "start": 63.093,
+     "end": 63.191
+    },
+    {
+     "word": "la",
+     "start": 63.202,
+     "end": 63.267
+    },
+    {
+     "word": "costa",
+     "start": 63.278,
+     "end": 63.561
+    },
+    {
+     "word": "del",
+     "start": 63.572,
+     "end": 63.713
+    },
+    {
+     "word": "Golfo,",
+     "start": 63.724,
+     "end": 63.996
+    },
+    {
+     "word": "los",
+     "start": 64.289,
+     "end": 64.387
+    },
+    {
+     "word": "pintores",
+     "start": 64.398,
+     "end": 64.724
+    },
+    {
+     "word": "de",
+     "start": 64.735,
+     "end": 64.8
+    },
+    {
+     "word": "El",
+     "start": 64.811,
+     "end": 64.898
+    },
+    {
+     "word": "Tajín",
+     "start": 64.909,
+     "end": 65.235
+    },
+    {
+     "word": "decoraron",
+     "start": 65.246,
+     "end": 65.637
+    },
+    {
+     "word": "sus",
+     "start": 65.648,
+     "end": 65.811
+    },
+    {
+     "word": "edificios",
+     "start": 65.822,
+     "end": 66.333
+    },
+    {
+     "word": "con",
+     "start": 66.343,
+     "end": 66.517
+    },
+    {
+     "word": "tonos",
+     "start": 66.528,
+     "end": 66.778
+    },
+    {
+     "word": "rojos,",
+     "start": 66.789,
+     "end": 67.202
+    },
+    {
+     "word": "azules,",
+     "start": 67.333,
+     "end": 67.844
+    },
+    {
+     "word": "verdes",
+     "start": 68.083,
+     "end": 68.452
+    },
+    {
+     "word": "y",
+     "start": 68.463,
+     "end": 68.485
+    },
+    {
+     "word": "amarillos,",
+     "start": 68.496,
+     "end": 69.05
+    },
+    {
+     "word": "acompañados",
+     "start": 69.278,
+     "end": 69.854
+    },
+    {
+     "word": "de",
+     "start": 69.865,
+     "end": 69.941
+    },
+    {
+     "word": "complejos",
+     "start": 69.952,
+     "end": 70.409
+    },
+    {
+     "word": "diseños",
+     "start": 70.42,
+     "end": 70.833
+    },
+    {
+     "word": "de",
+     "start": 70.843,
+     "end": 70.909
+    },
+    {
+     "word": "líneas",
+     "start": 70.92,
+     "end": 71.224
+    },
+    {
+     "word": "entrelazadas",
+     "start": 71.235,
+     "end": 71.909
+    },
+    {
+     "word": "y",
+     "start": 71.92,
+     "end": 71.952
+    },
+    {
+     "word": "espirales.",
+     "start": 71.963,
+     "end": 72.615
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "name": "Bonampak",
+   "start": 72.93333333333334,
+   "end": 84.8,
+   "voiceStart": 73.23333333333333,
+   "voiceEnd": 84.483,
+   "from": 2188,
+   "durationInFrames": 356,
+   "onScreen": [
+    "BONAMPAK",
+    "La historia pintada"
+   ],
+   "words": [
+    {
+     "word": "En",
+     "start": 73.327,
+     "end": 73.446
+    },
+    {
+     "word": "Bonampak,",
+     "start": 73.457,
+     "end": 73.935
+    },
+    {
+     "word": "los",
+     "start": 74.229,
+     "end": 74.338
+    },
+    {
+     "word": "artistas",
+     "start": 74.349,
+     "end": 74.751
+    },
+    {
+     "word": "mayas",
+     "start": 74.762,
+     "end": 75.055
+    },
+    {
+     "word": "representaron",
+     "start": 75.066,
+     "end": 75.609
+    },
+    {
+     "word": "escenas",
+     "start": 75.62,
+     "end": 75.99
+    },
+    {
+     "word": "de",
+     "start": 76.001,
+     "end": 76.055
+    },
+    {
+     "word": "la",
+     "start": 76.066,
+     "end": 76.153
+    },
+    {
+     "word": "vida",
+     "start": 76.164,
+     "end": 76.381
+    },
+    {
+     "word": "cortesana,",
+     "start": 76.392,
+     "end": 76.935
+    },
+    {
+     "word": "ceremonias,",
+     "start": 77.175,
+     "end": 77.772
+    },
+    {
+     "word": "batallas",
+     "start": 77.968,
+     "end": 78.49
+    },
+    {
+     "word": "y",
+     "start": 78.501,
+     "end": 78.566
+    },
+    {
+     "word": "rituales.",
+     "start": 78.577,
+     "end": 79.164
+    },
+    {
+     "word": "Sus",
+     "start": 79.907,
+     "end": 80.103
+    },
+    {
+     "word": "pinturas",
+     "start": 80.114,
+     "end": 80.472
+    },
+    {
+     "word": "permiten",
+     "start": 80.483,
+     "end": 80.831
+    },
+    {
+     "word": "conocer",
+     "start": 80.842,
+     "end": 81.157
+    },
+    {
+     "word": "aspectos",
+     "start": 81.168,
+     "end": 81.581
+    },
+    {
+     "word": "de",
+     "start": 81.592,
+     "end": 81.657
+    },
+    {
+     "word": "la",
+     "start": 81.668,
+     "end": 81.744
+    },
+    {
+     "word": "organización",
+     "start": 81.755,
+     "end": 82.32
+    },
+    {
+     "word": "política",
+     "start": 82.331,
+     "end": 82.766
+    },
+    {
+     "word": "y",
+     "start": 82.777,
+     "end": 82.82
+    },
+    {
+     "word": "social",
+     "start": 82.831,
+     "end": 83.201
+    },
+    {
+     "word": "del",
+     "start": 83.212,
+     "end": 83.342
+    },
+    {
+     "word": "mundo",
+     "start": 83.353,
+     "end": 83.657
+    },
+    {
+     "word": "maya",
+     "start": 83.668,
+     "end": 83.972
+    },
+    {
+     "word": "clásico.",
+     "start": 83.983,
+     "end": 84.483
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "name": "Los murales mayas del Posclásico",
+   "start": 84.8,
+   "end": 92.6,
+   "voiceStart": 85.1,
+   "voiceEnd": 92.28,
+   "from": 2544,
+   "durationInFrames": 234,
+   "onScreen": [
+    "TULUM",
+    "La continuidad de una tradición"
+   ],
+   "words": [
+    {
+     "word": "En",
+     "start": 85.193,
+     "end": 85.324
+    },
+    {
+     "word": "sitios",
+     "start": 85.335,
+     "end": 85.617
+    },
+    {
+     "word": "como",
+     "start": 85.628,
+     "end": 85.813
+    },
+    {
+     "word": "Tulum,",
+     "start": 85.824,
+     "end": 86.117
+    },
+    {
+     "word": "la",
+     "start": 86.422,
+     "end": 86.487
+    },
+    {
+     "word": "pintura",
+     "start": 86.498,
+     "end": 86.835
+    },
+    {
+     "word": "continuó",
+     "start": 86.846,
+     "end": 87.226
+    },
+    {
+     "word": "expresando",
+     "start": 87.237,
+     "end": 87.726
+    },
+    {
+     "word": "conceptos",
+     "start": 87.737,
+     "end": 88.215
+    },
+    {
+     "word": "relacionados",
+     "start": 88.226,
+     "end": 88.802
+    },
+    {
+     "word": "con",
+     "start": 88.813,
+     "end": 88.943
+    },
+    {
+     "word": "la",
+     "start": 88.954,
+     "end": 89.02
+    },
+    {
+     "word": "agricultura,",
+     "start": 89.03,
+     "end": 89.563
+    },
+    {
+     "word": "la",
+     "start": 89.791,
+     "end": 89.856
+    },
+    {
+     "word": "fertilidad",
+     "start": 89.867,
+     "end": 90.433
+    },
+    {
+     "word": "y",
+     "start": 90.443,
+     "end": 90.487
+    },
+    {
+     "word": "la",
+     "start": 90.498,
+     "end": 90.596
+    },
+    {
+     "word": "cosmovisión",
+     "start": 90.607,
+     "end": 91.204
+    },
+    {
+     "word": "de",
+     "start": 91.215,
+     "end": 91.27
+    },
+    {
+     "word": "los",
+     "start": 91.28,
+     "end": 91.443
+    },
+    {
+     "word": "pueblos",
+     "start": 91.454,
+     "end": 91.78
+    },
+    {
+     "word": "mayas.",
+     "start": 91.791,
+     "end": 92.28
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "name": "Cierre",
+   "start": 92.6,
+   "end": 100.56666666666666,
+   "voiceStart": 92.89999999999999,
+   "voiceEnd": 99.874,
+   "from": 2778,
+   "durationInFrames": 239,
+   "onScreen": [
+    "LOS MUROS TAMBIÉN",
+    "CUENTAN LA HISTORIA"
+   ],
+   "words": [
+    {
+     "word": "Estos",
+     "start": 92.993,
+     "end": 93.254
+    },
+    {
+     "word": "murales",
+     "start": 93.265,
+     "end": 93.624
+    },
+    {
+     "word": "son",
+     "start": 93.635,
+     "end": 93.787
+    },
+    {
+     "word": "documentos",
+     "start": 93.798,
+     "end": 94.276
+    },
+    {
+     "word": "históricos",
+     "start": 94.287,
+     "end": 94.776
+    },
+    {
+     "word": "que",
+     "start": 94.787,
+     "end": 94.874
+    },
+    {
+     "word": "nos",
+     "start": 94.885,
+     "end": 95.026
+    },
+    {
+     "word": "permiten",
+     "start": 95.037,
+     "end": 95.385
+    },
+    {
+     "word": "acercarnos",
+     "start": 95.396,
+     "end": 95.939
+    },
+    {
+     "word": "a",
+     "start": 95.95,
+     "end": 95.983
+    },
+    {
+     "word": "la",
+     "start": 95.993,
+     "end": 96.07
+    },
+    {
+     "word": "manera",
+     "start": 96.08,
+     "end": 96.396
+    },
+    {
+     "word": "en",
+     "start": 96.407,
+     "end": 96.472
+    },
+    {
+     "word": "que",
+     "start": 96.483,
+     "end": 96.559
+    },
+    {
+     "word": "los",
+     "start": 96.57,
+     "end": 96.722
+    },
+    {
+     "word": "antiguos",
+     "start": 96.733,
+     "end": 97.135
+    },
+    {
+     "word": "pueblos",
+     "start": 97.146,
+     "end": 97.428
+    },
+    {
+     "word": "mesoamericanos",
+     "start": 97.439,
+     "end": 98.135
+    },
+    {
+     "word": "comprendían",
+     "start": 98.146,
+     "end": 98.7
+    },
+    {
+     "word": "y",
+     "start": 98.711,
+     "end": 98.765
+    },
+    {
+     "word": "representaban",
+     "start": 98.776,
+     "end": 99.428
+    },
+    {
+     "word": "su",
+     "start": 99.439,
+     "end": 99.548
+    },
+    {
+     "word": "mundo.",
+     "start": 99.559,
+     "end": 99.874
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "name": "Identidad Chronax y referencia",
+   "start": 100.56666666666666,
+   "end": 105.16666666666666,
+   "from": 3017,
+   "durationInFrames": 138,
+   "onScreen": [],
+   "words": []
+  }
+ ],
+ "subtitles": [
+  {
+   "start": 0.893,
+   "end": 3.419,
+   "lines": [
+    "Cuando pensamos en las antiguas",
+    "ciudades de Mesoamérica,"
+   ],
+   "words": [
+    {
+     "w": "Cuando",
+     "s": 0.893,
+     "e": 1.1,
+     "hl": false
+    },
+    {
+     "w": "pensamos",
+     "s": 1.111,
+     "e": 1.513,
+     "hl": false
+    },
+    {
+     "w": "en",
+     "s": 1.524,
+     "e": 1.578,
+     "hl": false
+    },
+    {
+     "w": "las",
+     "s": 1.589,
+     "e": 1.73,
+     "hl": false
+    },
+    {
+     "w": "antiguas",
+     "s": 1.741,
+     "e": 2.1,
+     "hl": false
+    },
+    {
+     "w": "ciudades",
+     "s": 2.111,
+     "e": 2.48,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "s": 2.491,
+     "e": 2.556,
+     "hl": false
+    },
+    {
+     "w": "Mesoamérica,",
+     "s": 2.567,
+     "e": 3.176,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 3.459,
+   "end": 6.428,
+   "lines": [
+    "solemos imaginar grandes",
+    "construcciones de piedra."
+   ],
+   "words": [
+    {
+     "w": "solemos",
+     "s": 3.459,
+     "e": 3.85,
+     "hl": false
+    },
+    {
+     "w": "imaginar",
+     "s": 3.861,
+     "e": 4.328,
+     "hl": false
+    },
+    {
+     "w": "grandes",
+     "s": 4.339,
+     "e": 4.665,
+     "hl": false
+    },
+    {
+     "w": "construcciones",
+     "s": 4.676,
+     "e": 5.339,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "s": 5.35,
+     "e": 5.437,
+     "hl": false
+    },
+    {
+     "w": "piedra.",
+     "s": 5.448,
+     "e": 5.828,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 6.583,
+   "end": 8.858,
+   "lines": [
+    "Sin embargo, muchas de ellas",
+    "estuvieron cubiertas"
+   ],
+   "words": [
+    {
+     "w": "Sin",
+     "s": 6.583,
+     "e": 6.735,
+     "hl": false
+    },
+    {
+     "w": "embargo,",
+     "s": 6.746,
+     "e": 7.115,
+     "hl": false
+    },
+    {
+     "w": "muchas",
+     "s": 7.409,
+     "e": 7.67,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "s": 7.68,
+     "e": 7.822,
+     "hl": false
+    },
+    {
+     "w": "ellas",
+     "s": 7.833,
+     "e": 8.061,
+     "hl": false
+    },
+    {
+     "w": "estuvieron",
+     "s": 8.072,
+     "e": 8.452,
+     "hl": false
+    },
+    {
+     "w": "cubiertas",
+     "s": 8.463,
+     "e": 8.887,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 8.898,
+   "end": 11.867,
+   "lines": [
+    "de colores que transformaban",
+    "por completo su apariencia."
+   ],
+   "words": [
+    {
+     "w": "de",
+     "s": 8.898,
+     "e": 8.974,
+     "hl": false
+    },
+    {
+     "w": "colores",
+     "s": 8.985,
+     "e": 9.333,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "s": 9.343,
+     "e": 9.441,
+     "hl": false
+    },
+    {
+     "w": "transformaban",
+     "s": 9.452,
+     "e": 10.05,
+     "hl": false
+    },
+    {
+     "w": "por",
+     "s": 10.061,
+     "e": 10.191,
+     "hl": false
+    },
+    {
+     "w": "completo",
+     "s": 10.202,
+     "e": 10.593,
+     "hl": false
+    },
+    {
+     "w": "su",
+     "s": 10.604,
+     "e": 10.691,
+     "hl": false
+    },
+    {
+     "w": "apariencia.",
+     "s": 10.702,
+     "e": 11.267,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 11.993,
+   "end": 14.854,
+   "lines": [
+    "La pintura mural fue",
+    "un medio de comunicación."
+   ],
+   "words": [
+    {
+     "w": "La",
+     "s": 11.993,
+     "e": 12.113,
+     "hl": false
+    },
+    {
+     "w": "pintura",
+     "s": 12.124,
+     "e": 12.45,
+     "hl": true
+    },
+    {
+     "w": "mural",
+     "s": 12.461,
+     "e": 12.787,
+     "hl": true
+    },
+    {
+     "w": "fue",
+     "s": 12.798,
+     "e": 13.004,
+     "hl": false
+    },
+    {
+     "w": "un",
+     "s": 13.015,
+     "e": 13.167,
+     "hl": false
+    },
+    {
+     "w": "medio",
+     "s": 13.178,
+     "e": 13.461,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "s": 13.472,
+     "e": 13.559,
+     "hl": false
+    },
+    {
+     "w": "comunicación.",
+     "s": 13.57,
+     "e": 14.254,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 14.998,
+   "end": 17.577,
+   "lines": [
+    "En templos, palacios",
+    "y recintos funerarios,"
+   ],
+   "words": [
+    {
+     "w": "En",
+     "s": 14.998,
+     "e": 15.139,
+     "hl": false
+    },
+    {
+     "w": "templos,",
+     "s": 15.15,
+     "e": 15.574,
+     "hl": false
+    },
+    {
+     "w": "palacios",
+     "s": 15.802,
+     "e": 16.291,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 16.302,
+     "e": 16.356,
+     "hl": false
+    },
+    {
+     "w": "recintos",
+     "s": 16.367,
+     "e": 16.759,
+     "hl": false
+    },
+    {
+     "w": "funerarios,",
+     "s": 16.77,
+     "e": 17.367,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 17.617,
+   "end": 20.295,
+   "lines": [
+    "los artistas representaron",
+    "acontecimientos históricos,"
+   ],
+   "words": [
+    {
+     "w": "los",
+     "s": 17.617,
+     "e": 17.737,
+     "hl": false
+    },
+    {
+     "w": "artistas",
+     "s": 17.748,
+     "e": 18.161,
+     "hl": false
+    },
+    {
+     "w": "representaron",
+     "s": 18.172,
+     "e": 18.737,
+     "hl": false
+    },
+    {
+     "w": "acontecimientos",
+     "s": 18.748,
+     "e": 19.487,
+     "hl": false
+    },
+    {
+     "w": "históricos,",
+     "s": 19.498,
+     "e": 20.041,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 20.335,
+   "end": 23.228,
+   "lines": [
+    "ceremonias religiosas",
+    "y seres sobrenaturales."
+   ],
+   "words": [
+    {
+     "w": "ceremonias",
+     "s": 20.335,
+     "e": 20.824,
+     "hl": false
+    },
+    {
+     "w": "religiosas",
+     "s": 20.835,
+     "e": 21.422,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 21.433,
+     "e": 21.476,
+     "hl": false
+    },
+    {
+     "w": "seres",
+     "s": 21.487,
+     "e": 21.737,
+     "hl": false
+    },
+    {
+     "w": "sobrenaturales.",
+     "s": 21.748,
+     "e": 22.628,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 23.327,
+   "end": 25.504,
+   "lines": [
+    "Los artistas utilizaron",
+    "materiales como la cal"
+   ],
+   "words": [
+    {
+     "w": "Los",
+     "s": 23.327,
+     "e": 23.49,
+     "hl": false
+    },
+    {
+     "w": "artistas",
+     "s": 23.501,
+     "e": 23.925,
+     "hl": false
+    },
+    {
+     "w": "utilizaron",
+     "s": 23.935,
+     "e": 24.457,
+     "hl": false
+    },
+    {
+     "w": "materiales",
+     "s": 24.468,
+     "e": 25.001,
+     "hl": false
+    },
+    {
+     "w": "como",
+     "s": 25.012,
+     "e": 25.207,
+     "hl": false
+    },
+    {
+     "w": "la",
+     "s": 25.218,
+     "e": 25.327,
+     "hl": false
+    },
+    {
+     "w": "cal",
+     "s": 25.338,
+     "e": 25.533,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 25.544,
+   "end": 27.818,
+   "lines": [
+    "y diversos",
+    "pigmentos minerales."
+   ],
+   "words": [
+    {
+     "w": "y",
+     "s": 25.544,
+     "e": 25.599,
+     "hl": false
+    },
+    {
+     "w": "diversos",
+     "s": 25.609,
+     "e": 26.077,
+     "hl": false
+    },
+    {
+     "w": "pigmentos",
+     "s": 26.088,
+     "e": 26.555,
+     "hl": true
+    },
+    {
+     "w": "minerales.",
+     "s": 26.566,
+     "e": 27.218,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 27.972,
+   "end": 30.063,
+   "lines": [
+    "En Teotihuacán perfeccionaron",
+    "técnicas de pintura"
+   ],
+   "words": [
+    {
+     "w": "En",
+     "s": 27.972,
+     "e": 28.07,
+     "hl": false
+    },
+    {
+     "w": "Teotihuacán",
+     "s": 28.081,
+     "e": 28.57,
+     "hl": true
+    },
+    {
+     "w": "perfeccionaron",
+     "s": 28.581,
+     "e": 29.244,
+     "hl": false
+    },
+    {
+     "w": "técnicas",
+     "s": 29.255,
+     "e": 29.657,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "s": 29.668,
+     "e": 29.744,
+     "hl": false
+    },
+    {
+     "w": "pintura",
+     "s": 29.755,
+     "e": 30.092,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 30.103,
+   "end": 33.388,
+   "lines": [
+    "al fresco y pulimento que daban",
+    "luminosidad a sus murales."
+   ],
+   "words": [
+    {
+     "w": "al",
+     "s": 30.103,
+     "e": 30.19,
+     "hl": false
+    },
+    {
+     "w": "fresco",
+     "s": 30.201,
+     "e": 30.516,
+     "hl": true
+    },
+    {
+     "w": "y",
+     "s": 30.527,
+     "e": 30.559,
+     "hl": false
+    },
+    {
+     "w": "pulimento",
+     "s": 30.57,
+     "e": 31.07,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "s": 31.081,
+     "e": 31.179,
+     "hl": false
+    },
+    {
+     "w": "daban",
+     "s": 31.19,
+     "e": 31.407,
+     "hl": false
+    },
+    {
+     "w": "luminosidad",
+     "s": 31.418,
+     "e": 32.016,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "s": 32.027,
+     "e": 32.059,
+     "hl": false
+    },
+    {
+     "w": "sus",
+     "s": 32.07,
+     "e": 32.233,
+     "hl": false
+    },
+    {
+     "w": "murales.",
+     "s": 32.244,
+     "e": 32.788,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 33.493,
+   "end": 36.301,
+   "lines": [
+    "En Teotihuacán, los muros",
+    "de conjuntos como Tetitla,"
+   ],
+   "words": [
+    {
+     "w": "En",
+     "s": 33.493,
+     "e": 33.613,
+     "hl": false
+    },
+    {
+     "w": "Teotihuacán,",
+     "s": 33.624,
+     "e": 34.178,
+     "hl": true
+    },
+    {
+     "w": "los",
+     "s": 34.472,
+     "e": 34.602,
+     "hl": false
+    },
+    {
+     "w": "muros",
+     "s": 34.613,
+     "e": 34.852,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "s": 34.863,
+     "e": 34.928,
+     "hl": false
+    },
+    {
+     "w": "conjuntos",
+     "s": 34.939,
+     "e": 35.439,
+     "hl": false
+    },
+    {
+     "w": "como",
+     "s": 35.45,
+     "e": 35.624,
+     "hl": false
+    },
+    {
+     "w": "Tetitla,",
+     "s": 35.635,
+     "e": 36.048,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 36.341,
+   "end": 38.867,
+   "lines": [
+    "Tepantitla y Atetelco fueron",
+    "decorados con felinos,"
+   ],
+   "words": [
+    {
+     "w": "Tepantitla",
+     "s": 36.341,
+     "e": 36.874,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 36.885,
+     "e": 36.961,
+     "hl": false
+    },
+    {
+     "w": "Atetelco",
+     "s": 36.972,
+     "e": 37.428,
+     "hl": false
+    },
+    {
+     "w": "fueron",
+     "s": 37.439,
+     "e": 37.678,
+     "hl": false
+    },
+    {
+     "w": "decorados",
+     "s": 37.689,
+     "e": 38.135,
+     "hl": false
+    },
+    {
+     "w": "con",
+     "s": 38.146,
+     "e": 38.265,
+     "hl": false
+    },
+    {
+     "w": "felinos,",
+     "s": 38.276,
+     "e": 38.754,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 38.907,
+   "end": 40.193,
+   "lines": [
+    "personajes rituales y seres"
+   ],
+   "words": [
+    {
+     "w": "personajes",
+     "s": 38.907,
+     "e": 39.428,
+     "hl": false
+    },
+    {
+     "w": "rituales",
+     "s": 39.439,
+     "e": 39.896,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 39.907,
+     "e": 39.95,
+     "hl": false
+    },
+    {
+     "w": "seres",
+     "s": 39.961,
+     "e": 40.222,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 40.233,
+   "end": 42.583,
+   "lines": [
+    "vinculados con el mundo",
+    "sobrenatural."
+   ],
+   "words": [
+    {
+     "w": "vinculados",
+     "s": 40.233,
+     "e": 40.798,
+     "hl": false
+    },
+    {
+     "w": "con",
+     "s": 40.809,
+     "e": 40.939,
+     "hl": false
+    },
+    {
+     "w": "el",
+     "s": 40.95,
+     "e": 41.059,
+     "hl": false
+    },
+    {
+     "w": "mundo",
+     "s": 41.07,
+     "e": 41.309,
+     "hl": false
+    },
+    {
+     "w": "sobrenatural.",
+     "s": 41.32,
+     "e": 41.983,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 42.693,
+   "end": 44.925,
+   "lines": [
+    "En Cacaxtla, las pinturas",
+    "muestran enfrentamientos"
+   ],
+   "words": [
+    {
+     "w": "En",
+     "s": 42.693,
+     "e": 42.813,
+     "hl": false
+    },
+    {
+     "w": "Cacaxtla,",
+     "s": 42.824,
+     "e": 43.27,
+     "hl": true
+    },
+    {
+     "w": "las",
+     "s": 43.552,
+     "e": 43.661,
+     "hl": false
+    },
+    {
+     "w": "pinturas",
+     "s": 43.672,
+     "e": 44.02,
+     "hl": false
+    },
+    {
+     "w": "muestran",
+     "s": 44.03,
+     "e": 44.346,
+     "hl": false
+    },
+    {
+     "w": "enfrentamientos",
+     "s": 44.357,
+     "e": 44.954,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 44.965,
+   "end": 47.61,
+   "lines": [
+    "guerreros y personajes",
+    "asociados con aves y jaguares,"
+   ],
+   "words": [
+    {
+     "w": "guerreros",
+     "s": 44.965,
+     "e": 45.356,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 45.367,
+     "e": 45.4,
+     "hl": false
+    },
+    {
+     "w": "personajes",
+     "s": 45.411,
+     "e": 45.965,
+     "hl": false
+    },
+    {
+     "w": "asociados",
+     "s": 45.976,
+     "e": 46.487,
+     "hl": false
+    },
+    {
+     "w": "con",
+     "s": 46.498,
+     "e": 46.661,
+     "hl": false
+    },
+    {
+     "w": "aves",
+     "s": 46.672,
+     "e": 46.922,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 46.933,
+     "e": 46.965,
+     "hl": false
+    },
+    {
+     "w": "jaguares,",
+     "s": 46.976,
+     "e": 47.465,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 47.65,
+   "end": 49.762,
+   "lines": [
+    "en composiciones que presentan",
+    "afinidades con otras"
+   ],
+   "words": [
+    {
+     "w": "en",
+     "s": 47.65,
+     "e": 47.748,
+     "hl": false
+    },
+    {
+     "w": "composiciones",
+     "s": 47.759,
+     "e": 48.324,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "s": 48.335,
+     "e": 48.433,
+     "hl": false
+    },
+    {
+     "w": "presentan",
+     "s": 48.443,
+     "e": 48.813,
+     "hl": false
+    },
+    {
+     "w": "afinidades",
+     "s": 48.824,
+     "e": 49.389,
+     "hl": false
+    },
+    {
+     "w": "con",
+     "s": 49.4,
+     "e": 49.552,
+     "hl": false
+    },
+    {
+     "w": "otras",
+     "s": 49.563,
+     "e": 49.791,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 49.802,
+   "end": 52.315,
+   "lines": [
+    "tradiciones pictóricas",
+    "mesoamericanas."
+   ],
+   "words": [
+    {
+     "w": "tradiciones",
+     "s": 49.802,
+     "e": 50.302,
+     "hl": false
+    },
+    {
+     "w": "pictóricas",
+     "s": 50.313,
+     "e": 50.835,
+     "hl": false
+    },
+    {
+     "w": "mesoamericanas.",
+     "s": 50.846,
+     "e": 51.715,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 52.427,
+   "end": 54.572,
+   "lines": [
+    "Entre los zapotecos,",
+    "la pintura mural estuvo"
+   ],
+   "words": [
+    {
+     "w": "Entre",
+     "s": 52.427,
+     "e": 52.644,
+     "hl": false
+    },
+    {
+     "w": "los",
+     "s": 52.655,
+     "e": 52.753,
+     "hl": false
+    },
+    {
+     "w": "zapotecos,",
+     "s": 52.764,
+     "e": 53.34,
+     "hl": false
+    },
+    {
+     "w": "la",
+     "s": 53.622,
+     "e": 53.688,
+     "hl": false
+    },
+    {
+     "w": "pintura",
+     "s": 53.699,
+     "e": 54.003,
+     "hl": true
+    },
+    {
+     "w": "mural",
+     "s": 54.014,
+     "e": 54.307,
+     "hl": true
+    },
+    {
+     "w": "estuvo",
+     "s": 54.318,
+     "e": 54.601,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 54.612,
+   "end": 57.559,
+   "lines": [
+    "estrechamente relacionada",
+    "con el mundo funerario."
+   ],
+   "words": [
+    {
+     "w": "estrechamente",
+     "s": 54.612,
+     "e": 55.231,
+     "hl": false
+    },
+    {
+     "w": "relacionada",
+     "s": 55.242,
+     "e": 55.84,
+     "hl": false
+    },
+    {
+     "w": "con",
+     "s": 55.851,
+     "e": 55.992,
+     "hl": false
+    },
+    {
+     "w": "el",
+     "s": 56.003,
+     "e": 56.112,
+     "hl": false
+    },
+    {
+     "w": "mundo",
+     "s": 56.122,
+     "e": 56.383,
+     "hl": false
+    },
+    {
+     "w": "funerario.",
+     "s": 56.394,
+     "e": 56.959,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 57.714,
+   "end": 60.087,
+   "lines": [
+    "Las tumbas de Monte Albán",
+    "conservaron imágenes y glifos"
+   ],
+   "words": [
+    {
+     "w": "Las",
+     "s": 57.714,
+     "e": 57.866,
+     "hl": false
+    },
+    {
+     "w": "tumbas",
+     "s": 57.877,
+     "e": 58.105,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "s": 58.116,
+     "e": 58.17,
+     "hl": false
+    },
+    {
+     "w": "Monte",
+     "s": 58.181,
+     "e": 58.409,
+     "hl": true
+    },
+    {
+     "w": "Albán",
+     "s": 58.42,
+     "e": 58.681,
+     "hl": true
+    },
+    {
+     "w": "conservaron",
+     "s": 58.692,
+     "e": 59.181,
+     "hl": false
+    },
+    {
+     "w": "imágenes",
+     "s": 59.192,
+     "e": 59.714,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 59.725,
+     "e": 59.768,
+     "hl": false
+    },
+    {
+     "w": "glifos",
+     "s": 59.779,
+     "e": 60.116,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 60.127,
+   "end": 62.977,
+   "lines": [
+    "asociados con sus ocupantes",
+    "y sus creencias."
+   ],
+   "words": [
+    {
+     "w": "asociados",
+     "s": 60.127,
+     "e": 60.649,
+     "hl": false
+    },
+    {
+     "w": "con",
+     "s": 60.659,
+     "e": 60.79,
+     "hl": false
+    },
+    {
+     "w": "sus",
+     "s": 60.801,
+     "e": 60.953,
+     "hl": false
+    },
+    {
+     "w": "ocupantes",
+     "s": 60.964,
+     "e": 61.496,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 61.507,
+     "e": 61.551,
+     "hl": false
+    },
+    {
+     "w": "sus",
+     "s": 61.562,
+     "e": 61.714,
+     "hl": false
+    },
+    {
+     "w": "creencias.",
+     "s": 61.725,
+     "e": 62.377,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 63.093,
+   "end": 65.206,
+   "lines": [
+    "En la costa del Golfo,",
+    "los pintores de El Tajín"
+   ],
+   "words": [
+    {
+     "w": "En",
+     "s": 63.093,
+     "e": 63.191,
+     "hl": false
+    },
+    {
+     "w": "la",
+     "s": 63.202,
+     "e": 63.267,
+     "hl": false
+    },
+    {
+     "w": "costa",
+     "s": 63.278,
+     "e": 63.561,
+     "hl": false
+    },
+    {
+     "w": "del",
+     "s": 63.572,
+     "e": 63.713,
+     "hl": false
+    },
+    {
+     "w": "Golfo,",
+     "s": 63.724,
+     "e": 63.996,
+     "hl": false
+    },
+    {
+     "w": "los",
+     "s": 64.289,
+     "e": 64.387,
+     "hl": false
+    },
+    {
+     "w": "pintores",
+     "s": 64.398,
+     "e": 64.724,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "s": 64.735,
+     "e": 64.8,
+     "hl": false
+    },
+    {
+     "w": "El",
+     "s": 64.811,
+     "e": 64.898,
+     "hl": true
+    },
+    {
+     "w": "Tajín",
+     "s": 64.909,
+     "e": 65.235,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "start": 65.246,
+   "end": 67.293,
+   "lines": [
+    "decoraron sus edificios",
+    "con tonos rojos,"
+   ],
+   "words": [
+    {
+     "w": "decoraron",
+     "s": 65.246,
+     "e": 65.637,
+     "hl": false
+    },
+    {
+     "w": "sus",
+     "s": 65.648,
+     "e": 65.811,
+     "hl": false
+    },
+    {
+     "w": "edificios",
+     "s": 65.822,
+     "e": 66.333,
+     "hl": false
+    },
+    {
+     "w": "con",
+     "s": 66.343,
+     "e": 66.517,
+     "hl": false
+    },
+    {
+     "w": "tonos",
+     "s": 66.528,
+     "e": 66.778,
+     "hl": false
+    },
+    {
+     "w": "rojos,",
+     "s": 66.789,
+     "e": 67.202,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 67.333,
+   "end": 69.238,
+   "lines": [
+    "azules, verdes y amarillos,"
+   ],
+   "words": [
+    {
+     "w": "azules,",
+     "s": 67.333,
+     "e": 67.844,
+     "hl": false
+    },
+    {
+     "w": "verdes",
+     "s": 68.083,
+     "e": 68.452,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 68.463,
+     "e": 68.485,
+     "hl": false
+    },
+    {
+     "w": "amarillos,",
+     "s": 68.496,
+     "e": 69.05,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 69.278,
+   "end": 70.803,
+   "lines": [
+    "acompañados",
+    "de complejos diseños"
+   ],
+   "words": [
+    {
+     "w": "acompañados",
+     "s": 69.278,
+     "e": 69.854,
+     "hl": false
+    },
+    {
+     "w": "de",
+     "s": 69.865,
+     "e": 69.941,
+     "hl": false
+    },
+    {
+     "w": "complejos",
+     "s": 69.952,
+     "e": 70.409,
+     "hl": false
+    },
+    {
+     "w": "diseños",
+     "s": 70.42,
+     "e": 70.833,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 70.843,
+   "end": 73.215,
+   "lines": [
+    "de líneas entrelazadas",
+    "y espirales."
+   ],
+   "words": [
+    {
+     "w": "de",
+     "s": 70.843,
+     "e": 70.909,
+     "hl": false
+    },
+    {
+     "w": "líneas",
+     "s": 70.92,
+     "e": 71.224,
+     "hl": false
+    },
+    {
+     "w": "entrelazadas",
+     "s": 71.235,
+     "e": 71.909,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 71.92,
+     "e": 71.952,
+     "hl": false
+    },
+    {
+     "w": "espirales.",
+     "s": 71.963,
+     "e": 72.615,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 73.327,
+   "end": 75.961,
+   "lines": [
+    "En Bonampak, los artistas",
+    "mayas representaron escenas"
+   ],
+   "words": [
+    {
+     "w": "En",
+     "s": 73.327,
+     "e": 73.446,
+     "hl": false
+    },
+    {
+     "w": "Bonampak,",
+     "s": 73.457,
+     "e": 73.935,
+     "hl": true
+    },
+    {
+     "w": "los",
+     "s": 74.229,
+     "e": 74.338,
+     "hl": false
+    },
+    {
+     "w": "artistas",
+     "s": 74.349,
+     "e": 74.751,
+     "hl": false
+    },
+    {
+     "w": "mayas",
+     "s": 74.762,
+     "e": 75.055,
+     "hl": false
+    },
+    {
+     "w": "representaron",
+     "s": 75.066,
+     "e": 75.609,
+     "hl": false
+    },
+    {
+     "w": "escenas",
+     "s": 75.62,
+     "e": 75.99,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 76.001,
+   "end": 77.928,
+   "lines": [
+    "de la vida cortesana,",
+    "ceremonias,"
+   ],
+   "words": [
+    {
+     "w": "de",
+     "s": 76.001,
+     "e": 76.055,
+     "hl": false
+    },
+    {
+     "w": "la",
+     "s": 76.066,
+     "e": 76.153,
+     "hl": false
+    },
+    {
+     "w": "vida",
+     "s": 76.164,
+     "e": 76.381,
+     "hl": false
+    },
+    {
+     "w": "cortesana,",
+     "s": 76.392,
+     "e": 76.935,
+     "hl": false
+    },
+    {
+     "w": "ceremonias,",
+     "s": 77.175,
+     "e": 77.772,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 77.968,
+   "end": 79.764,
+   "lines": [
+    "batallas y rituales."
+   ],
+   "words": [
+    {
+     "w": "batallas",
+     "s": 77.968,
+     "e": 78.49,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 78.501,
+     "e": 78.566,
+     "hl": false
+    },
+    {
+     "w": "rituales.",
+     "s": 78.577,
+     "e": 79.164,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 79.907,
+   "end": 81.552,
+   "lines": [
+    "Sus pinturas permiten",
+    "conocer aspectos"
+   ],
+   "words": [
+    {
+     "w": "Sus",
+     "s": 79.907,
+     "e": 80.103,
+     "hl": false
+    },
+    {
+     "w": "pinturas",
+     "s": 80.114,
+     "e": 80.472,
+     "hl": false
+    },
+    {
+     "w": "permiten",
+     "s": 80.483,
+     "e": 80.831,
+     "hl": false
+    },
+    {
+     "w": "conocer",
+     "s": 80.842,
+     "e": 81.157,
+     "hl": false
+    },
+    {
+     "w": "aspectos",
+     "s": 81.168,
+     "e": 81.581,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 81.592,
+   "end": 85.083,
+   "lines": [
+    "de la organización política",
+    "y social del mundo maya clásico."
+   ],
+   "words": [
+    {
+     "w": "de",
+     "s": 81.592,
+     "e": 81.657,
+     "hl": false
+    },
+    {
+     "w": "la",
+     "s": 81.668,
+     "e": 81.744,
+     "hl": false
+    },
+    {
+     "w": "organización",
+     "s": 81.755,
+     "e": 82.32,
+     "hl": false
+    },
+    {
+     "w": "política",
+     "s": 82.331,
+     "e": 82.766,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 82.777,
+     "e": 82.82,
+     "hl": false
+    },
+    {
+     "w": "social",
+     "s": 82.831,
+     "e": 83.201,
+     "hl": false
+    },
+    {
+     "w": "del",
+     "s": 83.212,
+     "e": 83.342,
+     "hl": false
+    },
+    {
+     "w": "mundo",
+     "s": 83.353,
+     "e": 83.657,
+     "hl": false
+    },
+    {
+     "w": "maya",
+     "s": 83.668,
+     "e": 83.972,
+     "hl": false
+    },
+    {
+     "w": "clásico.",
+     "s": 83.983,
+     "e": 84.483,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 85.193,
+   "end": 87.697,
+   "lines": [
+    "En sitios como Tulum,",
+    "la pintura continuó expresando"
+   ],
+   "words": [
+    {
+     "w": "En",
+     "s": 85.193,
+     "e": 85.324,
+     "hl": false
+    },
+    {
+     "w": "sitios",
+     "s": 85.335,
+     "e": 85.617,
+     "hl": false
+    },
+    {
+     "w": "como",
+     "s": 85.628,
+     "e": 85.813,
+     "hl": false
+    },
+    {
+     "w": "Tulum,",
+     "s": 85.824,
+     "e": 86.117,
+     "hl": true
+    },
+    {
+     "w": "la",
+     "s": 86.422,
+     "e": 86.487,
+     "hl": false
+    },
+    {
+     "w": "pintura",
+     "s": 86.498,
+     "e": 86.835,
+     "hl": false
+    },
+    {
+     "w": "continuó",
+     "s": 86.846,
+     "e": 87.226,
+     "hl": false
+    },
+    {
+     "w": "expresando",
+     "s": 87.237,
+     "e": 87.726,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 87.737,
+   "end": 89.751,
+   "lines": [
+    "conceptos relacionados",
+    "con la agricultura,"
+   ],
+   "words": [
+    {
+     "w": "conceptos",
+     "s": 87.737,
+     "e": 88.215,
+     "hl": false
+    },
+    {
+     "w": "relacionados",
+     "s": 88.226,
+     "e": 88.802,
+     "hl": false
+    },
+    {
+     "w": "con",
+     "s": 88.813,
+     "e": 88.943,
+     "hl": false
+    },
+    {
+     "w": "la",
+     "s": 88.954,
+     "e": 89.02,
+     "hl": false
+    },
+    {
+     "w": "agricultura,",
+     "s": 89.03,
+     "e": 89.563,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 89.791,
+   "end": 92.88,
+   "lines": [
+    "la fertilidad y la cosmovisión",
+    "de los pueblos mayas."
+   ],
+   "words": [
+    {
+     "w": "la",
+     "s": 89.791,
+     "e": 89.856,
+     "hl": false
+    },
+    {
+     "w": "fertilidad",
+     "s": 89.867,
+     "e": 90.433,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 90.443,
+     "e": 90.487,
+     "hl": false
+    },
+    {
+     "w": "la",
+     "s": 90.498,
+     "e": 90.596,
+     "hl": false
+    },
+    {
+     "w": "cosmovisión",
+     "s": 90.607,
+     "e": 91.204,
+     "hl": true
+    },
+    {
+     "w": "de",
+     "s": 91.215,
+     "e": 91.27,
+     "hl": false
+    },
+    {
+     "w": "los",
+     "s": 91.28,
+     "e": 91.443,
+     "hl": false
+    },
+    {
+     "w": "pueblos",
+     "s": 91.454,
+     "e": 91.78,
+     "hl": false
+    },
+    {
+     "w": "mayas.",
+     "s": 91.791,
+     "e": 92.28,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 92.993,
+   "end": 95.356,
+   "lines": [
+    "Estos murales son documentos",
+    "históricos que nos permiten"
+   ],
+   "words": [
+    {
+     "w": "Estos",
+     "s": 92.993,
+     "e": 93.254,
+     "hl": false
+    },
+    {
+     "w": "murales",
+     "s": 93.265,
+     "e": 93.624,
+     "hl": false
+    },
+    {
+     "w": "son",
+     "s": 93.635,
+     "e": 93.787,
+     "hl": false
+    },
+    {
+     "w": "documentos",
+     "s": 93.798,
+     "e": 94.276,
+     "hl": false
+    },
+    {
+     "w": "históricos",
+     "s": 94.287,
+     "e": 94.776,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "s": 94.787,
+     "e": 94.874,
+     "hl": false
+    },
+    {
+     "w": "nos",
+     "s": 94.885,
+     "e": 95.026,
+     "hl": false
+    },
+    {
+     "w": "permiten",
+     "s": 95.037,
+     "e": 95.385,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 95.396,
+   "end": 97.399,
+   "lines": [
+    "acercarnos a la manera",
+    "en que los antiguos pueblos"
+   ],
+   "words": [
+    {
+     "w": "acercarnos",
+     "s": 95.396,
+     "e": 95.939,
+     "hl": false
+    },
+    {
+     "w": "a",
+     "s": 95.95,
+     "e": 95.983,
+     "hl": false
+    },
+    {
+     "w": "la",
+     "s": 95.993,
+     "e": 96.07,
+     "hl": false
+    },
+    {
+     "w": "manera",
+     "s": 96.08,
+     "e": 96.396,
+     "hl": false
+    },
+    {
+     "w": "en",
+     "s": 96.407,
+     "e": 96.472,
+     "hl": false
+    },
+    {
+     "w": "que",
+     "s": 96.483,
+     "e": 96.559,
+     "hl": false
+    },
+    {
+     "w": "los",
+     "s": 96.57,
+     "e": 96.722,
+     "hl": false
+    },
+    {
+     "w": "antiguos",
+     "s": 96.733,
+     "e": 97.135,
+     "hl": false
+    },
+    {
+     "w": "pueblos",
+     "s": 97.146,
+     "e": 97.428,
+     "hl": false
+    }
+   ]
+  },
+  {
+   "start": 97.439,
+   "end": 100.434,
+   "lines": [
+    "mesoamericanos comprendían",
+    "y representaban su mundo."
+   ],
+   "words": [
+    {
+     "w": "mesoamericanos",
+     "s": 97.439,
+     "e": 98.135,
+     "hl": false
+    },
+    {
+     "w": "comprendían",
+     "s": 98.146,
+     "e": 98.7,
+     "hl": false
+    },
+    {
+     "w": "y",
+     "s": 98.711,
+     "e": 98.765,
+     "hl": false
+    },
+    {
+     "w": "representaban",
+     "s": 98.776,
+     "e": 99.428,
+     "hl": false
+    },
+    {
+     "w": "su",
+     "s": 99.439,
+     "e": 99.548,
+     "hl": false
+    },
+    {
+     "w": "mundo.",
+     "s": 99.559,
+     "e": 99.874,
+     "hl": false
+    }
+   ]
+  }
+ ]
+}

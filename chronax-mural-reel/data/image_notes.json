@@ -1,0 +1,160 @@
+{
+  "_nota": "Clasificación y rótulos en español de cada imagen. kind: original | sitio | museo | replica | reconstruccion | maqueta | esquema",
+  "met-teotihuacan-mural-2012-517-1": {
+    "kind": "museo",
+    "title": "Mural teotihuacano, 500–550 d.C. (cal, agregado de tierra y pigmentos)",
+    "credit": "The Metropolitan Museum of Art, 2012.517.1 · Dominio público (Open Access)",
+    "source": "https://www.metmuseum.org/art/collection/search/321291",
+    "license": "CC0 / dominio público",
+    "author": "The Metropolitan Museum of Art"
+  },
+  "detail-of-stairs-and-tlalocs-at-the-temple-of-the-feathered-serpent": {
+    "kind": "sitio",
+    "title": "Templo de la Serpiente Emplumada, Teotihuacán"
+  },
+  "teotihuacan-temple-of-quetzalcoatl-in-original-colors-replica": {
+    "kind": "replica",
+    "title": "Templo de la Serpiente Emplumada con su color reconstruido · réplica, Museo Nacional de Antropología"
+  },
+  "replica-of-the-temple-of-quetzalcoatl-teotihuacan-national-museum-of-anthropology-mexico-2024": {
+    "kind": "replica",
+    "title": "Fachada del Templo de la Serpiente Emplumada con color · Museo Nacional de Antropología"
+  },
+  "bonampak-mural-room-1-musicians-and-dancers": {
+    "kind": "original",
+    "title": "Bonampak, Estructura 1, Cuarto 1: músicos"
+  },
+  "mural-de-la-batalla-en-cacaxtla-tlaxcala": {
+    "kind": "original",
+    "title": "Cacaxtla, Edificio B: Mural de la Batalla"
+  },
+  "interior-replica-of-tomb-104-of-mount-alban-200-500-ce-oaxaca-national-mus": {
+    "kind": "replica",
+    "title": "Tumba 104 de Monte Albán · réplica, Museo Nacional de Antropología"
+  },
+  "replica-of-tomb-104-of-mount-alban-200-500-ce-oaxaca-national-museum-of-an": {
+    "kind": "replica",
+    "title": "Tumba 104 de Monte Albán · réplica, Museo Nacional de Antropología"
+  },
+  "tetitla-jaguars-1": {
+    "kind": "original",
+    "title": "Tetitla, Teotihuacán: fragmento con felinos"
+  },
+  "wall-fresco-detail-temple-of-the-frescoes-templo-de-los-frescos-8424834224": {
+    "kind": "original",
+    "title": "Tulum, Templo de los Frescos: pintura mural"
+  },
+  "el-tajin-piramide-de-los-nichos": {
+    "kind": "sitio",
+    "title": "El Tajín, Pirámide de los Nichos"
+  },
+  "piramide-de-los-nichos-el-tajin": {
+    "kind": "sitio",
+    "title": "El Tajín, Pirámide de los Nichos"
+  },
+  "el-hombre-pajaro": {
+    "kind": "original",
+    "title": "Cacaxtla, Edificio A: Hombre Ave"
+  },
+  "teotihuacan-tepantitla-tlalocan": {
+    "kind": "original",
+    "title": "Tepantitla, Teotihuacán: mural llamado Tlalocan"
+  },
+  "murales-bonampak-idrg2": {
+    "kind": "replica",
+    "title": "Bonampak, Cuarto 2: la batalla · reproducción"
+  },
+  "monte-alban-wandmalereien-grab-105-1": {
+    "kind": "replica",
+    "title": "Tumba 105 de Monte Albán · réplica, Museo Nacional de Antropología"
+  },
+  "fretsbldgatchico": {
+    "kind": "sitio",
+    "title": "Tajín Chico, Edificio A: grecas escalonadas"
+  },
+  "el-castillo-tulum-ruinas-2023": {
+    "kind": "sitio",
+    "title": "Tulum, El Castillo"
+  },
+  "atetelco-jaguars-1": {
+    "kind": "original",
+    "title": "Atetelco, Teotihuacán: pintura con felinos"
+  },
+  "mural-hombre-jaguar-cacaxtla": {
+    "kind": "original",
+    "title": "Cacaxtla, Edificio A: Hombre Jaguar"
+  },
+  "bonampak-murals-july-2009-01": {
+    "kind": "original",
+    "title": "Bonampak, Estructura 1: pintura mural in situ"
+  },
+  "room-1-replica-of-bonampak-murals-maya-national-museum-of-antropology-mexi": {
+    "kind": "replica",
+    "title": "Bonampak, Cuarto 1 · réplica de Rina Lazo, Museo Nacional de Antropología"
+  },
+  "muralfragmentsbldg10tajin": {
+    "kind": "museo",
+    "title": "El Tajín, fragmentos de pintura del Edificio 10 · museo de sitio"
+  },
+  "tulum-templo-de-las-pinturas-1": {
+    "kind": "sitio",
+    "title": "Tulum, Templo de los Frescos",
+    "discard": "fuera del montaje final, porque duplicaba el encuadre de otra fotografía del Templo de los Frescos"
+  },
+  "tepantitla-mountain-of-abundance-mural": {
+    "kind": "original",
+    "title": "Tepantitla, Teotihuacán"
+  },
+  "vestidosdesacerdotes-hombre-ave": {
+    "kind": "original",
+    "title": "Cacaxtla, Edificio A: Hombre Ave"
+  },
+  "tulum-freskentempel-rekonstruktion": {
+    "kind": "reconstruccion",
+    "title": "Tulum, Templo de los Frescos · reconstrucción",
+    "discard": "fotografía de un dibujo de reconstrucción cuyo autor y fuente documental no se identifican; su estilo, además, no encaja con el resto del material"
+  },
+  "interior-replica-of-tomb-104-of-mount-albn-200-500-ce-oaxaca-national-": {
+    "kind": "replica",
+    "title": "Tumba 104 de Monte Albán, interior · réplica, Museo Nacional de Antropología"
+  },
+  "replica-of-tomb-104-of-mount-albn-200-500-ce-oaxaca-national-museum-of": {
+    "kind": "replica",
+    "title": "Tumba 104 de Monte Albán, acceso · réplica, Museo Nacional de Antropología"
+  },
+  "wall-fresco-detail-temple-of-the-frescoes-templo-de-los-frescos-842483": {
+    "kind": "sitio",
+    "title": "Tulum, Templo de los Frescos: fachada",
+    "discard": "fuera del montaje final, porque la escena de Tulum ya muestra el Templo de los Frescos en otra fotografía"
+  },
+  "el-tajn-pirmide-de-los-nichos": {
+    "kind": "sitio",
+    "title": "El Tajín, Pirámide de los Nichos"
+  },
+  "pirmide-de-los-nichos-el-tajn": {
+    "kind": "sitio",
+    "title": "El Tajín, Pirámide de los Nichos (iluminación nocturna)",
+    "discard": "iluminación artificial de espectáculo: falsea el color del edificio"
+  },
+  "el-hombre-pjaro": {
+    "kind": "replica",
+    "title": "Cacaxtla, Edificio A: Hombre Ave · reproducción, Museo Nacional de Antropología",
+    "discard": "se prefiere la fotografía in situ del mismo mural"
+  },
+  "room-1-replica-of-bonampak-murals-maya-national-museum-of-antropology-": {
+    "kind": "replica",
+    "title": "Bonampak, Cuarto 1 · réplica, Museo Nacional de Antropología"
+  },
+  "templo-de-las-pinturas-tulum-quintana-roo-mexico-20130905-03": {
+    "kind": "original",
+    "title": "Tulum, Templo de los Frescos: manos pintadas en rojo"
+  },
+  "xelha02": {
+    "kind": "original",
+    "title": "Xel-Há, Casa de los Pájaros: pintura mural"
+  },
+  "tulum-tancah-25": {
+    "kind": "sitio",
+    "title": "Tulum, Templo de los Frescos"
+  }
+}

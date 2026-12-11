@@ -1,0 +1,8 @@
+node_modules/
+build/*
+!build/tts/
+out/*.mp4
+out/frames/
+public/audio/sfx/*.wav
+public/audio/narracion.wav
+.DS_Store

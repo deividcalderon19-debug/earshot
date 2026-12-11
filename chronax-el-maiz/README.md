@@ -6,7 +6,7 @@ Reel vertical de divulgación arqueológica (1080 × 1920, 30 fps, H.264 + AAC, 
 
 | Archivo | Contenido |
 |---|---|
-| `entregables/chronax-el-maiz.mp4` | Video final (H.264, yuv420p, AAC 256 kbps, -14 LUFS) |
+| `entregables/chronax-el-maiz.mp4` | Video final: 1080 × 1920, 30 fps, 97,2 s, H.264 High yuv420p BT.709 (unos 5,2 Mbps), AAC 256 kbps 48 kHz, -14 LUFS |
 | `entregables/chronax-el-maiz.srt` | Subtítulos independientes (32 bloques, máximo dos líneas) |
 | `entregables/portada.png` | Portada vertical para Instagram y TikTok |
 | `CREDITOS.md` | Procedencia y licencia de cada imagen, sonido, tipografía y voz |
@@ -57,8 +57,9 @@ python tools/mezcla.py              # public/audio/mezcla.flac y audio-src/stems
 
 # 4. video
 npm run studio                      # vista previa interactiva
-npm run render                      # out/chronax-el-maiz.mp4
-npm run cover                       # out/portada.png
+npm run render                      # out/chronax-el-maiz.mp4 (JPEG de Chrome: rango completo BT.601)
+npm run entrega                     # entregables/chronax-el-maiz.mp4 (yuv420p BT.709, rango limitado, faststart)
+npm run cover                       # entregables/portada.png
 ```
 
 Para usar una narración grabada: guardar un archivo por escena en `audio-src/narracion/s1.mp3` … `s8.mp3`, generar los tiempos de palabra (por ejemplo con Whisper) en el mismo formato que `*.words.json` (`[{"t": inicio, "d": duración, "w": "palabra"}]`) y repetir los pasos 1 (solo `linea_tiempo.py`), 3 y 4.
@@ -70,5 +71,7 @@ Para usar una narración grabada: guardar un archivo por escena en `audio-src/na
 - `npx tsc --noEmit` sin errores.
 - Revisión de fotogramas de cada escena: textos dentro de los márgenes seguros, sin cortes ni imágenes deformadas.
 - Transcripción de la narración con faster-whisper para verificar la pronunciación de los términos nahuas y mayas.
+- Transcripción de la mezcla final: la música no enmascara la voz (el texto reconocido coincide con el de la narración sola).
+- Archivo final: 2 917 fotogramas, 97,24 s, audio y video de la misma duración.
 - Sonoridad de la mezcla: -14 LUFS integrados, pico real por debajo de -1 dBTP (FFmpeg `ebur128`).
 - Subtítulos: máximo dos líneas y 36 caracteres por línea, sincronizados palabra por palabra con la narración.

@@ -6,8 +6,9 @@
   "scripts": {
     "studio": "remotion studio src/index.ts",
     "render": "remotion render src/index.ts ElMaiz out/chronax-el-maiz.mp4 --codec h264 --crf 18 --pixel-format yuv420p --audio-codec aac --audio-bitrate 256k",
-    "cover": "remotion still src/index.ts Portada out/portada.png",
-    "typecheck": "tsc --noEmit"
+    "cover": "remotion still src/index.ts Portada entregables/portada.png",
+    "typecheck": "tsc --noEmit",
+    "entrega": "ffmpeg -y -i out/chronax-el-maiz.mp4 -vf \"scale=in_color_matrix=bt601:in_range=full:out_color_matrix=bt709:out_range=limited,format=yuv420p\" -c:v libx264 -preset slow -crf 20 -maxrate 7500k -bufsize 15000k -profile:v high -level 4.2 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:a copy -movflags +faststart entregables/chronax-el-maiz.mp4"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.1",

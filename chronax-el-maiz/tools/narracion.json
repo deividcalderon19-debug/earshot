@@ -1,0 +1,52 @@
+[
+  {
+    "id": "s1",
+    "texto": "Antes de que existieran las grandes ciudades de Mesoamérica, una pequeña planta silvestre comenzaba a transformar la historia de sus habitantes.",
+    "rate": "-16%",
+    "subtitulos": "Antes de que existieran las grandes / ciudades de Mesoamérica, | una pequeña planta silvestre | comenzaba a transformar / la historia de sus habitantes."
+  },
+  {
+    "id": "s2",
+    "texto": "En la región del río Balsas, en Guerrero, las antiguas poblaciones comenzaron a seleccionar y cultivar el teocintle. Durante generaciones, modificaron las características de esta planta hasta obtener el maíz.",
+    "rate": "-6%",
+    "subtitulos": "En la región del río Balsas, / en Guerrero, | las antiguas poblaciones / comenzaron a seleccionar | y cultivar el teocintle. | Durante generaciones, / modificaron las características | de esta planta / hasta obtener el maíz."
+  },
+  {
+    "id": "s3",
+    "texto": "El cultivo del maíz contribuyó al establecimiento de comunidades sedentarias. Con el tiempo, la agricultura permitió sostener poblaciones más numerosas y sociedades con formas de organización cada vez más complejas.",
+    "rate": "-4%",
+    "subtitulos": "El cultivo del maíz contribuyó / al establecimiento | de comunidades sedentarias. | Con el tiempo, la agricultura / permitió sostener | poblaciones más numerosas | y sociedades con formas / de organización | cada vez más complejas."
+  },
+  {
+    "id": "s4",
+    "texto": "En la milpa, el maíz se cultivaba junto al frijol y la calabaza. Además, mediante la nixtamalización, las sociedades mesoamericanas aprendieron a aprovechar mejor sus propiedades nutritivas.",
+    "rate": "+0%",
+    "subtitulos": "En la milpa, el maíz se cultivaba / junto al frijol y la calabaza. | Además, mediante / la nixtamalización, | las sociedades mesoamericanas / aprendieron a aprovechar mejor | sus propiedades nutritivas."
+  },
+  {
+    "id": "s5",
+    "texto": "El maíz también formaba parte de la cosmovisión mesoamericana. Según el Popol Vuh, los dioses crearon a los seres humanos a partir del maíz amarillo y blanco.",
+    "rate": "-14%",
+    "subtitulos": "El maíz también formaba parte / de la cosmovisión mesoamericana. | Según el Popol Vuh, | los dioses crearon / a los seres humanos | a partir del maíz / amarillo y blanco."
+  },
+  {
+    "id": "s6",
+    "texto": "Entre los mexicas, deidades como Centéotl, Chicomecóatl y Xilonen representaban distintos aspectos del maíz y de su ciclo agrícola.",
+    "rate": "-6%",
+    "tts": "Entre los mejicas, deidades como Centéotl, Chicomecóatl, y Xilonen, representaban distintos aspectos del maíz y de su ciclo agrícola.",
+    "nota": "El texto para la voz escribe 'mejicas' para que la síntesis pronuncie /x/ como en 'México'; los subtítulos usan 'mexicas'.",
+    "subtitulos": "Entre los mexicas, | deidades como Centéotl, / Chicomecóatl y Xilonen | representaban distintos aspectos / del maíz y de su ciclo agrícola."
+  },
+  {
+    "id": "s7",
+    "texto": "Durante siglos, las comunidades indígenas y campesinas adaptaron el maíz a distintos paisajes, dando origen a una amplia diversidad de razas que continúa presente en México.",
+    "rate": "-12%",
+    "subtitulos": "Durante siglos, las comunidades / indígenas y campesinas | adaptaron el maíz / a distintos paisajes, | dando origen a una amplia / diversidad de razas | que continúa presente en México."
+  },
+  {
+    "id": "s8",
+    "texto": "Comprender la historia del maíz es comprender una parte fundamental de la historia de México. Una historia que continúa cultivándose.",
+    "rate": "-10%",
+    "subtitulos": "Comprender la historia del maíz | es comprender una parte fundamental / de la historia de México. | Una historia / que continúa cultivándose."
+  }
+]

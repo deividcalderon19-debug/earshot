@@ -1,0 +1,11 @@
+{
+  "_nota": "Momentos clave en segundos relativos al inicio de cada escena. Los usan las escenas (TSX) y la mezcla de audio (tools/mezcla.py).",
+  "s1": {"luz": 0.2, "granoCae": 1.3, "granoToca": 4.35, "brote": 4.7, "paisaje": 5.6, "titulo": 7.0},
+  "s2": {"mapa": 0.0, "zoom": 1.2, "rio": 1.6, "sitios": 3.2, "teocintle": 5.3, "morfo": 8.1, "morfoFin": 10.9, "foto": 10.8},
+  "s3": {"agricultura": 0.5, "sedentarismo": 4.0, "urbanizacion": 9.2},
+  "s4": {"milpa": 0.0, "frijol": 2.9, "calabaza": 3.8, "olla": 5.0, "granos": 4.85, "granosEntran": 6.4, "nixtamal": 6.0, "metate": 7.6, "comal": 10.2},
+  "s5": {"evidencia": 0.3, "relato": 5.2, "particulas": 6.4, "silueta": 8.3},
+  "s6": {"centeotl": 2.6, "chicomecoatl": 3.5, "xilonen": 4.7, "ciclo": 5.6},
+  "s7": {"foto": 0.0, "catalogo": 4.0, "diversidad": 8.2, "memoria": 9.2, "patrimonio": 10.1},
+  "s8": {"atardecer": 0.0, "mazorca": 6.2, "titulo": 6.55, "marca": 10.2}
+}

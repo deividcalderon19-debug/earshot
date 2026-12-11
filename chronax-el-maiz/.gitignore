@@ -1,0 +1,13 @@
+# el .gitignore raíz excluye medios; este proyecto sí versiona su audio y sus entregables
+!*.mp3
+!*.wav
+!*.flac
+!*.mp4
+!*.png
+!*.jpg
+node_modules/
+assets-src/
+.remotion/
+out/
+# se regenera con tools/sonidos.py
+audio-src/lib/*.wav

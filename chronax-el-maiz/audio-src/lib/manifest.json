@@ -1,0 +1,258 @@
+{
+ "marimba_D4": {
+  "design": "note/marimba",
+  "pitch": "D4"
+ },
+ "marimba_E4": {
+  "design": "note/marimba",
+  "pitch": "E4"
+ },
+ "marimba_F4": {
+  "design": "note/marimba",
+  "pitch": "F4"
+ },
+ "marimba_G4": {
+  "design": "note/marimba",
+  "pitch": "G4"
+ },
+ "marimba_A4": {
+  "design": "note/marimba",
+  "pitch": "A4"
+ },
+ "marimba_Bb4": {
+  "design": "note/marimba",
+  "pitch": "Bb4"
+ },
+ "marimba_C5": {
+  "design": "note/marimba",
+  "pitch": "C5"
+ },
+ "marimba_D5": {
+  "design": "note/marimba",
+  "pitch": "D5"
+ },
+ "marimba_E5": {
+  "design": "note/marimba",
+  "pitch": "E5"
+ },
+ "marimba_F5": {
+  "design": "note/marimba",
+  "pitch": "F5"
+ },
+ "marimba_A5": {
+  "design": "note/marimba",
+  "pitch": "A5"
+ },
+ "harp_D4": {
+  "design": "note/harp",
+  "pitch": "D4"
+ },
+ "harp_F4": {
+  "design": "note/harp",
+  "pitch": "F4"
+ },
+ "harp_G4": {
+  "design": "note/harp",
+  "pitch": "G4"
+ },
+ "harp_A4": {
+  "design": "note/harp",
+  "pitch": "A4"
+ },
+ "harp_Bb4": {
+  "design": "note/harp",
+  "pitch": "Bb4"
+ },
+ "harp_C5": {
+  "design": "note/harp",
+  "pitch": "C5"
+ },
+ "harp_D5": {
+  "design": "note/harp",
+  "pitch": "D5"
+ },
+ "harp_E5": {
+  "design": "note/harp",
+  "pitch": "E5"
+ },
+ "harp_F5": {
+  "design": "note/harp",
+  "pitch": "F5"
+ },
+ "harp_Fs5": {
+  "design": "note/harp",
+  "pitch": "F#5"
+ },
+ "harp_G5": {
+  "design": "note/harp",
+  "pitch": "G5"
+ },
+ "harp_A5": {
+  "design": "note/harp",
+  "pitch": "A5"
+ },
+ "piano_D4": {
+  "design": "note/felt_piano",
+  "pitch": "D4"
+ },
+ "piano_E4": {
+  "design": "note/felt_piano",
+  "pitch": "E4"
+ },
+ "piano_F4": {
+  "design": "note/felt_piano",
+  "pitch": "F4"
+ },
+ "piano_Fs4": {
+  "design": "note/felt_piano",
+  "pitch": "F#4"
+ },
+ "piano_G4": {
+  "design": "note/felt_piano",
+  "pitch": "G4"
+ },
+ "piano_A4": {
+  "design": "note/felt_piano",
+  "pitch": "A4"
+ },
+ "piano_Bb4": {
+  "design": "note/felt_piano",
+  "pitch": "Bb4"
+ },
+ "piano_C5": {
+  "design": "note/felt_piano",
+  "pitch": "C5"
+ },
+ "piano_D5": {
+  "design": "note/felt_piano",
+  "pitch": "D5"
+ },
+ "bass_Bb1": {
+  "design": "note/upright_bass",
+  "pitch": "Bb1"
+ },
+ "bass_C2": {
+  "design": "note/upright_bass",
+  "pitch": "C2"
+ },
+ "bass_D2": {
+  "design": "note/upright_bass",
+  "pitch": "D2"
+ },
+ "bass_F2": {
+  "design": "note/upright_bass",
+  "pitch": "F2"
+ },
+ "bass_G2": {
+  "design": "note/upright_bass",
+  "pitch": "G2"
+ },
+ "bass_A2": {
+  "design": "note/upright_bass",
+  "pitch": "A2"
+ },
+ "bowl_D4": {
+  "design": "note/singing_bowl",
+  "pitch": "D4"
+ },
+ "bowl_A3": {
+  "design": "note/singing_bowl",
+  "pitch": "A3"
+ },
+ "viento": {
+  "design": "wind/open",
+  "request": null
+ },
+ "viento_hojas": {
+  "design": "wind/trees",
+  "request": null
+ },
+ "grillos": {
+  "design": "night/crickets",
+  "request": null
+ },
+ "campo": {
+  "design": "forest/morning",
+  "request": null
+ },
+ "tom": {
+  "design": "tom/floor",
+  "request": null
+ },
+ "bombo": {
+  "design": "kick/deep",
+  "request": null
+ },
+ "shaker": {
+  "design": "shaker/tick",
+  "request": null
+ },
+ "shaker_roll": {
+  "design": "shaker/roll",
+  "request": null
+ },
+ "bloque": {
+  "design": "note/wood_block",
+  "request": null
+ },
+ "golpe_suave": {
+  "design": "thump/soft",
+  "request": null
+ },
+ "grava": {
+  "design": "step/gravel",
+  "request": null
+ },
+ "hervor": {
+  "design": "pot/boil",
+  "request": null
+ },
+ "fuego": {
+  "design": "fire/small",
+  "request": null
+ },
+ "whoosh_suave": {
+  "design": "whoosh/soft",
+  "request": null
+ },
+ "whoosh_grave": {
+  "design": "whoosh/deep",
+  "request": null
+ },
+ "whoosh_largo": {
+  "design": "whoosh/long",
+  "request": null
+ },
+ "swoosh": {
+  "design": "swoosh/in",
+  "request": null
+ },
+ "aliento": {
+  "design": "rise/breath",
+  "request": null
+ },
+ "caida_aire": {
+  "design": "fall/air",
+  "request": null
+ },
+ "papel": {
+  "design": "slide/paper",
+  "request": null
+ },
+ "papel_rasgado": {
+  "design": "paper/tear",
+  "request": null
+ },
+ "frotar": {
+  "design": "hands/rub",
+  "request": null
+ },
+ "manzana_cae": {
+  "design": "apple/drop",
+  "request": null
+ },
+ "gota": {
+  "design": "water/drop",
+  "request": null
+ }
+}

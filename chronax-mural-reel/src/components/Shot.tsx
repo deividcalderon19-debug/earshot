@@ -10,7 +10,7 @@ import { ramp, type Key } from "./anim";
 import { Photo, type Mapper } from "./Photo";
 import { PigmentReveal } from "./Pigment";
 
-export const cardBox = (img: ImageInfo, center = 895, maxW = 896, maxH = 530) => {
+export const cardBox = (img: ImageInfo, center = 880, maxW = 896, maxH = 530) => {
   const aspect = Math.min(1.5, Math.max(0.62, img.w / img.h));
   let w = maxW;
   let h = w / aspect;

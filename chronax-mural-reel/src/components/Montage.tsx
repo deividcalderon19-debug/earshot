@@ -74,7 +74,7 @@ export const Montage: React.FC<{ cuts: Cut[]; end: number; tagY?: number; tagUnt
         const short = r.t1 - r.t0 < MIN_TAG;
         if (short && later) return null;
         const t0 = r.t0 + (short ? 0.15 : 0.4);
-        return <SourceTag key={`tag-${i}`} img={s.img} t0={t0} t1={Math.max(t0 + 0.9, Math.min(r.t1 + 0.15, tagUntil ?? 999))} y={s.fit === "card" ? 1176 : tagY} />;
+        return <SourceTag key={`tag-${i}`} img={s.img} t0={t0} t1={Math.max(t0 + 0.9, Math.min(r.t1 + 0.15, tagUntil ?? 999))} y={s.fit === "card" ? 1162 : tagY} />;
       })}
     </>
   );

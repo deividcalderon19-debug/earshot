@@ -25,7 +25,7 @@ python3 tools/make_map.py            # mapa de Natural Earth → src/data/map.js
 python3 tools/make_music.py          # música original → build/music.wav
 ./tools/make_sfx.sh                  # efectos y ambientes con earshot → public/audio/sfx/
 python3 tools/mix_audio.py           # voz + música + efectos, −14 LUFS → public/audio/mezcla.wav
-python3 -I tools/fetch_images.py . <carpeta-temporal>   # originales de Wikimedia Commons (respeta Retry-After)
+python3 -I tools/fetch_images.py . <carpeta-temporal>   # miniaturas estándar de Wikimedia Commons (thumb.wikimedia.org)
 python3 tools/build_registry.py      # registro de imágenes → src/data/images.json
 python3 tools/build_credits.py       # out/creditos.md y out/creditos.csv
 
@@ -35,6 +35,16 @@ npm run studio                       # vista previa interactiva
 ```
 
 Para revisar fotogramas sueltos: `node tools/stills.mjs <carpeta> 45 660 1350`.
+
+El MP4 de Remotion sale a 17 Mbps en rango completo (yuvj420p). Para subirlo a Instagram o TikTok conviene una copia más ligera en rango de video y BT.709:
+
+```bash
+ffmpeg -i out/chronax-pintura-mural.mp4 \
+  -vf "scale=in_color_matrix=bt601:out_color_matrix=bt709:in_range=full:out_range=tv,format=yuv420p" \
+  -c:v libx264 -preset slow -crf 19 -maxrate 12M -bufsize 24M -profile:v high -level 4.1 \
+  -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv \
+  -c:a copy -movflags +faststart out/chronax-pintura-mural-redes.mp4
+```
 
 ## Estructura
 

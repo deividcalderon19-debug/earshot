@@ -19,7 +19,7 @@ export const DETAILS: Record<string, DetailSpot[]> = {
     { id: "elite", u: 0.38, v: 0.29, r: 230, label: "Personajes de la élite", labelBelow: true },
     { id: "musicos", u: 0.38, v: 0.665, r: 230, label: "Músicos y danzantes" },
   ],
-  "monte-alban-wandmalereien-grab-105-1": [{ id: "procesion", u: 0.8, v: 0.55, r: 230, label: "Procesión de personajes" }],
+  "monte-alban-wandmalereien-grab-105-1": [{ id: "procesion", u: 0.55, v: 0.64, r: 210, label: "Personaje de la procesión" }],
   "templo-de-las-pinturas-tulum-quintana-roo-mexico-20130905-03": [{ id: "manos", u: 0.49, v: 0.61, r: 260, label: "Manos pintadas en rojo" }],
 };
 

@@ -43,7 +43,7 @@ export const dosPoderes = async (): Promise<Vista> => {
   // Teotihuacán
   const ciudad = teotihuacan(), sIn = sala(0), sSer = sala(0), sHum = sala(0);
   inc.position.set(-0.62, 0.55, 0); inc.rotation.y = 0.3; mas.position.set(0.66, 0.5, -0.15); mas.rotation.y = -0.3; sIn.add(inc, mas, foco(0xffcf9a, 15, [3.6, 3.6, 3.6], [0, 1, 0], 0.6, true), foco(0x7fe0c8, 16, [-3.6, 3, -3], [0, 1, 0], 0.7), foco(0xff9f55, 3, [-3, 0.5, 2.4], [0, 1, 0], 0.7));
-  const lSer = lamina(tSer, { ancho: 3.3, encuadre: [0.36, 0.0, 1, 1], brillo: 0.88 }); lSer.position.set(0, 1.6, 0); lSer.rotation.y = -0.2; sSer.add(lSer); const lHum = lamina(tHum, { ancho: 5, brillo: 0.56 }); lHum.userData.u.gris.value = 0.18; lHum.position.set(0, 1.5, 0); lHum.rotation.y = 0.18; sHum.add(lHum);
+  const lSer = lamina(tSer, { ancho: 3.3, encuadre: [0.36, 0.0, 1, 1], brillo: 0.56 }); lSer.position.set(0, 1.6, 0); lSer.rotation.y = -0.2; sSer.add(lSer); const lHum = lamina(tHum, { ancho: 5, brillo: 0.56 }); lHum.userData.u.gris.value = 0.18; lHum.position.set(0, 1.5, 0); lHum.rotation.y = 0.18; sHum.add(lHum);
   // Área maya
   const sEst = sala(1), sYax = sala(1), sGl = sala(1), sPk = sala(1);
   est.rotation.y = 0.2; sEst.add(est, foco(0xffd2a0, 34, [4.6, 3.6, 1.3], [0, 1.6, 0], 0.55, true), foco(0x7fe0c8, 20, [-4, 3.6, -3], [0, 1.6, 0], 0.7), haz([1.8, 5.6, 0.6], [0, 0, 0], 0.15, 1.5, 0xffcf95, 0.09));

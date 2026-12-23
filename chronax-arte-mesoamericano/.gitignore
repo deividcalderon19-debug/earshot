@@ -1,0 +1,13 @@
+node_modules/
+out/
+# material de trabajo pesado: originales, teselas y escaneos (ver README)
+fuentes/
+audio-src/lib/*.wav
+audio-src/narracion.wav
+audio-src/stems/
+public/audio/*.wav
+__pycache__/
+# el repositorio ignora audio y video; estos forman parte del proyecto
+!audio-src/narracion/*.mp3
+!public/audio/mezcla.flac
+!entregables/*.mp4

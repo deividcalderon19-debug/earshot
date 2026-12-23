@@ -1,0 +1,196 @@
+{
+ "agua": {
+  "diseño": "water/pour"
+ },
+ "aire_grave": {
+  "diseño": "whoosh/deep"
+ },
+ "aire_largo": {
+  "diseño": "whoosh/long"
+ },
+ "aire_suave": {
+  "diseño": "whoosh/soft"
+ },
+ "aliento": {
+  "diseño": "rise/breath"
+ },
+ "arpa_A4": {
+  "diseño": "note/harp",
+  "nota": "A4"
+ },
+ "arpa_A5": {
+  "diseño": "note/harp",
+  "nota": "A5"
+ },
+ "arpa_Bb4": {
+  "diseño": "note/harp",
+  "nota": "Bb4"
+ },
+ "arpa_C5": {
+  "diseño": "note/harp",
+  "nota": "C5"
+ },
+ "arpa_D4": {
+  "diseño": "note/harp",
+  "nota": "D4"
+ },
+ "arpa_D5": {
+  "diseño": "note/harp",
+  "nota": "D5"
+ },
+ "arpa_E4": {
+  "diseño": "note/harp",
+  "nota": "E4"
+ },
+ "arpa_E5": {
+  "diseño": "note/harp",
+  "nota": "E5"
+ },
+ "arpa_F4": {
+  "diseño": "note/harp",
+  "nota": "F4"
+ },
+ "arpa_F5": {
+  "diseño": "note/harp",
+  "nota": "F5"
+ },
+ "arpa_Fs5": {
+  "diseño": "note/harp",
+  "nota": "F#5"
+ },
+ "arpa_G4": {
+  "diseño": "note/harp",
+  "nota": "G4"
+ },
+ "bajo_A2": {
+  "diseño": "note/upright_bass",
+  "nota": "A2"
+ },
+ "bajo_Bb1": {
+  "diseño": "note/upright_bass",
+  "nota": "Bb1"
+ },
+ "bajo_C2": {
+  "diseño": "note/upright_bass",
+  "nota": "C2"
+ },
+ "bajo_D2": {
+  "diseño": "note/upright_bass",
+  "nota": "D2"
+ },
+ "bajo_F2": {
+  "diseño": "note/upright_bass",
+  "nota": "F2"
+ },
+ "bajo_G2": {
+  "diseño": "note/upright_bass",
+  "nota": "G2"
+ },
+ "barrido": {
+  "diseño": "swoosh/in"
+ },
+ "bombo": {
+  "diseño": "boom/deep"
+ },
+ "crotal_A6": {
+  "diseño": "note/crotales",
+  "nota": "A6"
+ },
+ "crotal_D6": {
+  "diseño": "note/crotales",
+  "nota": "D6"
+ },
+ "crotal_F6": {
+  "diseño": "note/crotales",
+  "nota": "F6"
+ },
+ "cuenco_A3": {
+  "diseño": "note/singing_bowl",
+  "nota": "A3"
+ },
+ "cuenco_D3": {
+  "diseño": "note/singing_bowl",
+  "nota": "D3"
+ },
+ "cuenco_D4": {
+  "diseño": "note/singing_bowl",
+  "nota": "D4"
+ },
+ "golpe_piedra": {
+  "diseño": "impact/deep"
+ },
+ "madera": {
+  "diseño": "note/wood_block"
+ },
+ "marimba_A3": {
+  "diseño": "note/marimba",
+  "nota": "A3"
+ },
+ "marimba_A4": {
+  "diseño": "note/marimba",
+  "nota": "A4"
+ },
+ "marimba_C4": {
+  "diseño": "note/marimba",
+  "nota": "C4"
+ },
+ "marimba_C5": {
+  "diseño": "note/marimba",
+  "nota": "C5"
+ },
+ "marimba_D3": {
+  "diseño": "note/marimba",
+  "nota": "D3"
+ },
+ "marimba_D4": {
+  "diseño": "note/marimba",
+  "nota": "D4"
+ },
+ "marimba_D5": {
+  "diseño": "note/marimba",
+  "nota": "D5"
+ },
+ "marimba_F3": {
+  "diseño": "note/marimba",
+  "nota": "F3"
+ },
+ "marimba_F4": {
+  "diseño": "note/marimba",
+  "nota": "F4"
+ },
+ "marimba_G3": {
+  "diseño": "note/marimba",
+  "nota": "G3"
+ },
+ "marimba_G4": {
+  "diseño": "note/marimba",
+  "nota": "G4"
+ },
+ "pagina": {
+  "diseño": "paper/page"
+ },
+ "papel": {
+  "diseño": "slide/paper"
+ },
+ "posar": {
+  "diseño": "thump/soft"
+ },
+ "sonaja": {
+  "diseño": "shaker/tick"
+ },
+ "sonaja_larga": {
+  "diseño": "shaker/roll"
+ },
+ "sub": {
+  "diseño": "sub/swell"
+ },
+ "tom": {
+  "diseño": "tom/floor"
+ },
+ "viento": {
+  "diseño": "wind/open"
+ },
+ "viento_alto": {
+  "diseño": "wind/mountain"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "titulo": "El arte mesoamericano: imágenes, poder y cosmovisión",
+ "voz": "es-MX-DaliaNeural",
+ "rate": "+10%",
+ "pitch": "-2Hz",
+ "pronunciacion": {
+  "Pasztory": "Pástori",
+  "mexicas": "meshicas",
+  "Mixteca-Puebla": "Mixteca Puebla",
+  "sociopolítica": "socio-política"
+ },
+ "destacar": [
+  "Esther",
+  "Pasztory",
+  "Mesoamérica",
+  "Preclásico",
+  "Clásico",
+  "Posclásico",
+  "olmecas",
+  "Teotihuacán",
+  "maya",
+  "teotihuacano",
+  "mexicas",
+  "Cacaxtla",
+  "Xochicalco",
+  "Chichén",
+  "Itzá",
+  "Mixteca-Puebla",
+  "poder",
+  "identidades",
+  "creencias",
+  "gobernantes",
+  "deidades"
+ ],
+ "escenas": [
+  {
+   "id": "s1",
+   "nombre": "¿Qué nos dice el arte mesoamericano?",
+   "texto": "¿Qué nos dicen las obras de arte sobre las antiguas sociedades mesoamericanas? Para la historiadora del arte Esther Pasztory, estas imágenes nos permiten comprender sus creencias, valores y formas de organización política."
+  },
+  {
+   "id": "s2",
+   "nombre": "Los orígenes del arte mesoamericano",
+   "texto": "Durante el Preclásico, las comunidades agrícolas elaboraron figurillas de barro vinculadas con prácticas rituales. Posteriormente, los olmecas desarrollaron esculturas monumentales que probablemente representaban a sus gobernantes y expresaban su poder."
+  },
+  {
+   "id": "s3",
+   "nombre": "La diversidad artística del Clásico",
+   "texto": "Durante el Clásico, las sociedades mesoamericanas desarrollaron estilos artísticos regionales. Sus diferencias en la escultura, la pintura y la arquitectura expresaban identidades culturales propias, aunque mantenían relaciones políticas, comerciales y rituales."
+  },
+  {
+   "id": "s4",
+   "nombre": "Teotihuacán y los mayas",
+   "texto": "Mientras el arte maya destacó por representar gobernantes, acontecimientos históricos y dinastías, el arte teotihuacano privilegió las formas abstractas, las deidades y las figuras humanas anónimas. Pasztory interpreta estas diferencias como expresiones de distintas formas de organización sociopolítica."
+  },
+  {
+   "id": "s5",
+   "nombre": "Interacción y transformación artística",
+   "texto": "Tras el declive de Teotihuacán, centros como Cacaxtla, Xochicalco y Chichén Itzá combinaron elementos de diferentes tradiciones artísticas, reflejando las transformaciones y relaciones culturales de Mesoamérica."
+  },
+  {
+   "id": "s6",
+   "nombre": "El arte durante el Posclásico",
+   "texto": "Durante el Posclásico, la circulación de manuscritos, cerámica y objetos suntuarios favoreció la difusión de tradiciones como la Mixteca-Puebla, cuyos símbolos funcionaron como un lenguaje visual compartido entre distintas sociedades."
+  },
+  {
+   "id": "s7",
+   "nombre": "El arte imperial mexica",
+   "texto": "Los mexicas recuperaron elementos de tradiciones anteriores y desarrollaron un estilo escultórico propio, en el que convergieron el naturalismo, el simbolismo religioso y la legitimación del poder imperial."
+  },
+  {
+   "id": "s8",
+   "nombre": "Reflexión final",
+   "texto": "El arte mesoamericano fue una forma de comunicar ideas, construir identidades y expresar distintas concepciones del mundo."
+  }
+ ],
+ "unir": [
+  "chichén itzá",
+  "esther pasztory",
+  "tradiciones anteriores",
+  "lenguaje visual",
+  "visual compartido",
+  "simbolismo religioso",
+  "objetos suntuarios",
+  "figuras humanas",
+  "humanas anónimas",
+  "distintas sociedades",
+  "distintas formas",
+  "poder imperial",
+  "elaboraron figurillas",
+  "figurillas de",
+  "arte teotihuacano",
+  "arte maya",
+  "identidades culturales",
+  "culturales propias"
+ ]
+}

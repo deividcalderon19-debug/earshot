@@ -1,0 +1,16 @@
+// Render final por tramos reanudables:  node tools/render.mjs [cuadros por tramo = 260]
+// Cada tramo queda en out/tramos; si se interrumpe, al repetir la orden solo se hacen los que faltan.
+// Al terminar une los tramos, añade la mezcla y deja el archivo para redes en entregables/.
+import { execFileSync } from "node:child_process"; import { existsSync, mkdirSync, renameSync, writeFileSync } from "node:fs"; import path from "node:path"; import { bundle } from "@remotion/bundler"; import { renderMedia, selectComposition } from "@remotion/renderer";
+const R = path.resolve(import.meta.dirname, ".."), out = path.join(R, "out"), dir = path.join(out, "tramos"), paso = Number(process.argv[2] ?? 260); mkdirSync(dir, { recursive: true });
+const paquete = path.join(out, "paquete-final"); if (!existsSync(paquete)) await bundle({ entryPoint: path.join(R, "src/index.ts"), outDir: paquete, publicDir: path.join(R, "public") });
+const chrome = process.env.REMOTION_CHROME ?? "/opt/pw-browsers/headless_shell_as_downloaded/chrome-headless-shell", o = { serveUrl: paquete, browserExecutable: existsSync(chrome) ? chrome : null, chromiumOptions: { gl: process.env.GL ?? "swangle" }, timeoutInMilliseconds: 180000, inputProps: { audio: false } };
+const comp = await selectComposition({ ...o, id: "ArteMesoamericano" }), n = comp.durationInFrames, tramos = []; for (let a = 0; a < n; a += paso) tramos.push([a, Math.min(n, a + paso) - 1]);
+for (const [a, b] of tramos) {
+  const f = path.join(dir, `${String(a).padStart(5, "0")}.mp4`); if (existsSync(f)) continue; const t = Date.now(), tmp = f.replace(".mp4", ".parcial.mp4");
+  await renderMedia({ ...o, composition: comp, frameRange: [a, b], codec: "h264", crf: 14, pixelFormat: "yuv420p", colorSpace: "bt709", imageFormat: "jpeg", jpegQuality: 96, muted: true, concurrency: Number(process.env.C ?? 3), outputLocation: tmp, onBrowserLog: (l) => l.type === "error" && console.log("navegador:", l.text.slice(0, 300)) });
+  renameSync(tmp, f); console.log(`tramo ${a}-${b} de ${n}: ${((Date.now() - t) / 1000 / (b - a + 1)).toFixed(2)} s por cuadro`);
+}
+writeFileSync(path.join(dir, "lista.txt"), tramos.map(([a]) => `file '${String(a).padStart(5, "0")}.mp4'`).join("\n")); const ff = (...a) => execFileSync("ffmpeg", ["-y", "-v", "error", ...a], { stdio: "inherit" }); mkdirSync(path.join(R, "entregables"), { recursive: true });
+ff("-f", "concat", "-safe", "0", "-i", path.join(dir, "lista.txt"), "-i", path.join(R, "public/audio/mezcla.flac"), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-maxrate", "12M", "-bufsize", "24M", "-profile:v", "high", "-level", "4.2", "-pix_fmt", "yuv420p", "-r", "30", "-g", "60", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-shortest", "-movflags", "+faststart", path.join(R, "entregables/chronax-arte-mesoamericano.mp4"));
+console.log("listo: entregables/chronax-arte-mesoamericano.mp4");

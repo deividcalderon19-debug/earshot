@@ -20,7 +20,7 @@ export const Titulo: React.FC<{ fijo?: boolean }> = ({ fijo }) => {
         <div style={{ height: 3, width: 210 * rampa(t, 0.55, 1.3), background: C.terracota, margin: "14px 0 18px 4px", opacity: k }} />
         <Linea t={t} a={0.6} b={fin} estilo={{ fontFamily: F.sans, fontWeight: 500, fontSize: 37, color: C.hueso, letterSpacing: "0.005em", textShadow: "0 2px 4px rgba(4,7,8,.9), 0 0 18px rgba(4,7,8,.8)" }}>Imágenes, poder y cosmovisión</Linea>
       </div>
-      {!fijo && <div style={{ position: "absolute", left: 0, width: W, top: 1446, textAlign: "center", opacity: pulso(t, 0.9, fin - 0.1, 0.4) , fontFamily: F.sans, fontWeight: 500, fontSize: 24, color: C.hueso, textShadow: "0 1px 4px rgba(0,0,0,.95), 0 0 16px rgba(4,7,8,.8)" }}>Cabeza colosal 6 de San Lorenzo · Escaneo 3D: carrollths, CC BY</div>}
+      {!fijo && <div style={{ position: "absolute", left: 0, width: W, top: 1446, textAlign: "center", opacity: pulso(t, 0.9, 3.75, 0.4) , fontFamily: F.sans, fontWeight: 500, fontSize: 24, color: C.hueso, textShadow: "0 1px 4px rgba(0,0,0,.95), 0 0 16px rgba(4,7,8,.8)" }}>Cabeza colosal 6 de San Lorenzo · Escaneo 3D: carrollths, CC BY</div>}
     </AbsoluteFill>
   );
 };

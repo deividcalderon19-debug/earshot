@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { ETIQUETAS, MAYA, TEO, type Etiqueta } from "../data/etiquetas";
-import { dice, esc, pulso, rampa } from "../lib/tiempo";
+import { dice, esc, pulso, rampa, une, velo } from "../lib/tiempo";
 import { corteS4 } from "../mundo/vistas/s4";
 import { C, F, FPS, H, SEGURA, W } from "../theme";
 
@@ -26,8 +26,9 @@ const Bloque: React.FC<{ e: Etiqueta; t: number; compacto?: boolean }> = ({ e, t
   );
 };
 
+const VELADOS = une([{ ini: 5.35, fin: 5.75 }, ...ETIQUETAS.filter((e) => e.nombre)], 1.2);
 export const Etiquetas: React.FC = () => {
-  const t = useCurrentFrame() / FPS; const visibles = ETIQUETAS.filter((e) => t >= e.ini && t < e.fin); const k = Math.max(0, ...visibles.filter((e) => e.nombre).map((e) => pulso(t, e.ini - 0.1, e.fin + 0.1, 0.25)));
+  const t = useCurrentFrame() / FPS; const visibles = ETIQUETAS.filter((e) => t >= e.ini && t < e.fin); const k = velo(t, VELADOS, 0.45);
   return (
     <AbsoluteFill>
       <AbsoluteFill style={{ opacity: k, background: "linear-gradient(to bottom, rgba(6,9,10,.74) 0px, rgba(6,9,10,.62) 330px, rgba(6,9,10,.28) 480px, rgba(6,9,10,0) 640px)" }} />
@@ -38,10 +39,10 @@ export const Etiquetas: React.FC = () => {
 
 export const EtiquetasS4: React.FC = () => {
   const t = useCurrentFrame() / FPS, e = esc("s4"); if (t < e.ini - 0.4 || t > e.fin + 0.4) return null; const y = corteS4(t) * H, a = pulso(t, e.ini - 0.1, e.fin + 0.2, 0.35); const p = dice("s4", "Pasztory"), q = pulso(t, p + 0.3, e.fin + 0.05, 0.4);
-  const velo = (alto: number): React.CSSProperties => ({ position: "absolute", left: 0, width: W, height: alto, background: "linear-gradient(to bottom, rgba(6,9,10,.72), rgba(6,9,10,.5) 55%, rgba(6,9,10,0))" });
+  const banda = (alto: number): React.CSSProperties => ({ position: "absolute", left: 0, width: W, height: alto, background: "linear-gradient(to bottom, rgba(6,9,10,.72), rgba(6,9,10,.5) 55%, rgba(6,9,10,0))" });
   return (
     <AbsoluteFill>
-      <div style={{ ...velo(540), top: 0, opacity: a }} /><div style={{ ...velo(230), top: y, opacity: a }} />
+      <div style={{ ...banda(540), top: 0, opacity: a }} /><div style={{ ...banda(230), top: y, opacity: a }} />
       <div style={{ position: "absolute", left: 0, top: y - 1.5, width: W, height: 3, opacity: a, background: `linear-gradient(to right, rgba(227,189,106,0), ${C.dorado} 18%, ${C.dorado} 82%, rgba(227,189,106,0))` }} />
       {TEO.filter((x) => t >= x.ini && t < x.fin).map((x) => <div key={x.ini} style={{ position: "absolute", left: SEGURA.left, top: SEGURA.top }}><Bloque e={x} t={t} compacto /></div>)}
       {MAYA.filter((x) => t >= x.ini && t < x.fin).map((x) => <div key={x.ini} style={{ position: "absolute", left: SEGURA.left, top: y + (q > 0 ? 26 + 26 * q : 26) }}><Bloque e={x} t={t} compacto /></div>)}

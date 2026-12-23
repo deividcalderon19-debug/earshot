@@ -28,3 +28,10 @@ export const azar = (sem: number) => {
   let s = sem >>> 0;
   return () => { s = (s + 0x6d2b79f5) >>> 0; let x = s; x = Math.imul(x ^ (x >>> 15), x | 1); x ^= x + Math.imul(x ^ (x >>> 7), x | 61); return ((x ^ (x >>> 14)) >>> 0) / 4294967296; };
 };
+
+/** Une intervalos separados por menos de `hueco` segundos: sirve para que un velo no parpadee entre dos textos seguidos. */
+export const une = (xs: { ini: number; fin: number }[], hueco: number) => [...xs].sort((a, b) => a.ini - b.ini).reduce<{ ini: number; fin: number }[]>((r, x) => {
+  const u = r[r.length - 1]; if (u && x.ini - u.fin < hueco) u.fin = Math.max(u.fin, x.fin); else r.push({ ini: x.ini, fin: x.fin }); return r;
+}, []);
+/** Opacidad de un velo: 1 dentro de cada intervalo, con entrada y salida graduales por fuera. */
+export const velo = (t: number, xs: { ini: number; fin: number }[], d: number) => Math.max(0, ...xs.map((x) => Math.min(rampa(t, x.ini - d, x.ini), 1 - rampa(t, x.fin, x.fin + d))));

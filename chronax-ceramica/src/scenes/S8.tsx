@@ -93,7 +93,9 @@ const Cierre: React.FC<{at: number}> = ({at}) => {
 				<div style={{fontSize: 23, lineHeight: 1.42, marginTop: 10, opacity: 0.88}}>
 					Fotografías: The Metropolitan Museum of Art (CC0); FA2010, Kimbell Art Museum (dominio público).
 					<br />
-					Relieve: Terrain Tiles, con datos de INEGI (Continental relief, 2016). Límites: Natural Earth.
+					Relieve: Terrain Tiles, con datos de INEGI (Continental relief, 2016).
+					<br />
+					Límites estatales: Natural Earth.
 					<br />
 					Modelos y animaciones: Chronax. Voz sintética: Dalia, de Microsoft.
 				</div>

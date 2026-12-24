@@ -1,0 +1,3217 @@
+{
+ "fps": 30,
+ "totalSeconds": 93.951,
+ "totalFrames": 2819,
+ "narration": [
+  {
+   "id": "s1",
+   "file": "audio/narracion/s1.mp3",
+   "fileStart": 0.651,
+   "speechStart": 0.75,
+   "speechEnd": 6.441,
+   "fileDur": 6.648
+  },
+  {
+   "id": "s2",
+   "file": "audio/narracion/s2.mp3",
+   "fileStart": 8.142,
+   "speechStart": 8.241,
+   "speechEnd": 21.007,
+   "fileDur": 13.704
+  },
+  {
+   "id": "s3",
+   "file": "audio/narracion/s3.mp3",
+   "fileStart": 21.458,
+   "speechStart": 21.557,
+   "speechEnd": 33.327,
+   "fileDur": 12.72
+  },
+  {
+   "id": "s4",
+   "file": "audio/narracion/s4.mp3",
+   "fileStart": 33.778,
+   "speechStart": 33.877,
+   "speechEnd": 42.129,
+   "fileDur": 9.216
+  },
+  {
+   "id": "s5",
+   "file": "audio/narracion/s5.mp3",
+   "fileStart": 42.58,
+   "speechStart": 42.679,
+   "speechEnd": 51.708,
+   "fileDur": 9.984
+  },
+  {
+   "id": "s6",
+   "file": "audio/narracion/s6.mp3",
+   "fileStart": 53.409,
+   "speechStart": 53.508,
+   "speechEnd": 65.508,
+   "fileDur": 12.936
+  },
+  {
+   "id": "s7",
+   "file": "audio/narracion/s7.mp3",
+   "fileStart": 66.609,
+   "speechStart": 66.708,
+   "speechEnd": 76.999,
+   "fileDur": 11.232
+  },
+  {
+   "id": "s8",
+   "file": "audio/narracion/s8.mp3",
+   "fileStart": 77.5,
+   "speechStart": 77.599,
+   "speechEnd": 86.251,
+   "fileDur": 9.6
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "from": 0.0,
+   "to": 7.791
+  },
+  {
+   "id": "s2",
+   "from": 7.791,
+   "to": 21.107
+  },
+  {
+   "id": "s3",
+   "from": 21.107,
+   "to": 33.427
+  },
+  {
+   "id": "s4",
+   "from": 33.427,
+   "to": 42.229
+  },
+  {
+   "id": "s5",
+   "from": 42.229,
+   "to": 53.058
+  },
+  {
+   "id": "s6",
+   "from": 53.058,
+   "to": 66.258
+  },
+  {
+   "id": "s7",
+   "from": 66.258,
+   "to": 77.149
+  },
+  {
+   "id": "s8",
+   "from": 77.149,
+   "to": 93.951
+  }
+ ],
+ "words": [
+  {
+   "scene": "s1",
+   "i": 0,
+   "text": "¿Sabías",
+   "t0": 0.75,
+   "t1": 1.175,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 1,
+   "text": "que",
+   "t0": 1.186,
+   "t1": 1.271,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 2,
+   "text": "un",
+   "t0": 1.284,
+   "t1": 1.369,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 3,
+   "text": "pequeño",
+   "t0": 1.381,
+   "t1": 1.721,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 4,
+   "text": "fragmento",
+   "t0": 1.733,
+   "t1": 2.182,
+   "hl": true
+  },
+  {
+   "scene": "s1",
+   "i": 5,
+   "text": "de",
+   "t0": 2.194,
+   "t1": 2.291,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 6,
+   "text": "barro",
+   "t0": 2.303,
+   "t1": 2.594,
+   "hl": true
+  },
+  {
+   "scene": "s1",
+   "i": 7,
+   "text": "puede",
+   "t0": 2.606,
+   "t1": 2.837,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 8,
+   "text": "revelar",
+   "t0": 2.849,
+   "t1": 3.201,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 9,
+   "text": "información",
+   "t0": 3.213,
+   "t1": 3.82,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 10,
+   "text": "sobre",
+   "t0": 3.832,
+   "t1": 4.026,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 11,
+   "text": "sociedades",
+   "t0": 4.038,
+   "t1": 4.645,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 12,
+   "text": "que",
+   "t0": 4.657,
+   "t1": 4.737,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 13,
+   "text": "existieron",
+   "t0": 4.73,
+   "t1": 5.313,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 14,
+   "text": "hace",
+   "t0": 5.325,
+   "t1": 5.507,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 15,
+   "text": "miles",
+   "t0": 5.519,
+   "t1": 5.847,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 16,
+   "text": "de",
+   "t0": 5.859,
+   "t1": 5.968,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 17,
+   "text": "años?",
+   "t0": 5.98,
+   "t1": 6.441,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 0,
+   "text": "En",
+   "t0": 8.241,
+   "t1": 8.362,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 1,
+   "text": "Mesoamérica,",
+   "t0": 8.374,
+   "t1": 8.969,
+   "hl": true
+  },
+  {
+   "scene": "s2",
+   "i": 2,
+   "text": "la",
+   "t0": 9.296,
+   "t1": 9.376,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 3,
+   "text": "cerámica",
+   "t0": 9.369,
+   "t1": 9.83,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 4,
+   "text": "fue",
+   "t0": 9.842,
+   "t1": 10.0,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 5,
+   "text": "utilizada",
+   "t0": 10.012,
+   "t1": 10.643,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 6,
+   "text": "para",
+   "t0": 10.656,
+   "t1": 10.838,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 7,
+   "text": "preparar",
+   "t0": 10.85,
+   "t1": 11.287,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 8,
+   "text": "alimentos,",
+   "t0": 11.299,
+   "t1": 11.954,
+   "hl": true
+  },
+  {
+   "scene": "s2",
+   "i": 9,
+   "text": "almacenar",
+   "t0": 12.185,
+   "t1": 12.707,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 10,
+   "text": "productos",
+   "t0": 12.719,
+   "t1": 13.277,
+   "hl": true
+  },
+  {
+   "scene": "s2",
+   "i": 11,
+   "text": "y",
+   "t0": 13.289,
+   "t1": 13.369,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 12,
+   "text": "realizar",
+   "t0": 13.374,
+   "t1": 13.872,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 13,
+   "text": "ceremonias",
+   "t0": 13.884,
+   "t1": 14.442,
+   "hl": true
+  },
+  {
+   "scene": "s2",
+   "i": 14,
+   "text": "religiosas.",
+   "t0": 14.454,
+   "t1": 15.219,
+   "hl": true
+  },
+  {
+   "scene": "s2",
+   "i": 15,
+   "text": "Su",
+   "t0": 16.067,
+   "t1": 16.213,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 16,
+   "text": "resistencia",
+   "t0": 16.225,
+   "t1": 16.868,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 17,
+   "text": "al",
+   "t0": 16.88,
+   "t1": 17.001,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 18,
+   "text": "paso",
+   "t0": 17.013,
+   "t1": 17.256,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 19,
+   "text": "del",
+   "t0": 17.268,
+   "t1": 17.426,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 20,
+   "text": "tiempo",
+   "t0": 17.438,
+   "t1": 17.681,
+   "hl": true
+  },
+  {
+   "scene": "s2",
+   "i": 21,
+   "text": "la",
+   "t0": 17.693,
+   "t1": 17.802,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 22,
+   "text": "convierte",
+   "t0": 17.814,
+   "t1": 18.409,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 23,
+   "text": "en",
+   "t0": 18.421,
+   "t1": 18.53,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 24,
+   "text": "una",
+   "t0": 18.542,
+   "t1": 18.663,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 25,
+   "text": "importante",
+   "t0": 18.676,
+   "t1": 19.222,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 26,
+   "text": "fuente",
+   "t0": 19.234,
+   "t1": 19.537,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 27,
+   "text": "de",
+   "t0": 19.55,
+   "t1": 19.63,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 28,
+   "text": "información",
+   "t0": 19.623,
+   "t1": 20.23,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 29,
+   "text": "arqueológica.",
+   "t0": 20.242,
+   "t1": 21.007,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 0,
+   "text": "Los",
+   "t0": 21.557,
+   "t1": 21.727,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 1,
+   "text": "arqueólogos",
+   "t0": 21.739,
+   "t1": 22.346,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 2,
+   "text": "analizan",
+   "t0": 22.357,
+   "t1": 22.879,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 3,
+   "text": "la",
+   "t0": 22.891,
+   "t1": 22.971,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 4,
+   "text": "forma,",
+   "t0": 22.976,
+   "t1": 23.316,
+   "hl": true
+  },
+  {
+   "scene": "s3",
+   "i": 5,
+   "text": "el",
+   "t0": 23.632,
+   "t1": 23.766,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 6,
+   "text": "material",
+   "t0": 23.777,
+   "t1": 24.262,
+   "hl": true
+  },
+  {
+   "scene": "s3",
+   "i": 7,
+   "text": "y",
+   "t0": 24.275,
+   "t1": 24.355,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 8,
+   "text": "la",
+   "t0": 24.336,
+   "t1": 24.445,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 9,
+   "text": "decoración",
+   "t0": 24.457,
+   "t1": 25.064,
+   "hl": true
+  },
+  {
+   "scene": "s3",
+   "i": 10,
+   "text": "de",
+   "t0": 25.076,
+   "t1": 25.156,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 11,
+   "text": "las",
+   "t0": 25.149,
+   "t1": 25.307,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 12,
+   "text": "vasijas.",
+   "t0": 25.319,
+   "t1": 25.986,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 13,
+   "text": "Al",
+   "t0": 26.834,
+   "t1": 26.968,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 14,
+   "text": "comparar",
+   "t0": 26.98,
+   "t1": 27.332,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 15,
+   "text": "estas",
+   "t0": 27.344,
+   "t1": 27.611,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 16,
+   "text": "características",
+   "t0": 27.623,
+   "t1": 28.436,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 17,
+   "text": "con",
+   "t0": 28.448,
+   "t1": 28.594,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 18,
+   "text": "ejemplares",
+   "t0": 28.606,
+   "t1": 29.164,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 19,
+   "text": "de",
+   "t0": 29.176,
+   "t1": 29.261,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 20,
+   "text": "contextos",
+   "t0": 29.274,
+   "t1": 29.784,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 21,
+   "text": "conocidos,",
+   "t0": 29.795,
+   "t1": 30.426,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 22,
+   "text": "pueden",
+   "t0": 30.572,
+   "t1": 30.79,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 23,
+   "text": "aproximarse",
+   "t0": 30.803,
+   "t1": 31.458,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 24,
+   "text": "a",
+   "t0": 31.47,
+   "t1": 31.55,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 25,
+   "text": "su",
+   "t0": 31.507,
+   "t1": 31.604,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 26,
+   "text": "antigüedad",
+   "t0": 31.616,
+   "t1": 32.174,
+   "hl": true
+  },
+  {
+   "scene": "s3",
+   "i": 27,
+   "text": "y",
+   "t0": 32.186,
+   "t1": 32.266,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 28,
+   "text": "filiación",
+   "t0": 32.247,
+   "t1": 32.817,
+   "hl": true
+  },
+  {
+   "scene": "s3",
+   "i": 29,
+   "text": "cultural.",
+   "t0": 32.829,
+   "t1": 33.327,
+   "hl": true
+  },
+  {
+   "scene": "s4",
+   "i": 0,
+   "text": "Las",
+   "t0": 33.877,
+   "t1": 34.011,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 1,
+   "text": "diferencias",
+   "t0": 34.022,
+   "t1": 34.52,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 2,
+   "text": "entre",
+   "t0": 34.532,
+   "t1": 34.726,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 3,
+   "text": "los",
+   "t0": 34.738,
+   "t1": 34.896,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 4,
+   "text": "estilos",
+   "t0": 34.908,
+   "t1": 35.236,
+   "hl": true
+  },
+  {
+   "scene": "s4",
+   "i": 5,
+   "text": "cerámicos",
+   "t0": 35.248,
+   "t1": 35.758,
+   "hl": true
+  },
+  {
+   "scene": "s4",
+   "i": 6,
+   "text": "también",
+   "t0": 35.77,
+   "t1": 36.061,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 7,
+   "text": "permiten",
+   "t0": 36.073,
+   "t1": 36.449,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 8,
+   "text": "estudiar",
+   "t0": 36.461,
+   "t1": 36.862,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 9,
+   "text": "las",
+   "t0": 36.874,
+   "t1": 37.008,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 10,
+   "text": "tradiciones",
+   "t0": 37.02,
+   "t1": 37.554,
+   "hl": true
+  },
+  {
+   "scene": "s4",
+   "i": 11,
+   "text": "regionales",
+   "t0": 37.566,
+   "t1": 38.136,
+   "hl": true
+  },
+  {
+   "scene": "s4",
+   "i": 12,
+   "text": "y",
+   "t0": 38.148,
+   "t1": 38.228,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 13,
+   "text": "plantear",
+   "t0": 38.209,
+   "t1": 38.658,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 14,
+   "text": "preguntas",
+   "t0": 38.67,
+   "t1": 39.107,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 15,
+   "text": "sobre",
+   "t0": 39.119,
+   "t1": 39.325,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 16,
+   "text": "las",
+   "t0": 39.338,
+   "t1": 39.484,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 17,
+   "text": "relaciones",
+   "t0": 39.495,
+   "t1": 40.053,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 18,
+   "text": "entre",
+   "t0": 40.066,
+   "t1": 40.284,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 19,
+   "text": "distintos",
+   "t0": 40.296,
+   "t1": 40.842,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 20,
+   "text": "pueblos",
+   "t0": 40.855,
+   "t1": 41.171,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 21,
+   "text": "mesoamericanos.",
+   "t0": 41.182,
+   "t1": 42.129,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 0,
+   "text": "Los",
+   "t0": 42.679,
+   "t1": 42.849,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 1,
+   "text": "alfareros",
+   "t0": 42.861,
+   "t1": 43.262,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 2,
+   "text": "mesoamericanos",
+   "t0": 43.273,
+   "t1": 44.038,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 3,
+   "text": "desarrollaron",
+   "t0": 44.05,
+   "t1": 44.681,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 4,
+   "text": "diversas",
+   "t0": 44.693,
+   "t1": 45.166,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 5,
+   "text": "técnicas",
+   "t0": 45.179,
+   "t1": 45.628,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 6,
+   "text": "de",
+   "t0": 45.64,
+   "t1": 45.72,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 7,
+   "text": "manufactura,",
+   "t0": 45.725,
+   "t1": 46.368,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 8,
+   "text": "como",
+   "t0": 46.598,
+   "t1": 46.792,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 9,
+   "text": "el",
+   "t0": 46.805,
+   "t1": 46.885,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 10,
+   "text": "modelado",
+   "t0": 46.89,
+   "t1": 47.351,
+   "hl": true
+  },
+  {
+   "scene": "s5",
+   "i": 11,
+   "text": "manual,",
+   "t0": 47.363,
+   "t1": 47.727,
+   "hl": true
+  },
+  {
+   "scene": "s5",
+   "i": 12,
+   "text": "el",
+   "t0": 48.043,
+   "t1": 48.164,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 13,
+   "text": "uso",
+   "t0": 48.176,
+   "t1": 48.358,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 14,
+   "text": "de",
+   "t0": 48.37,
+   "t1": 48.467,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 15,
+   "text": "moldes",
+   "t0": 48.479,
+   "t1": 48.928,
+   "hl": true
+  },
+  {
+   "scene": "s5",
+   "i": 16,
+   "text": "y",
+   "t0": 48.941,
+   "t1": 49.021,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 17,
+   "text": "la",
+   "t0": 48.989,
+   "t1": 49.098,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 18,
+   "text": "construcción",
+   "t0": 49.111,
+   "t1": 49.742,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 19,
+   "text": "de",
+   "t0": 49.754,
+   "t1": 49.834,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 20,
+   "text": "vasijas",
+   "t0": 49.827,
+   "t1": 50.325,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 21,
+   "text": "mediante",
+   "t0": 50.336,
+   "t1": 50.749,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 22,
+   "text": "rollos",
+   "t0": 50.761,
+   "t1": 51.125,
+   "hl": true
+  },
+  {
+   "scene": "s5",
+   "i": 23,
+   "text": "de",
+   "t0": 51.137,
+   "t1": 51.217,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 24,
+   "text": "arcilla.",
+   "t0": 51.21,
+   "t1": 51.708,
+   "hl": true
+  },
+  {
+   "scene": "s6",
+   "i": 0,
+   "text": "Las",
+   "t0": 53.508,
+   "t1": 53.642,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 1,
+   "text": "decoraciones",
+   "t0": 53.653,
+   "t1": 54.248,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 2,
+   "text": "podían",
+   "t0": 54.26,
+   "t1": 54.588,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 3,
+   "text": "expresar",
+   "t0": 54.6,
+   "t1": 55.085,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 4,
+   "text": "elementos",
+   "t0": 55.097,
+   "t1": 55.595,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 5,
+   "text": "religiosos,",
+   "t0": 55.607,
+   "t1": 56.226,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 6,
+   "text": "símbolos",
+   "t0": 56.554,
+   "t1": 57.088,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 7,
+   "text": "y",
+   "t0": 57.1,
+   "t1": 57.18,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 8,
+   "text": "representaciones",
+   "t0": 57.185,
+   "t1": 58.047,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 9,
+   "text": "de",
+   "t0": 58.058,
+   "t1": 58.138,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 10,
+   "text": "la",
+   "t0": 58.143,
+   "t1": 58.24,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 11,
+   "text": "vida",
+   "t0": 58.253,
+   "t1": 58.52,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 12,
+   "text": "social.",
+   "t0": 58.532,
+   "t1": 59.005,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 13,
+   "text": "Entre",
+   "t0": 59.853,
+   "t1": 60.084,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 14,
+   "text": "las",
+   "t0": 60.096,
+   "t1": 60.266,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 15,
+   "text": "técnicas",
+   "t0": 60.278,
+   "t1": 60.727,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 16,
+   "text": "utilizadas",
+   "t0": 60.739,
+   "t1": 61.37,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 17,
+   "text": "se",
+   "t0": 61.382,
+   "t1": 61.462,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 18,
+   "text": "encuentran",
+   "t0": 61.467,
+   "t1": 61.928,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 19,
+   "text": "la",
+   "t0": 61.941,
+   "t1": 62.021,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 20,
+   "text": "incisión,",
+   "t0": 62.001,
+   "t1": 62.486,
+   "hl": true
+  },
+  {
+   "scene": "s6",
+   "i": 21,
+   "text": "la",
+   "t0": 62.814,
+   "t1": 62.899,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 22,
+   "text": "policromía,",
+   "t0": 62.911,
+   "t1": 63.639,
+   "hl": true
+  },
+  {
+   "scene": "s6",
+   "i": 23,
+   "text": "el",
+   "t0": 63.894,
+   "t1": 64.064,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 24,
+   "text": "calado",
+   "t0": 64.076,
+   "t1": 64.537,
+   "hl": true
+  },
+  {
+   "scene": "s6",
+   "i": 25,
+   "text": "y",
+   "t0": 64.55,
+   "t1": 64.659,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 26,
+   "text": "el",
+   "t0": 64.671,
+   "t1": 64.78,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 27,
+   "text": "pastillaje.",
+   "t0": 64.792,
+   "t1": 65.508,
+   "hl": true
+  },
+  {
+   "scene": "s7",
+   "i": 0,
+   "text": "Mediante",
+   "t0": 66.708,
+   "t1": 67.084,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 1,
+   "text": "la",
+   "t0": 67.096,
+   "t1": 67.205,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 2,
+   "text": "termoluminiscencia,",
+   "t0": 67.217,
+   "t1": 68.212,
+   "hl": true
+  },
+  {
+   "scene": "s7",
+   "i": 3,
+   "text": "los",
+   "t0": 68.516,
+   "t1": 68.625,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 4,
+   "text": "especialistas",
+   "t0": 68.637,
+   "t1": 69.292,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 5,
+   "text": "pueden",
+   "t0": 69.305,
+   "t1": 69.536,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 6,
+   "text": "estimar",
+   "t0": 69.547,
+   "t1": 69.899,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 7,
+   "text": "el",
+   "t0": 69.911,
+   "t1": 70.032,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 8,
+   "text": "tiempo",
+   "t0": 70.045,
+   "t1": 70.3,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 9,
+   "text": "transcurrido",
+   "t0": 70.312,
+   "t1": 70.992,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 10,
+   "text": "desde",
+   "t0": 71.004,
+   "t1": 71.247,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 11,
+   "text": "la",
+   "t0": 71.258,
+   "t1": 71.379,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 12,
+   "text": "última",
+   "t0": 71.392,
+   "t1": 71.768,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 13,
+   "text": "cocción",
+   "t0": 71.78,
+   "t1": 72.181,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 14,
+   "text": "intensa",
+   "t0": 72.193,
+   "t1": 72.666,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 15,
+   "text": "de",
+   "t0": 72.678,
+   "t1": 72.787,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 16,
+   "text": "una",
+   "t0": 72.8,
+   "t1": 73.031,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 17,
+   "text": "pieza,",
+   "t0": 73.043,
+   "t1": 73.346,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 18,
+   "text": "midiendo",
+   "t0": 73.625,
+   "t1": 73.977,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 19,
+   "text": "la",
+   "t0": 73.989,
+   "t1": 74.135,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 20,
+   "text": "energía",
+   "t0": 74.147,
+   "t1": 74.596,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 21,
+   "text": "liberada",
+   "t0": 74.608,
+   "t1": 75.045,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 22,
+   "text": "en",
+   "t0": 75.057,
+   "t1": 75.154,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 23,
+   "text": "forma",
+   "t0": 75.166,
+   "t1": 75.494,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 24,
+   "text": "de",
+   "t0": 75.506,
+   "t1": 75.603,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 25,
+   "text": "luz",
+   "t0": 75.615,
+   "t1": 75.797,
+   "hl": true
+  },
+  {
+   "scene": "s7",
+   "i": 26,
+   "text": "al",
+   "t0": 75.809,
+   "t1": 75.906,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 27,
+   "text": "calentar",
+   "t0": 75.919,
+   "t1": 76.356,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 28,
+   "text": "una",
+   "t0": 76.368,
+   "t1": 76.526,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 29,
+   "text": "muestra.",
+   "t0": 76.538,
+   "t1": 76.999,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 0,
+   "text": "Por",
+   "t0": 77.599,
+   "t1": 77.745,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 1,
+   "text": "eso,",
+   "t0": 77.756,
+   "t1": 78.011,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 2,
+   "text": "incluso",
+   "t0": 78.315,
+   "t1": 78.752,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 3,
+   "text": "el",
+   "t0": 78.764,
+   "t1": 78.861,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 4,
+   "text": "más",
+   "t0": 78.873,
+   "t1": 79.067,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 5,
+   "text": "pequeño",
+   "t0": 79.079,
+   "t1": 79.419,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 6,
+   "text": "tepalcate",
+   "t0": 79.431,
+   "t1": 80.014,
+   "hl": true
+  },
+  {
+   "scene": "s8",
+   "i": 7,
+   "text": "puede",
+   "t0": 80.026,
+   "t1": 80.22,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 8,
+   "text": "aportar",
+   "t0": 80.232,
+   "t1": 80.608,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 9,
+   "text": "información",
+   "t0": 80.62,
+   "t1": 81.227,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 10,
+   "text": "sobre",
+   "t0": 81.239,
+   "t1": 81.445,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 11,
+   "text": "las",
+   "t0": 81.458,
+   "t1": 81.64,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 12,
+   "text": "actividades,",
+   "t0": 81.652,
+   "t1": 82.404,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 13,
+   "text": "las",
+   "t0": 82.635,
+   "t1": 82.769,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 14,
+   "text": "creencias",
+   "t0": 82.781,
+   "t1": 83.315,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 15,
+   "text": "y",
+   "t0": 83.327,
+   "t1": 83.407,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 16,
+   "text": "las",
+   "t0": 83.375,
+   "t1": 83.557,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 17,
+   "text": "formas",
+   "t0": 83.569,
+   "t1": 83.909,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 18,
+   "text": "de",
+   "t0": 83.921,
+   "t1": 84.001,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 19,
+   "text": "vida",
+   "t0": 84.006,
+   "t1": 84.261,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 20,
+   "text": "de",
+   "t0": 84.273,
+   "t1": 84.358,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 21,
+   "text": "los",
+   "t0": 84.37,
+   "t1": 84.54,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 22,
+   "text": "antiguos",
+   "t0": 84.552,
+   "t1": 85.037,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 23,
+   "text": "pueblos",
+   "t0": 85.05,
+   "t1": 85.426,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 24,
+   "text": "de",
+   "t0": 85.438,
+   "t1": 85.518,
+   "hl": false
+  },
+  {
+   "scene": "s8",
+   "i": 25,
+   "text": "Mesoamérica.",
+   "t0": 85.523,
+   "t1": 86.251,
+   "hl": true
+  }
+ ],
+ "cues": [
+  {
+   "scene": "s1",
+   "t0": 0.75,
+   "t1": 2.556,
+   "lines": [
+    [
+     {
+      "text": "¿Sabías",
+      "hl": false,
+      "t0": 0.75
+     },
+     {
+      "text": "que",
+      "hl": false,
+      "t0": 1.186
+     },
+     {
+      "text": "un",
+      "hl": false,
+      "t0": 1.284
+     },
+     {
+      "text": "pequeño",
+      "hl": false,
+      "t0": 1.381
+     }
+    ],
+    [
+     {
+      "text": "fragmento",
+      "hl": true,
+      "t0": 1.733
+     },
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 2.194
+     },
+     {
+      "text": "barro",
+      "hl": true,
+      "t0": 2.303
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s1",
+   "t0": 2.606,
+   "t1": 4.607,
+   "lines": [
+    [
+     {
+      "text": "puede",
+      "hl": false,
+      "t0": 2.606
+     },
+     {
+      "text": "revelar",
+      "hl": false,
+      "t0": 2.849
+     },
+     {
+      "text": "información",
+      "hl": false,
+      "t0": 3.213
+     }
+    ],
+    [
+     {
+      "text": "sobre",
+      "hl": false,
+      "t0": 3.832
+     },
+     {
+      "text": "sociedades",
+      "hl": false,
+      "t0": 4.038
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s1",
+   "t0": 4.657,
+   "t1": 7.041,
+   "lines": [
+    [
+     {
+      "text": "que",
+      "hl": false,
+      "t0": 4.657
+     },
+     {
+      "text": "existieron",
+      "hl": false,
+      "t0": 4.73
+     }
+    ],
+    [
+     {
+      "text": "hace",
+      "hl": false,
+      "t0": 5.325
+     },
+     {
+      "text": "miles",
+      "hl": false,
+      "t0": 5.519
+     },
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 5.859
+     },
+     {
+      "text": "años?",
+      "hl": false,
+      "t0": 5.98
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s2",
+   "t0": 8.241,
+   "t1": 10.606,
+   "lines": [
+    [
+     {
+      "text": "En",
+      "hl": false,
+      "t0": 8.241
+     },
+     {
+      "text": "Mesoamérica,",
+      "hl": true,
+      "t0": 8.374
+     }
+    ],
+    [
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 9.296
+     },
+     {
+      "text": "cerámica",
+      "hl": false,
+      "t0": 9.369
+     },
+     {
+      "text": "fue",
+      "hl": false,
+      "t0": 9.842
+     },
+     {
+      "text": "utilizada",
+      "hl": false,
+      "t0": 10.012
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s2",
+   "t0": 10.656,
+   "t1": 13.239,
+   "lines": [
+    [
+     {
+      "text": "para",
+      "hl": false,
+      "t0": 10.656
+     },
+     {
+      "text": "preparar",
+      "hl": false,
+      "t0": 10.85
+     },
+     {
+      "text": "alimentos,",
+      "hl": true,
+      "t0": 11.299
+     }
+    ],
+    [
+     {
+      "text": "almacenar",
+      "hl": false,
+      "t0": 12.185
+     },
+     {
+      "text": "productos",
+      "hl": true,
+      "t0": 12.719
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s2",
+   "t0": 13.289,
+   "t1": 15.819,
+   "lines": [
+    [
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 13.289
+     },
+     {
+      "text": "realizar",
+      "hl": false,
+      "t0": 13.374
+     }
+    ],
+    [
+     {
+      "text": "ceremonias",
+      "hl": true,
+      "t0": 13.884
+     },
+     {
+      "text": "religiosas.",
+      "hl": true,
+      "t0": 14.454
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s2",
+   "t0": 16.067,
+   "t1": 17.643,
+   "lines": [
+    [
+     {
+      "text": "Su",
+      "hl": false,
+      "t0": 16.067
+     },
+     {
+      "text": "resistencia",
+      "hl": false,
+      "t0": 16.225
+     }
+    ],
+    [
+     {
+      "text": "al",
+      "hl": false,
+      "t0": 16.88
+     },
+     {
+      "text": "paso",
+      "hl": false,
+      "t0": 17.013
+     },
+     {
+      "text": "del",
+      "hl": false,
+      "t0": 17.268
+     },
+     {
+      "text": "tiempo",
+      "hl": true,
+      "t0": 17.438
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s2",
+   "t0": 17.693,
+   "t1": 21.507,
+   "lines": [
+    [
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 17.693
+     },
+     {
+      "text": "convierte",
+      "hl": false,
+      "t0": 17.814
+     },
+     {
+      "text": "en",
+      "hl": false,
+      "t0": 18.421
+     },
+     {
+      "text": "una",
+      "hl": false,
+      "t0": 18.542
+     },
+     {
+      "text": "importante",
+      "hl": false,
+      "t0": 18.676
+     }
+    ],
+    [
+     {
+      "text": "fuente",
+      "hl": false,
+      "t0": 19.234
+     },
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 19.55
+     },
+     {
+      "text": "información",
+      "hl": false,
+      "t0": 19.623
+     },
+     {
+      "text": "arqueológica.",
+      "hl": false,
+      "t0": 20.242
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s3",
+   "t0": 21.557,
+   "t1": 24.225,
+   "lines": [
+    [
+     {
+      "text": "Los",
+      "hl": false,
+      "t0": 21.557
+     },
+     {
+      "text": "arqueólogos",
+      "hl": false,
+      "t0": 21.739
+     },
+     {
+      "text": "analizan",
+      "hl": false,
+      "t0": 22.357
+     }
+    ],
+    [
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 22.891
+     },
+     {
+      "text": "forma,",
+      "hl": true,
+      "t0": 22.976
+     },
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 23.632
+     },
+     {
+      "text": "material",
+      "hl": true,
+      "t0": 23.777
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s3",
+   "t0": 24.275,
+   "t1": 26.586,
+   "lines": [
+    [
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 24.275
+     },
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 24.336
+     },
+     {
+      "text": "decoración",
+      "hl": true,
+      "t0": 24.457
+     }
+    ],
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 25.076
+     },
+     {
+      "text": "las",
+      "hl": false,
+      "t0": 25.149
+     },
+     {
+      "text": "vasijas.",
+      "hl": false,
+      "t0": 25.319
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s3",
+   "t0": 26.834,
+   "t1": 29.126,
+   "lines": [
+    [
+     {
+      "text": "Al",
+      "hl": false,
+      "t0": 26.834
+     },
+     {
+      "text": "comparar",
+      "hl": false,
+      "t0": 26.98
+     },
+     {
+      "text": "estas",
+      "hl": false,
+      "t0": 27.344
+     },
+     {
+      "text": "características",
+      "hl": false,
+      "t0": 27.623
+     }
+    ],
+    [
+     {
+      "text": "con",
+      "hl": false,
+      "t0": 28.448
+     },
+     {
+      "text": "ejemplares",
+      "hl": false,
+      "t0": 28.606
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s3",
+   "t0": 29.176,
+   "t1": 31.42,
+   "lines": [
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 29.176
+     },
+     {
+      "text": "contextos",
+      "hl": false,
+      "t0": 29.274
+     },
+     {
+      "text": "conocidos,",
+      "hl": false,
+      "t0": 29.795
+     }
+    ],
+    [
+     {
+      "text": "pueden",
+      "hl": false,
+      "t0": 30.572
+     },
+     {
+      "text": "aproximarse",
+      "hl": false,
+      "t0": 30.803
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s3",
+   "t0": 31.47,
+   "t1": 33.827,
+   "lines": [
+    [
+     {
+      "text": "a",
+      "hl": false,
+      "t0": 31.47
+     },
+     {
+      "text": "su",
+      "hl": false,
+      "t0": 31.507
+     },
+     {
+      "text": "antigüedad",
+      "hl": true,
+      "t0": 31.616
+     }
+    ],
+    [
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 32.186
+     },
+     {
+      "text": "filiación",
+      "hl": true,
+      "t0": 32.247
+     },
+     {
+      "text": "cultural.",
+      "hl": true,
+      "t0": 32.829
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s4",
+   "t0": 33.877,
+   "t1": 35.72,
+   "lines": [
+    [
+     {
+      "text": "Las",
+      "hl": false,
+      "t0": 33.877
+     },
+     {
+      "text": "diferencias",
+      "hl": false,
+      "t0": 34.022
+     },
+     {
+      "text": "entre",
+      "hl": false,
+      "t0": 34.532
+     }
+    ],
+    [
+     {
+      "text": "los",
+      "hl": false,
+      "t0": 34.738
+     },
+     {
+      "text": "estilos",
+      "hl": true,
+      "t0": 34.908
+     },
+     {
+      "text": "cerámicos",
+      "hl": true,
+      "t0": 35.248
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s4",
+   "t0": 35.77,
+   "t1": 38.098,
+   "lines": [
+    [
+     {
+      "text": "también",
+      "hl": false,
+      "t0": 35.77
+     },
+     {
+      "text": "permiten",
+      "hl": false,
+      "t0": 36.073
+     },
+     {
+      "text": "estudiar",
+      "hl": false,
+      "t0": 36.461
+     }
+    ],
+    [
+     {
+      "text": "las",
+      "hl": false,
+      "t0": 36.874
+     },
+     {
+      "text": "tradiciones",
+      "hl": true,
+      "t0": 37.02
+     },
+     {
+      "text": "regionales",
+      "hl": true,
+      "t0": 37.566
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s4",
+   "t0": 38.148,
+   "t1": 40.016,
+   "lines": [
+    [
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 38.148
+     },
+     {
+      "text": "plantear",
+      "hl": false,
+      "t0": 38.209
+     },
+     {
+      "text": "preguntas",
+      "hl": false,
+      "t0": 38.67
+     }
+    ],
+    [
+     {
+      "text": "sobre",
+      "hl": false,
+      "t0": 39.119
+     },
+     {
+      "text": "las",
+      "hl": false,
+      "t0": 39.338
+     },
+     {
+      "text": "relaciones",
+      "hl": false,
+      "t0": 39.495
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s4",
+   "t0": 40.066,
+   "t1": 42.629,
+   "lines": [
+    [
+     {
+      "text": "entre",
+      "hl": false,
+      "t0": 40.066
+     },
+     {
+      "text": "distintos",
+      "hl": false,
+      "t0": 40.296
+     },
+     {
+      "text": "pueblos",
+      "hl": false,
+      "t0": 40.855
+     }
+    ],
+    [
+     {
+      "text": "mesoamericanos.",
+      "hl": false,
+      "t0": 41.182
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s5",
+   "t0": 42.679,
+   "t1": 44.643,
+   "lines": [
+    [
+     {
+      "text": "Los",
+      "hl": false,
+      "t0": 42.679
+     },
+     {
+      "text": "alfareros",
+      "hl": false,
+      "t0": 42.861
+     },
+     {
+      "text": "mesoamericanos",
+      "hl": false,
+      "t0": 43.273
+     }
+    ],
+    [
+     {
+      "text": "desarrollaron",
+      "hl": false,
+      "t0": 44.05
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s5",
+   "t0": 44.693,
+   "t1": 46.548,
+   "lines": [
+    [
+     {
+      "text": "diversas",
+      "hl": false,
+      "t0": 44.693
+     },
+     {
+      "text": "técnicas",
+      "hl": false,
+      "t0": 45.179
+     }
+    ],
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 45.64
+     },
+     {
+      "text": "manufactura,",
+      "hl": false,
+      "t0": 45.725
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s5",
+   "t0": 46.598,
+   "t1": 48.891,
+   "lines": [
+    [
+     {
+      "text": "como",
+      "hl": false,
+      "t0": 46.598
+     },
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 46.805
+     },
+     {
+      "text": "modelado",
+      "hl": true,
+      "t0": 46.89
+     },
+     {
+      "text": "manual,",
+      "hl": true,
+      "t0": 47.363
+     }
+    ],
+    [
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 48.043
+     },
+     {
+      "text": "uso",
+      "hl": false,
+      "t0": 48.176
+     },
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 48.37
+     },
+     {
+      "text": "moldes",
+      "hl": true,
+      "t0": 48.479
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s5",
+   "t0": 48.941,
+   "t1": 52.308,
+   "lines": [
+    [
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 48.941
+     },
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 48.989
+     },
+     {
+      "text": "construcción",
+      "hl": false,
+      "t0": 49.111
+     },
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 49.754
+     },
+     {
+      "text": "vasijas",
+      "hl": false,
+      "t0": 49.827
+     }
+    ],
+    [
+     {
+      "text": "mediante",
+      "hl": false,
+      "t0": 50.336
+     },
+     {
+      "text": "rollos",
+      "hl": true,
+      "t0": 50.761
+     },
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 51.137
+     },
+     {
+      "text": "arcilla.",
+      "hl": true,
+      "t0": 51.21
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s6",
+   "t0": 53.508,
+   "t1": 56.504,
+   "lines": [
+    [
+     {
+      "text": "Las",
+      "hl": false,
+      "t0": 53.508
+     },
+     {
+      "text": "decoraciones",
+      "hl": false,
+      "t0": 53.653
+     },
+     {
+      "text": "podían",
+      "hl": false,
+      "t0": 54.26
+     }
+    ],
+    [
+     {
+      "text": "expresar",
+      "hl": false,
+      "t0": 54.6
+     },
+     {
+      "text": "elementos",
+      "hl": false,
+      "t0": 55.097
+     },
+     {
+      "text": "religiosos,",
+      "hl": false,
+      "t0": 55.607
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s6",
+   "t0": 56.554,
+   "t1": 59.605,
+   "lines": [
+    [
+     {
+      "text": "símbolos",
+      "hl": false,
+      "t0": 56.554
+     },
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 57.1
+     },
+     {
+      "text": "representaciones",
+      "hl": false,
+      "t0": 57.185
+     }
+    ],
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 58.058
+     },
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 58.143
+     },
+     {
+      "text": "vida",
+      "hl": false,
+      "t0": 58.253
+     },
+     {
+      "text": "social.",
+      "hl": false,
+      "t0": 58.532
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s6",
+   "t0": 59.853,
+   "t1": 61.891,
+   "lines": [
+    [
+     {
+      "text": "Entre",
+      "hl": false,
+      "t0": 59.853
+     },
+     {
+      "text": "las",
+      "hl": false,
+      "t0": 60.096
+     },
+     {
+      "text": "técnicas",
+      "hl": false,
+      "t0": 60.278
+     },
+     {
+      "text": "utilizadas",
+      "hl": false,
+      "t0": 60.739
+     }
+    ],
+    [
+     {
+      "text": "se",
+      "hl": false,
+      "t0": 61.382
+     },
+     {
+      "text": "encuentran",
+      "hl": false,
+      "t0": 61.467
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s6",
+   "t0": 61.941,
+   "t1": 63.844,
+   "lines": [
+    [
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 61.941
+     },
+     {
+      "text": "incisión,",
+      "hl": true,
+      "t0": 62.001
+     }
+    ],
+    [
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 62.814
+     },
+     {
+      "text": "policromía,",
+      "hl": true,
+      "t0": 62.911
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s6",
+   "t0": 63.894,
+   "t1": 66.108,
+   "lines": [
+    [
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 63.894
+     },
+     {
+      "text": "calado",
+      "hl": true,
+      "t0": 64.076
+     }
+    ],
+    [
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 64.55
+     },
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 64.671
+     },
+     {
+      "text": "pastillaje.",
+      "hl": true,
+      "t0": 64.792
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s7",
+   "t0": 66.708,
+   "t1": 69.255,
+   "lines": [
+    [
+     {
+      "text": "Mediante",
+      "hl": false,
+      "t0": 66.708
+     },
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 67.096
+     },
+     {
+      "text": "termoluminiscencia,",
+      "hl": true,
+      "t0": 67.217
+     }
+    ],
+    [
+     {
+      "text": "los",
+      "hl": false,
+      "t0": 68.516
+     },
+     {
+      "text": "especialistas",
+      "hl": false,
+      "t0": 68.637
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s7",
+   "t0": 69.305,
+   "t1": 70.954,
+   "lines": [
+    [
+     {
+      "text": "pueden",
+      "hl": false,
+      "t0": 69.305
+     },
+     {
+      "text": "estimar",
+      "hl": false,
+      "t0": 69.547
+     }
+    ],
+    [
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 69.911
+     },
+     {
+      "text": "tiempo",
+      "hl": false,
+      "t0": 70.045
+     },
+     {
+      "text": "transcurrido",
+      "hl": false,
+      "t0": 70.312
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s7",
+   "t0": 71.004,
+   "t1": 73.575,
+   "lines": [
+    [
+     {
+      "text": "desde",
+      "hl": false,
+      "t0": 71.004
+     },
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 71.258
+     },
+     {
+      "text": "última",
+      "hl": false,
+      "t0": 71.392
+     },
+     {
+      "text": "cocción",
+      "hl": false,
+      "t0": 71.78
+     }
+    ],
+    [
+     {
+      "text": "intensa",
+      "hl": false,
+      "t0": 72.193
+     },
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 72.678
+     },
+     {
+      "text": "una",
+      "hl": false,
+      "t0": 72.8
+     },
+     {
+      "text": "pieza,",
+      "hl": false,
+      "t0": 73.043
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s7",
+   "t0": 73.625,
+   "t1": 75.759,
+   "lines": [
+    [
+     {
+      "text": "midiendo",
+      "hl": false,
+      "t0": 73.625
+     },
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 73.989
+     },
+     {
+      "text": "energía",
+      "hl": false,
+      "t0": 74.147
+     },
+     {
+      "text": "liberada",
+      "hl": false,
+      "t0": 74.608
+     }
+    ],
+    [
+     {
+      "text": "en",
+      "hl": false,
+      "t0": 75.057
+     },
+     {
+      "text": "forma",
+      "hl": false,
+      "t0": 75.166
+     },
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 75.506
+     },
+     {
+      "text": "luz",
+      "hl": true,
+      "t0": 75.615
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s7",
+   "t0": 75.809,
+   "t1": 77.549,
+   "lines": [
+    [
+     {
+      "text": "al",
+      "hl": false,
+      "t0": 75.809
+     },
+     {
+      "text": "calentar",
+      "hl": false,
+      "t0": 75.919
+     },
+     {
+      "text": "una",
+      "hl": false,
+      "t0": 76.368
+     },
+     {
+      "text": "muestra.",
+      "hl": false,
+      "t0": 76.538
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s8",
+   "t0": 77.599,
+   "t1": 79.976,
+   "lines": [
+    [
+     {
+      "text": "Por",
+      "hl": false,
+      "t0": 77.599
+     },
+     {
+      "text": "eso,",
+      "hl": false,
+      "t0": 77.756
+     },
+     {
+      "text": "incluso",
+      "hl": false,
+      "t0": 78.315
+     }
+    ],
+    [
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 78.764
+     },
+     {
+      "text": "más",
+      "hl": false,
+      "t0": 78.873
+     },
+     {
+      "text": "pequeño",
+      "hl": false,
+      "t0": 79.079
+     },
+     {
+      "text": "tepalcate",
+      "hl": true,
+      "t0": 79.431
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s8",
+   "t0": 80.026,
+   "t1": 82.585,
+   "lines": [
+    [
+     {
+      "text": "puede",
+      "hl": false,
+      "t0": 80.026
+     },
+     {
+      "text": "aportar",
+      "hl": false,
+      "t0": 80.232
+     },
+     {
+      "text": "información",
+      "hl": false,
+      "t0": 80.62
+     }
+    ],
+    [
+     {
+      "text": "sobre",
+      "hl": false,
+      "t0": 81.239
+     },
+     {
+      "text": "las",
+      "hl": false,
+      "t0": 81.458
+     },
+     {
+      "text": "actividades,",
+      "hl": false,
+      "t0": 81.652
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s8",
+   "t0": 82.635,
+   "t1": 84.223,
+   "lines": [
+    [
+     {
+      "text": "las",
+      "hl": false,
+      "t0": 82.635
+     },
+     {
+      "text": "creencias",
+      "hl": false,
+      "t0": 82.781
+     }
+    ],
+    [
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 83.327
+     },
+     {
+      "text": "las",
+      "hl": false,
+      "t0": 83.375
+     },
+     {
+      "text": "formas",
+      "hl": false,
+      "t0": 83.569
+     },
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 83.921
+     },
+     {
+      "text": "vida",
+      "hl": false,
+      "t0": 84.006
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s8",
+   "t0": 84.273,
+   "t1": 86.801,
+   "lines": [
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 84.273
+     },
+     {
+      "text": "los",
+      "hl": false,
+      "t0": 84.37
+     },
+     {
+      "text": "antiguos",
+      "hl": false,
+      "t0": 84.552
+     },
+     {
+      "text": "pueblos",
+      "hl": false,
+      "t0": 85.05
+     }
+    ],
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 85.438
+     },
+     {
+      "text": "Mesoamérica.",
+      "hl": true,
+      "t0": 85.523
+     }
+    ]
+   ]
+  }
+ ]
+}

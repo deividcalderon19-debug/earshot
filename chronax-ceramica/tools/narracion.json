@@ -1,0 +1,18 @@
+[
+ {"id":"s1","titulo":"Las historias del barro","texto":"¿Sabías que un pequeño fragmento de barro puede revelar información sobre sociedades que existieron hace miles de años?",
+  "subtitulos":"¿Sabías que un pequeño / fragmento de barro|puede revelar información / sobre sociedades|que existieron / hace miles de años?"},
+ {"id":"s2","titulo":"La importancia de la cerámica","texto":"En Mesoamérica, la cerámica fue utilizada para preparar alimentos, almacenar productos y realizar ceremonias religiosas. Su resistencia al paso del tiempo la convierte en una importante fuente de información arqueológica.",
+  "subtitulos":"En Mesoamérica, / la cerámica fue utilizada|para preparar alimentos, / almacenar productos|y realizar / ceremonias religiosas.|Su resistencia / al paso del tiempo|la convierte en una importante / fuente de información arqueológica."},
+ {"id":"s3","titulo":"La cerámica como indicador cronológico","texto":"Los arqueólogos analizan la forma, el material y la decoración de las vasijas. Al comparar estas características con ejemplares de contextos conocidos, pueden aproximarse a su antigüedad y filiación cultural.",
+  "subtitulos":"Los arqueólogos analizan / la forma, el material|y la decoración / de las vasijas.|Al comparar estas características / con ejemplares|de contextos conocidos, / pueden aproximarse|a su antigüedad / y filiación cultural."},
+ {"id":"s4","titulo":"La distribución geográfica","texto":"Las diferencias entre los estilos cerámicos también permiten estudiar las tradiciones regionales y plantear preguntas sobre las relaciones entre distintos pueblos mesoamericanos.",
+  "subtitulos":"Las diferencias entre / los estilos cerámicos|también permiten estudiar / las tradiciones regionales|y plantear preguntas / sobre las relaciones|entre distintos pueblos / mesoamericanos."},
+ {"id":"s5","titulo":"Las técnicas de manufactura","texto":"Los alfareros mesoamericanos desarrollaron diversas técnicas de manufactura, como el modelado manual, el uso de moldes y la construcción de vasijas mediante rollos de arcilla.",
+  "subtitulos":"Los alfareros mesoamericanos / desarrollaron|diversas técnicas / de manufactura,|como el modelado manual, / el uso de moldes|y la construcción de vasijas / mediante rollos de arcilla."},
+ {"id":"s6","titulo":"El significado de las decoraciones","texto":"Las decoraciones podían expresar elementos religiosos, símbolos y representaciones de la vida social. Entre las técnicas utilizadas se encuentran la incisión, la policromía, el calado y el pastillaje.",
+  "subtitulos":"Las decoraciones podían / expresar elementos religiosos,|símbolos y representaciones / de la vida social.|Entre las técnicas utilizadas / se encuentran|la incisión, / la policromía,|el calado / y el pastillaje."},
+ {"id":"s7","titulo":"La ciencia detrás de la cerámica","texto":"Mediante la termoluminiscencia, los especialistas pueden estimar el tiempo transcurrido desde la última cocción intensa de una pieza, midiendo la energía liberada en forma de luz al calentar una muestra.",
+  "subtitulos":"Mediante la termoluminiscencia, / los especialistas|pueden estimar / el tiempo transcurrido|desde la última cocción / intensa de una pieza,|midiendo la energía liberada / en forma de luz|al calentar una muestra."},
+ {"id":"s8","titulo":"Reflexión final","texto":"Por eso, incluso el más pequeño tepalcate puede aportar información sobre las actividades, las creencias y las formas de vida de los antiguos pueblos de Mesoamérica.",
+  "subtitulos":"Por eso, incluso / el más pequeño tepalcate|puede aportar información / sobre las actividades,|las creencias / y las formas de vida|de los antiguos pueblos / de Mesoamérica."}
+]

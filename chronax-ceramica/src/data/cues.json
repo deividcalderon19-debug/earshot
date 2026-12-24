@@ -1,0 +1,49 @@
+{
+ "s1": {
+  "sube": 2.35,
+  "arma": 3.95,
+  "titulo": 5.55
+ },
+ "s2": {
+  "almacenar": 4.39,
+  "rompe": 9.5
+ },
+ "s3": {
+  "forma": 1.87,
+  "material": 2.62,
+  "decoracion": 3.35,
+  "linea": 5.2,
+  "final": 9.35
+ },
+ "s4": {
+  "altiplano": 1.48,
+  "golfo": 3.45,
+  "oaxaca": 5.45
+ },
+ "s5": {
+  "molde": 5.75,
+  "abre": 5.9,
+  "rollo0": 7.35,
+  "rollo1": 9.0,
+  "coccion": 9.4
+ },
+ "s6": {
+  "incision": 8.8,
+  "policromia": 9.98,
+  "calado": 11.0,
+  "pastillaje": 11.78
+ },
+ "s7": {
+  "termino": 0.96,
+  "cristal": 3.55,
+  "lector": 7.25,
+  "luz": 9.36
+ },
+ "s8": {
+  "fotos": 4.4,
+  "regreso": 7.75,
+  "negro": 9.3,
+  "frase": 9.75,
+  "marca": 12.5
+ }
+}

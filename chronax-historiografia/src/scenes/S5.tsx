@@ -1,4 +1,5 @@
 import React from 'react';
+import {AbsoluteFill} from 'remotion';
 import {Velos} from '../components/Atmosphere';
 import {Capa3D} from '../components/Capa3D';
 import {ChapterMark, Etiqueta, Ficha, Lectura, Rotulo} from '../components/Editorial';
@@ -46,6 +47,9 @@ export const S5: React.FC = () => {
 				<Ficha titulo="" credito={G} de={estado} a={trab - 0.1} y={1290} />
 			</Plano>
 			<Etiqueta tipo="foto" texto="Fotografías originales, 1968" de={7.6} a={trab - 0.1} />
+			<Plano de={poder - 0.15} a={trab - 0.05} entra="fundido" d={0.25}>
+				<AbsoluteFill style={{background: 'linear-gradient(to bottom, rgba(10,6,4,0) 40%, rgba(10,6,4,0.55) 52%, rgba(10,6,4,0.5) 66%, rgba(10,6,4,0) 80%)'}} />
+			</Plano>
 			<Rotulo de={poder - 0.15} a={trab - 0.08} style={{top: 940}} lineas={[{texto: 'Poder', tam: 190, peso: 700}]} />
 			<Rotulo de={estado - 0.12} a={trab - 0.08} style={{top: 1105}} lineas={[{texto: 'Estado', tam: 190, peso: 700, color: C.ocreClaro}]} />
 			<Plano de={trab - 0.05} a={11.1}>
@@ -64,6 +68,9 @@ export const S5: React.FC = () => {
 				<Ficha titulo="" meta="Cargadores de cal viva, 1926" credito={LOC} de={12.45} a={14.2} y={1244} />
 			</Plano>
 			<Etiqueta tipo="foto" texto="Fotografías originales" de={trab} a={14.2} />
+			<Plano de={trab + 0.3} a={14.7} entra="fundido" d={0.3}>
+				<AbsoluteFill style={{background: 'linear-gradient(to bottom, rgba(10,6,4,0) 10%, rgba(10,6,4,0.42) 18%, rgba(10,6,4,0.42) 34%, rgba(10,6,4,0) 46%)'}} />
+			</Plano>
 			<Rotulo de={trab + 0.35} a={14.15} style={{top: 340}} lineas={[{texto: 'Clases', tam: 170, peso: 700}, {texto: 'sociales', tam: 170, peso: 700, color: C.ocreClaro}]} />
 		</>
 	);

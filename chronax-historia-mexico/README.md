@@ -6,7 +6,8 @@ Documental vertical de CHRONAX sobre la historia de México, del poblamiento a 1
 
 | Carpeta o archivo | Contenido |
 |---|---|
-| `entregables/` | Documental completo, cinco episodios, portada y subtítulos SRT |
+| `entregables/video/` | Cinco episodios y portada. El documental completo se genera con `tools/entrega.py maestro`: supera el límite de 100 MB por archivo de GitHub |
+| `entregables/subtitulos/` | SRT del documental y de cada acto |
 | `audio-src/narracion/` | Un MP3 por escena y las marcas de tiempo de cada palabra |
 | `entregables/audio/` | Pistas separadas de narración, música y efectos, y partitura en MIDI |
 | `blender/`, `entregables/modelos/` | Código de las reconstrucciones y archivos .blend con materiales, luces y cámara animada |
@@ -39,9 +40,13 @@ python blender/escenas_a.py teotihuacan                  # vistas de una reconst
 python blender/guarda_modelos.py entregables/modelos      # archivos .blend editables
 python tools/camara.py e03_1                             # cuadros de una toma
 python tools/profundidad.py modelo.onnx && python tools/fotos.py
+python tools/claridad.py                                 # franja que respalda el texto en imágenes claras
 MITAD=1 node tools/mapas3d.mjs tomas && python tools/intermedios.py
 python tools/musica.py && python tools/sonidos.py && python tools/mezcla.py
 node tools/render.mjs tramos                             # imagen completa por tramos
+node tools/render.mjs pieza Portadilla out/portadilla_1.mp4 '{"acto":1}'   # una por acto
+node tools/render.mjs pieza Salida out/salida.mp4
+python tools/entrega.py maestro && python tools/entrega.py episodio && python tools/entrega.py audio
 ```
 
 Los cuadros intermedios quedan en `cache/` y `public/cache/`, fuera del repositorio porque pesan varios gigabytes. `npm run studio` abre el proyecto en Remotion cuando ya existen.

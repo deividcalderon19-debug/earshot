@@ -525,7 +525,13 @@
   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Nebel_Mexican_War_12_Scott_in_Mexico_City.jpg/330px-Nebel_Mexican_War_12_Scott_in_Mexico_City.jpg",
   "w": 5237,
   "h": 3893,
-  "corto": "Nebel, 1851"
+  "corto": "Nebel, 1851",
+  "recorte": [
+   0.0165,
+   0.0235,
+   0.9825,
+   0.868
+  ]
  },
  "chapultepec_1847": {
   "titulo": "Chapultepec",

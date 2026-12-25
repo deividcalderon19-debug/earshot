@@ -18,3 +18,4 @@ public/audio/*.wav
 !public/**/*.png
 # pistas maestras en flac: se entregan en mp3 dentro de entregables/audio
 audio-src/stems/
+entregables/video/chronax-mexico-un-viaje-a-traves-de-su-historia.mp4

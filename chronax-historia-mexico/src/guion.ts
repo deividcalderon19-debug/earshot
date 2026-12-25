@@ -167,7 +167,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 	e19: {fecha: '1836-1848', tomas: [
 		{en: 0, mapa: 'texas', ced: F('Texas, 1836-1845', undefined, {arriba: true})},
 		{en: ['tensiones', 0], foto: 'disturnell', estilo: 'plena', tr: 'fundido', enc: [0.55, 0.4, 1.3, 0.45, 0.5, 1.02], ced: F('Mapa de Disturnell, 1847', 'Se usó en la negociación del tratado')},
-		{en: ['1846', 0], foto: 'nebel_plaza', estilo: 'plena', tr: 'zoom', ced: F('Tropas de Winfield Scott en la capital', 'Carl Nebel, 1851')},
+		{en: ['1846', 0], foto: 'nebel_plaza', estilo: 'plena', enc: [0.4, 0.5, 1.0, 0.6, 0.5, 1.08], tr: 'zoom', ced: F('Tropas de Winfield Scott en la capital', 'Carl Nebel, 1851')},
 		{en: ['concluyó', 0], foto: 'chapultepec_1847', estilo: 'plena', tr: 'fundido', ced: F('Asalto a Chapultepec, 1847', 'Litografía de E. B. y E. C. Kellogg, 1847')},
 		{en: ['firma', 0], foto: 'tratado', estilo: 'mesa', tr: 'cortina', ced: F('Tratado de Guadalupe Hidalgo', '2 de febrero de 1848')},
 		{en: ['México', 0], mapa: 'perdida', tr: 'fundido', ced: F('El territorio antes y después', undefined, {arriba: true})},

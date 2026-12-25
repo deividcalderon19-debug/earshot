@@ -19,7 +19,6 @@ export const S8: React.FC = () => {
 	const M = cue('s8', 'marca');
 	return (
 		<>
-			<AbsoluteFill style={{background: '#070504'}} />
 			<Plano de={-0.2} a={F + 0.05} entra="fractura" origen={[540, 860]}>
 				<Capa3D id="e8a" />
 				<Velos />

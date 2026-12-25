@@ -20,7 +20,7 @@ def episodio(a, tope_mb=93):
     """portadilla propia (4 s) + acto + salida con la fuente (8 s). El audio sale de la mezcla: la cortina del acto coincide con la portadilla y el cierre con la salida"""
     V.mkdir(parents=True, exist_ok=True); f0, f1 = tramo(a); c = E[f"c{a}"]["f0"]; z = E["cierre"]["f0"]; d = (f1 - c + 240) / FPS; k = min(8500, int(tope_mb * 8 * 1024 * 1024 / 1000 / d - 270))
     g = (f"[0:v]setpts=PTS-STARTPTS[p];[1:v]trim=0:{(f1 - f0) / FPS:.4f},setpts=PTS-STARTPTS[m];[2:v]setpts=PTS-STARTPTS[s];[p][m][s]concat=n=3:v=1:a=0,{COLOR},fps={FPS}[v];"
-         f"[3:a]atrim={c / FPS:.4f}:{f1 / FPS:.4f},asetpts=PTS-STARTPTS,afade=t=out:st={(f1 - c) / FPS - .5:.3f}:d=.5[a1];[3:a]atrim={z / FPS:.4f}:{(z + 240) / FPS:.4f},asetpts=PTS-STARTPTS,afade=t=in:d=.4,afade=t=out:st=6.6:d=1.4[a2];[a1][a2]concat=n=2:v=0:a=1[a]")
+         f"[3:a]atrim={c / FPS:.4f}:{f1 / FPS:.4f},asetpts=PTS-STARTPTS,afade=t=out:st={(f1 - c) / FPS - .5:.3f}:d=0.5[a1];[3:a]atrim={z / FPS:.4f}:{(z + 240) / FPS:.4f},asetpts=PTS-STARTPTS,afade=t=in:d=0.4,afade=t=out:st=6.6:d=1.4[a2];[a1][a2]concat=n=2:v=0:a=1[a]")
     s = V / f"chronax-{NOMBRE[a]}.mp4"; ent = ["-i", O / f"portadilla_{a}.mp4", "-ss", f"{f0 / FPS:.4f}", "-i", O / "imagen.mp4", "-i", O / "salida.mp4", "-i", R / "public/audio/mezcla.wav"]
     ff(*ent, "-filter_complex", g, "-map", "[v]", "-map", "[a]", *CV, "-crf", 20, "-maxrate", f"{k}k", "-bufsize", f"{2 * k}k", *CA, *meta(f"México: un viaje a través de su historia. Acto {a}"), s); print(s, f"{s.stat().st_size / 1048576:.0f} MB")
 def audio():

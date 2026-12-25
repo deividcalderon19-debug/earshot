@@ -539,12 +539,16 @@ def figura(tela="#E7DCC3", pose="pie", tocado=None, piel="#7B4B30", falda=None, 
     if ll in _protos: return _protos[ll]
     r = random.Random(sem); o = _Suelta(); p = liso(piel, .6, var=.1); t = liso(tela, .9, var=.3, esc=3); f = liso(falda or tela, .9, var=.3, esc=3); pelo = liso("#17110D", .7)
     paso = {"pie": .06, "anda": .24, "carga": .2, "sienta": 0}[pose]; z0 = 0
-    if pose == "sienta":
+    vest = ropa in ("traje", "falda"); calza = liso("#EDE6D6" if tela in ("#F1EBDD", "#EAE2D0") else "#211D1C", .8)
+    if pose == "sienta" and ropa == "traje":  # pantalón, zapatos y faldón del saco
+        z0 = -.55; o.giro(0, .02, .0, [(.2, 0), (.215, .1), (.2, .3), (.18, .38)], t, 12)
+        for q in (-1, 1): o.tubo((q * .1, .02, .09), (q * .13, -.43, .1), .095, calza, .075); o.tubo((q * .13, -.43, .1), (q * .13, -.4, -.4), .075, calza, .055); o.esfera(q * .13, -.46, -.42, .07, liso("#14100E", .4), .75, 1.6, .6, 8, 5)
+    elif pose == "sienta":
         o.giro(0, 0, 0, [(.36, 0), (.38, .12), (.27, .3), (.2, .36)], f, 12); z0 = -.55
         for q in (-1, 1): o.tubo((q * .17, .02, .22), (q * .2, -.36, .24), .085, f, .07)
     else:
-        pp = p if ropa == "tunica" else liso("#EDE6D6" if tela in ("#F1EBDD", "#EAE2D0") else "#211D1C", .8)
-        for q in (-1, 1): o.tubo((q * .1, q * paso, .03), (q * .09, 0, .82), .055 if ropa == "tunica" else .075, pp, .085 if ropa == "tunica" else .1); o.esfera(q * .1, q * paso - .05, .04, .07, p, .8, 1.5, .6, 8, 5)
+        pp = p if ropa == "tunica" else calza
+        for q in (-1, 1): o.tubo((q * .1, q * paso, .03), (q * .09, 0, .82), .055 if ropa == "tunica" else .075, pp, .085 if ropa == "tunica" else .1); o.esfera(q * .1, q * paso - .05, .04, .07, liso("#14100E", .4) if vest and tela not in ("#F1EBDD", "#EAE2D0") else p, .8, 1.5, .6, 8, 5)
         largo = .38 if falda is None else .12
         if ropa == "falda": o.giro(0, 0, 0, [(.38, .02), (.33, .3), (.24, .7), (.15, 1.0)], f, 14)
         elif ropa == "traje": o.giro(0, 0, 0, [(.215, .66), (.2, .82), (.17, .98)], t, 12)
@@ -555,8 +559,11 @@ def figura(tela="#E7DCC3", pose="pie", tocado=None, piel="#7B4B30", falda=None, 
         if pose == "carga": cod, man = (q * .3, -.12, 1.15 + z0), (q * .16, -.2, 1.42 + z0)
         elif pose == "sienta": cod, man = (q * .3, -.1, 1.08 + z0), (q * .12, -.34, 1.0 + z0)
         else: cod, man = (q * .28, q * -paso * .5, 1.1 + z0), (q * (.24 + ab), -.12 - q * paso, .88 + z0)
-        o.tubo((q * .2, 0, 1.36 + z0), cod, .055, t if r.random() < .5 else p, .047); o.tubo(cod, man, .045, p, .035); o.esfera(*man, .045, p, n=8, m=5)
+        if vest: o.esfera(q * .19, 0, 1.35 + z0, .078, t, n=10, m=6); o.tubo((q * .2, 0, 1.36 + z0), cod, .068, t, .058); o.esfera(*cod, .058, t, n=8, m=5); pu = tuple(c + (m - c) * .84 for c, m in zip(cod, man)); o.tubo(cod, pu, .056, t, .047); o.tubo(pu, man, .042, liso("#EFE8DA", .8), .038)
+        else: o.tubo((q * .2, 0, 1.36 + z0), cod, .055, t if r.random() < .5 else p, .047); o.tubo(cod, man, .045, p, .035)
+        o.esfera(*man, .045, p, n=8, m=5)
     o.tubo((0, 0, 1.42 + z0), (0, 0, 1.52 + z0), .05, p); o.esfera(0, -.01, 1.6 + z0, .105, p, .9, 1, 1.15, 12, 8); o.esfera(0, .02, 1.63 + z0, .112, pelo, .93, 1, 1.05, 12, 8)
+    if ropa == "traje": o.giro(0, 0, z0, [(.072, 1.41), (.066, 1.47)], liso("#EFE8DA", .8), 10); o.malla([(-.075, -.152, 1.425 + z0), (.075, -.152, 1.425 + z0), (-.05, -.226, 1.33 + z0), (.05, -.226, 1.33 + z0), (0, -.214, 1.18 + z0)], [(0, 2, 3, 1), (2, 4, 3)], liso("#EFE8DA", .8)); o.esfera(0, -.115, 1.43 + z0, .035, liso("#1B1716", .6), 1.3, .7, .8, 8, 5)
     if tocado:
         for k in range(9):
             a = pi * (k / 8) ; o.tubo((.08 * math.cos(a), .05, 1.68 + z0), (.34 * math.cos(a), .1, 1.72 + .34 * math.sin(a) + z0), .03, liso(tocado, .6), .045, 5)

@@ -67,7 +67,7 @@ def tapa(d, n):
 
 
 @njit(fastmath=True, cache=True)
-def muestrea(col, z, K, T, dep, peso, acc, dx, dy, tol):
+def muestrea(col, z, K, T, dep, peso, acc, dx, dy, tol, nit):
     """suma a acc el color de la clave K en los puntos visibles"""
     h, w = z.shape; Hh, Ww = dep.shape
     for y in range(Hh):
@@ -82,10 +82,25 @@ def muestrea(col, z, K, T, dep, peso, acc, dx, dy, tol):
             u = min(max(u, 0.), w - 1.001); v = min(max(v, 0.), h - 1.001)
             i = int(u); j = int(v); p = u - i; r = v - j
             zz = z[int(v + .5), int(u + .5)]; e = abs(min(zz, 1e6) - zt) / zt
-            g = peso * (1. if e < tol else .002 * math.exp(-min(e, 20.))) * math.exp(-fu * .5) + 1e-7
+            g = peso * (nit[int(v + .5), int(u + .5)] if e < tol else (2e-5 * math.exp(-min(e, 20.)) if min(zz, 1e6) < zt else .002 * math.exp(-min(e / (1. + e), 20.)))) * math.exp(-fu * .5) + 1e-7
+            if (e < tol or min(zz, 1e6) >= zt) and fu < 2.: acc[y, x, 4] = 1.
             for c in range(3):
                 acc[y, x, c] += g * ((col[j, i, c] * (1 - p) + col[j, i + 1, c] * p) * (1 - r) + (col[j + 1, i, c] * (1 - p) + col[j + 1, i + 1, c] * p) * r)
             acc[y, x, 3] += g
+
+
+def rellena(img, dep, mal):
+    """zonas que ninguna clave ve (quedaban tapadas por un objeto cercano): se completan con el fondo que las rodea"""
+    if mal.mean() < 2e-5: return img
+    h, w = dep.shape; q = cv2.resize(dep, (w // 4, h // 4), interpolation=cv2.INTER_NEAREST); q = cv2.resize(cv2.dilate(q, np.ones((41, 41), np.uint8)), (w, h), interpolation=cv2.INTER_NEAREST)
+    g = (~mal & (dep > .9 * np.minimum(q, dep * 1e3))).astype(np.float32); g = cv2.erode(g, np.ones((3, 3), np.uint8)); P = [(img * g[..., None], g)]
+    while min(P[-1][1].shape) > 24: P.append((cv2.pyrDown(P[-1][0]), cv2.pyrDown(P[-1][1])))
+    x = P[-1][0] / (P[-1][1][..., None] + 1e-6); s = P[-1][1][..., None]
+    for a, b in P[-2::-1]:
+        x = cv2.resize(x, (b.shape[1], b.shape[0]), interpolation=cv2.INTER_LINEAR); s = np.minimum(b * 4, 1)[..., None]; x = x * (1 - s) + a / (b[..., None] + 1e-6) * s
+    m = cv2.GaussianBlur(cv2.dilate(mal.astype(np.float32), np.ones((3, 3), np.uint8)), (0, 0), 1.)[..., None]
+    m = np.where((dep > .9 * np.minimum(q, dep * 1e3))[..., None] | mal[..., None], m, 0)
+    return img * (1 - m) + x * m
 
 
 def mundo(dep, T):
@@ -120,7 +135,9 @@ class Toma:
             if len(s.c) > 5: s.c.pop(next(iter(s.c)))
             rgb, z = lee(s.d / f"{e or 'k'}_{i}.exr"); z = np.minimum(z, 1e6); rgb = np.minimum(rgb, 30)
             if s.apaga: rgb = np.where((z > 9e5)[..., None], np.float32(.035), rgb)  # sin halo de cielo entre las ruedas
-            s.c[(e, i)] = (rgb, z, s.cam(s.j["claves"][i], *z.shape, s.j.get("sobra", 1.)))
+            # en el borde de un objeto cercano el píxel del fondo ya trae parte de su color: pesa poco si otra clave lo ve limpio
+            nit = np.where(cv2.erode(z, np.ones((3, 3), np.uint8)) < z * .93, np.float32(.004), np.float32(1))
+            s.c[(e, i)] = (rgb, z, nit, s.cam(s.j["claves"][i], *z.shape, s.j.get("sobra", 1.)))
         return s.c[(e, i)]
     def vista(s, e, u, h, w, dx=None, dy=None, T=None):
         us = s.j["claves"]; T = s.cam(u, h, w) if T is None else T
@@ -128,15 +145,15 @@ class Toma:
         else:
             i = min(max(int(np.searchsorted(us, u) - 1), 0), len(us) - 2); t = min(max((u - us[i]) / (us[i + 1] - us[i]), 0), 1); usa = [(i, 1 - t), (i + 1, t)]
         k = [(s.clave(e, i), p) for i, p in usa]; dep = None
-        for (c, z, K), p in k:
+        for (c, z, _, K), p in k:
             d = salpica(z, K, T, h, w); dep = d if dep is None else np.where(d < 9e8, np.where(dep < 9e8, np.where(np.abs(d - dep) < .02 * dep, d * p + dep * (1 - p) if p > .5 else dep * (1 - p) + d * p, np.minimum(d, dep)), d), dep)
         dep = tapa(dep.astype(np.float32), 60); m = (dep >= 9e8).astype(np.uint8)
         if m.any() and not m.all():  # esquinas que ninguna clave cubre: profundidad del punto visible más cercano
             lab = cv2.distanceTransformWithLabels(m, cv2.DIST_L2, 3, labelType=cv2.DIST_LABEL_PIXEL)[1]; v = np.zeros(lab.max() + 1, np.float32); v[lab[m == 0]] = dep[m == 0]; dep = np.where(m > 0, v[lab], dep)
         dep = np.minimum(dep, 1e6)
-        z0 = np.zeros((h, w), np.float32); acc = np.zeros((h, w, 4), np.float32)
-        for (c, z, K), p in k: muestrea(c, z, K, T, dep, float(suave(p)) + .001, acc, z0 if dx is None else dx, z0 if dy is None else dy, .02)
-        return acc[..., :3] / acc[..., 3:], dep, T
+        z0 = np.zeros((h, w), np.float32); acc = np.zeros((h, w, 5), np.float32)
+        for (c, z, nit, K), p in k: muestrea(c, z, K, T, dep, float(suave(p)) + .001, acc, z0 if dx is None else dx, z0 if dy is None else dy, .02, nit)
+        return rellena(acc[..., :3] / acc[..., 3:4], dep, acc[..., 4] < .5), dep, T
 
 
 def proyecta(P, T):
@@ -208,7 +225,9 @@ def corre(p, previo=False, solo=None):
                 else: v = np.array(rv["dir"], float); c = X * v[0] + Y * v[1]; lo, hi = rv["r"]
                 li = lo + (hi - lo) * s2; bd = rv.get("borde", (hi - lo) * .02); c = c + (rz(X / (bd * 22), Y / (bd * 22) + Z / (bd * 22)) - .5) * bd * 2
                 m = np.clip((li - c) / bd + .5, 0, 1)[..., None]; img = a * (1 - m) + b * m; dep = np.where(m[..., 0] > .5, db, da)
-                br = np.exp(-((c - li) / (bd * .9)) ** 2)[..., None] * (1 if s < 1 else 0); img = img + br * cz("#FFB648") * rv.get("brillo", 1.1) * min(1, (1 - s) * 8) * min(1, s * 10 if not rv.get("trazo") else 1)
+                br = np.exp(-((c - li) / (bd * .9)) ** 2)[..., None] * (1 if s < 1 else 0)
+                if rv["modo"] == "altura": br = br * cv2.GaussianBlur((np.abs(db - da) > .004 * da).astype(np.float32), (0, 0), 1.6 * h / 1920)[..., None]  # solo brilla la obra, no el suelo ni los cerros
+                img = img + br * cz("#FFB648") * rv.get("brillo", 1.1) * min(1, (1 - s) * 8) * min(1, s * 10 if not rv.get("trazo") else 1)
                 if rv.get("trazo"):
                     q = 1 / db; lap = np.abs(cv2.Laplacian(q.astype(np.float32), cv2.CV_32F, ksize=3)) / q; ln = np.clip(lap * 9 - .15, 0, 1); ln = cv2.GaussianBlur(ln, (0, 0), .8 * h / 1920)[..., None]; dif = (np.abs(db - da) > .01 * da)[..., None]
                     img = img * (1 - .25 * dif * (1 - m)) + ln * (1 - m) * dif * cz("#F0C878") * 1.3 * min(1, k / 12)

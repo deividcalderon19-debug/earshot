@@ -6,7 +6,7 @@ Reel vertical de divulgación arqueológica (1080 × 1920, 30 fps, 94 s) hecho c
 
 | Archivo | Contenido |
 |---|---|
-| `entregables/chronax-ceramica.mp4` | Video final: H.264 High, yuv420p BT.709, 30 fps; AAC a 256 kbps y 48 kHz, −14 LUFS |
+| `entregables/chronax-ceramica.mp4` | Video final: 2 819 cuadros, H.264 High, yuv420p BT.709, unos 5,9 Mbps; AAC a 256 kbps y 48 kHz, −14 LUFS |
 | `entregables/chronax-ceramica.srt` | Subtítulos independientes, 35 bloques de dos líneas como máximo |
 | `entregables/portada.png` | Portada vertical |
 | `CREDITOS.md` | Procedencia y licencia de cada recurso |
@@ -43,6 +43,7 @@ npm install
 npm run studio       # vista previa; el 3D se calcula en vivo
 
 npm run tomas        # calcula las tomas 3D en public/cache3d (reanudable; cerca de 2 h con 4 núcleos y sin GPU)
+python tools/verifica_tomas.py   # confirma que no falte ningún cuadro
 npm run render       # out/chronax-ceramica.mp4, con las tomas ya calculadas
 npm run entrega      # entregables/chronax-ceramica.mp4, en BT.709 y rango limitado
 npm run cover        # entregables/portada.png
@@ -68,3 +69,11 @@ python tools/mezcla.py               # public/audio/mezcla.flac y stems
 ```
 
 Las escenas duran lo que dura la voz. `tools/linea_tiempo.py` lee los tiempos de cada palabra y escribe la línea de tiempo; si se cambia la narración, hay que revisar `src/data/cues.json` y `src/data/plan.json`, que guardan instantes relativos al inicio de cada escena, y volver a calcular las tomas.
+
+## Comprobaciones realizadas
+
+- `npm run typecheck` sin errores y las 18 tomas completas según `tools/verifica_tomas.py`.
+- Revisión de cuadros de cada escena y de las siete uniones, con textos dentro de las zonas seguras.
+- Archivo final: 2 819 cuadros, 93,97 s; audio y video terminan a la vez. El único negro intermedio es el corte entre la frase final y la marca.
+- Mezcla a −14 LUFS integrados con pico real de −1,8 dBTP (`ebur128` de FFmpeg).
+- Transcripción de la mezcla final con faster-whisper: el texto coincide con el guion, salvo dos faltas de ortografía del reconocedor.

@@ -7,7 +7,7 @@
     "studio": "remotion studio src/index.ts",
     "tomas": "node tools/tomas.mjs",
     "render": "REMOTION_CACHE3D=1 remotion render src/index.ts CeramicaPrehispanica out/chronax-ceramica.mp4 --codec h264 --crf 16 --pixel-format yuv420p --audio-codec aac --audio-bitrate 256k",
-    "entrega": "ffmpeg -y -i out/chronax-ceramica.mp4 -vf \"scale=in_color_matrix=bt601:in_range=full:out_color_matrix=bt709:out_range=limited,format=yuv420p\" -c:v libx264 -preset slow -crf 19 -maxrate 10000k -bufsize 20000k -profile:v high -level 4.2 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:a copy -movflags +faststart entregables/chronax-ceramica.mp4",
+    "entrega": "ffmpeg -y -i out/chronax-ceramica.mp4 -vf \"scale=in_color_matrix=bt601:in_range=full:out_color_matrix=bt709:out_range=limited,format=yuv420p\" -c:v libx264 -preset slow -crf 20 -maxrate 6200k -bufsize 12400k -profile:v high -level 4.2 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:a copy -movflags +faststart entregables/chronax-ceramica.mp4",
     "cover": "remotion still src/index.ts Portada entregables/portada.png",
     "fotogramas": "node tools/fotogramas.mjs",
     "typecheck": "tsc --noEmit"

@@ -1,0 +1,28 @@
+{
+  "name": "chronax-historiografia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CHRONAX · ¿Cómo ha cambiado la forma de escribir la historia de México? Reel vertical en Remotion, Three.js y Blender",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "tomas": "node tools/tomas.mjs",
+    "render": "node tools/render.mjs",
+    "entrega": "ffmpeg -y -i out/imagen.mp4 -i public/audio/mezcla.flac -map 0:v -map 1:a -vf \"scale=in_color_matrix=bt601:in_range=full:out_color_matrix=bt709:out_range=limited,format=yuv420p\" -c:v libx264 -preset slow -crf 20 -maxrate 9000k -bufsize 18000k -profile:v high -level 4.2 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:a aac -b:a 256k -ar 48000 -movflags +faststart entregables/chronax-historiografia.mp4",
+    "cover": "remotion still src/index.ts Portada entregables/portada.png",
+    "fotogramas": "node tools/fotogramas.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.549",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/three": "0.180.0",
+    "typescript": "5.8.3"
+  }
+}

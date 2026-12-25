@@ -1,0 +1,18 @@
+[
+ {"id": "s1", "texto": "La historia de México no siempre se ha escrito de la misma manera. Cada generación de historiadores ha interpretado el pasado desde las preocupaciones de su propio presente.",
+  "subtitulos": "La historia de México/no siempre se ha escrito|de la misma manera.|Cada generación/de historiadores|ha interpretado el pasado/desde las preocupaciones|de su propio presente."},
+ {"id": "s2", "texto": "Durante el siglo XIX, pensadores como José María Luis Mora, Mariano Otero y Lucas Alamán recurrieron a la historia para comprender los conflictos políticos y sociales de una nación en construcción.",
+  "tts": "Durante el siglo XIX, pensadores como José María Luis Mora, Mariano Otero y Lucas Alamán recurrieron a la historia para comprender los conflictos políticos y sociales de una nación en construcción.",
+  "subtitulos": "Durante el siglo XIX,/pensadores como|José María Luis Mora,|Mariano Otero/y Lucas Alamán|recurrieron a la historia/para comprender|los conflictos/políticos y sociales|de una nación/en construcción."},
+ {"id": "s3", "texto": "Durante el Porfiriato, autores como Justo Sierra interpretaron la historia nacional desde una perspectiva de progreso. Sin embargo, la Revolución mexicana transformó aquella visión y generó nuevas interrogantes sobre el país.",
+  "subtitulos": "Durante el Porfiriato,/autores como Justo Sierra|interpretaron/la historia nacional|desde una perspectiva/de progreso.|Sin embargo,/la Revolución mexicana|transformó aquella visión|y generó nuevas/interrogantes sobre el país."},
+ {"id": "s4", "texto": "Hacia los años cuarenta, la profesionalización de la historiografía mexicana y la llegada de intelectuales españoles impulsaron nuevas perspectivas filosóficas y metodológicas para estudiar el pasado.",
+  "subtitulos": "Hacia los años cuarenta,/la profesionalización|de la historiografía mexicana|y la llegada/de intelectuales españoles|impulsaron/nuevas perspectivas|filosóficas/y metodológicas|para estudiar el pasado."},
+ {"id": "s5", "texto": "El movimiento estudiantil de 1968 marcó un punto de inflexión para una generación de historiadores. El estudio del poder, el Estado, los trabajadores y los movimientos sociales adquirió una nueva importancia.",
+  "tts": "El movimiento estudiantil de 1968 marcó un punto de inflexión para una generación de historiadores. El estudio del poder, el Estado, los trabajadores y los movimientos sociales adquirió una nueva importancia.",
+  "subtitulos": "El movimiento estudiantil/de 1968|marcó un punto/de inflexión|para una generación/de historiadores.|El estudio del poder,/el Estado,|los trabajadores/y los movimientos sociales|adquirió una nueva/importancia."},
+ {"id": "s6", "texto": "El acercamiento con disciplinas como la antropología, la sociología, la economía y la ciencia política permitió incorporar nuevos métodos, teorías y sujetos al conocimiento histórico.",
+  "subtitulos": "El acercamiento/con disciplinas como|la antropología,/la sociología,|la economía/y la ciencia política|permitió incorporar/nuevos métodos,|teorías y sujetos|al conocimiento histórico."},
+ {"id": "s7", "texto": "Estudiar la historia no significa únicamente recuperar el pasado. También significa comprender cómo ese pasado nos permite interpretar nuestro presente.",
+  "subtitulos": "Estudiar la historia/no significa únicamente|recuperar el pasado.|También significa/comprender cómo|ese pasado nos permite|interpretar nuestro presente."}
+]

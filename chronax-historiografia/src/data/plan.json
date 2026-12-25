@@ -1,0 +1,8 @@
+[
+ {"id": "mapa", "escena": "s2", "de": -0.45, "a": 3.1},
+ {"id": "hojas", "escena": "s3", "de": 7.2, "a": 9.45},
+ {"id": "exilio", "escena": "s4", "de": 2.85, "a": 6.2},
+ {"id": "campus", "escena": "s5", "de": 4.6, "a": 7.7},
+ {"id": "red", "escena": "s6", "de": -0.45, "a": 6.3},
+ {"id": "galeria", "escena": "s7", "de": 5.5, "a": 9.7}
+]

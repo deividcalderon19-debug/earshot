@@ -1,0 +1,15 @@
+node_modules/
+out/
+__pycache__/
+# las notas y efectos se regeneran con tools/sonidos.py; las tomas de Three.js, con npm run tomas
+audio-src/lib/*.wav
+public/cache3d/
+public/blender/**/*.int
+public/blender/**/tmp_*
+# el .gitignore del repositorio excluye medios: aquí son parte de la entrega
+!audio-src/**/*.mp3
+!audio-src/**/*.flac
+!public/audio/*.flac
+!entregables/*.mp4
+!public/**/*.jpg
+!public/**/*.png

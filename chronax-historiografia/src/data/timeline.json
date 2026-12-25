@@ -1,0 +1,3018 @@
+{
+ "fps": 30,
+ "totalSeconds": 91.099,
+ "totalFrames": 2733,
+ "narration": [
+  {
+   "id": "s1",
+   "file": "audio/narracion/s1.mp3",
+   "fileStart": 0.8,
+   "speechStart": 0.9,
+   "speechEnd": 10.262,
+   "fileDur": 10.32
+  },
+  {
+   "id": "s2",
+   "file": "audio/narracion/s2.mp3",
+   "fileStart": 10.962,
+   "speechStart": 11.062,
+   "speechEnd": 22.05,
+   "fileDur": 11.952
+  },
+  {
+   "id": "s3",
+   "file": "audio/narracion/s3.mp3",
+   "fileStart": 22.95,
+   "speechStart": 23.05,
+   "speechEnd": 36.225,
+   "fileDur": 14.16
+  },
+  {
+   "id": "s4",
+   "file": "audio/narracion/s4.mp3",
+   "fileStart": 36.925,
+   "speechStart": 37.025,
+   "speechEnd": 47.337,
+   "fileDur": 11.28
+  },
+  {
+   "id": "s5",
+   "file": "audio/narracion/s5.mp3",
+   "fileStart": 48.237,
+   "speechStart": 48.337,
+   "speechEnd": 61.787,
+   "fileDur": 14.424
+  },
+  {
+   "id": "s6",
+   "file": "audio/narracion/s6.mp3",
+   "fileStart": 62.387,
+   "speechStart": 62.487,
+   "speechEnd": 72.912,
+   "fileDur": 11.4
+  },
+  {
+   "id": "s7",
+   "file": "audio/narracion/s7.mp3",
+   "fileStart": 73.712,
+   "speechStart": 73.812,
+   "speechEnd": 82.699,
+   "fileDur": 9.864
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "from": 0.0,
+   "to": 10.612
+  },
+  {
+   "id": "s2",
+   "from": 10.612,
+   "to": 22.6
+  },
+  {
+   "id": "s3",
+   "from": 22.6,
+   "to": 36.575
+  },
+  {
+   "id": "s4",
+   "from": 36.575,
+   "to": 47.887
+  },
+  {
+   "id": "s5",
+   "from": 47.887,
+   "to": 62.037
+  },
+  {
+   "id": "s6",
+   "from": 62.037,
+   "to": 73.362
+  },
+  {
+   "id": "s7",
+   "from": 73.362,
+   "to": 91.099
+  }
+ ],
+ "words": [
+  {
+   "scene": "s1",
+   "i": 0,
+   "text": "La",
+   "t0": 0.9,
+   "t1": 1.025,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 1,
+   "text": "historia",
+   "t0": 1.037,
+   "t1": 1.425,
+   "hl": true
+  },
+  {
+   "scene": "s1",
+   "i": 2,
+   "text": "de",
+   "t0": 1.437,
+   "t1": 1.524,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 3,
+   "text": "México",
+   "t0": 1.538,
+   "t1": 2.001,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 4,
+   "text": "no",
+   "t0": 2.012,
+   "t1": 2.162,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 5,
+   "text": "siempre",
+   "t0": 2.175,
+   "t1": 2.537,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 6,
+   "text": "se",
+   "t0": 2.55,
+   "t1": 2.663,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 7,
+   "text": "ha",
+   "t0": 2.675,
+   "t1": 2.755,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 8,
+   "text": "escrito",
+   "t0": 2.7,
+   "t1": 3.125,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 9,
+   "text": "de",
+   "t0": 3.137,
+   "t1": 3.237,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 10,
+   "text": "la",
+   "t0": 3.25,
+   "t1": 3.35,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 11,
+   "text": "misma",
+   "t0": 3.362,
+   "t1": 3.724,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 12,
+   "text": "manera.",
+   "t0": 3.738,
+   "t1": 4.176,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 13,
+   "text": "Cada",
+   "t0": 5.05,
+   "t1": 5.275,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 14,
+   "text": "generación",
+   "t0": 5.287,
+   "t1": 5.849,
+   "hl": true
+  },
+  {
+   "scene": "s1",
+   "i": 15,
+   "text": "de",
+   "t0": 5.862,
+   "t1": 5.942,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 16,
+   "text": "historiadores",
+   "t0": 5.925,
+   "t1": 6.65,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 17,
+   "text": "ha",
+   "t0": 6.662,
+   "t1": 6.742,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 18,
+   "text": "interpretado",
+   "t0": 6.712,
+   "t1": 7.349,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 19,
+   "text": "el",
+   "t0": 7.362,
+   "t1": 7.449,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 20,
+   "text": "pasado",
+   "t0": 7.462,
+   "t1": 7.9,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 21,
+   "text": "desde",
+   "t0": 7.912,
+   "t1": 8.162,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 22,
+   "text": "las",
+   "t0": 8.175,
+   "t1": 8.338,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 23,
+   "text": "preocupaciones",
+   "t0": 8.35,
+   "t1": 9.088,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 24,
+   "text": "de",
+   "t0": 9.1,
+   "t1": 9.187,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 25,
+   "text": "su",
+   "t0": 9.2,
+   "t1": 9.338,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 26,
+   "text": "propio",
+   "t0": 9.35,
+   "t1": 9.7,
+   "hl": false
+  },
+  {
+   "scene": "s1",
+   "i": 27,
+   "text": "presente.",
+   "t0": 9.712,
+   "t1": 10.262,
+   "hl": true
+  },
+  {
+   "scene": "s2",
+   "i": 0,
+   "text": "Durante",
+   "t0": 11.062,
+   "t1": 11.4,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 1,
+   "text": "el",
+   "t0": 11.412,
+   "t1": 11.499,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 2,
+   "text": "siglo",
+   "t0": 11.512,
+   "t1": 11.812,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 3,
+   "text": "XIX,",
+   "t0": 11.825,
+   "t1": 12.462,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 4,
+   "text": "pensadores",
+   "t0": 12.774,
+   "t1": 13.324,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 5,
+   "text": "como",
+   "t0": 13.337,
+   "t1": 13.574,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 6,
+   "text": "José",
+   "t0": 13.587,
+   "t1": 13.912,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 7,
+   "text": "María",
+   "t0": 13.924,
+   "t1": 14.299,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 8,
+   "text": "Luis",
+   "t0": 14.312,
+   "t1": 14.549,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 9,
+   "text": "Mora,",
+   "t0": 14.562,
+   "t1": 14.837,
+   "hl": true
+  },
+  {
+   "scene": "s2",
+   "i": 10,
+   "text": "Mariano",
+   "t0": 15.137,
+   "t1": 15.487,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 11,
+   "text": "Otero",
+   "t0": 15.499,
+   "t1": 15.861,
+   "hl": true
+  },
+  {
+   "scene": "s2",
+   "i": 12,
+   "text": "y",
+   "t0": 15.874,
+   "t1": 15.954,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 13,
+   "text": "Lucas",
+   "t0": 15.949,
+   "t1": 16.299,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 14,
+   "text": "Alamán",
+   "t0": 16.312,
+   "t1": 16.674,
+   "hl": true
+  },
+  {
+   "scene": "s2",
+   "i": 15,
+   "text": "recurrieron",
+   "t0": 16.687,
+   "t1": 17.224,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 16,
+   "text": "a",
+   "t0": 17.237,
+   "t1": 17.317,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 17,
+   "text": "la",
+   "t0": 17.287,
+   "t1": 17.387,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 18,
+   "text": "historia",
+   "t0": 17.4,
+   "t1": 17.85,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 19,
+   "text": "para",
+   "t0": 17.862,
+   "t1": 18.05,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 20,
+   "text": "comprender",
+   "t0": 18.062,
+   "t1": 18.562,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 21,
+   "text": "los",
+   "t0": 18.574,
+   "t1": 18.712,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 22,
+   "text": "conflictos",
+   "t0": 18.725,
+   "t1": 19.262,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 23,
+   "text": "políticos",
+   "t0": 19.274,
+   "t1": 19.824,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 24,
+   "text": "y",
+   "t0": 19.837,
+   "t1": 19.917,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 25,
+   "text": "sociales",
+   "t0": 19.887,
+   "t1": 20.449,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 26,
+   "text": "de",
+   "t0": 20.462,
+   "t1": 20.562,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 27,
+   "text": "una",
+   "t0": 20.575,
+   "t1": 20.787,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 28,
+   "text": "nación",
+   "t0": 20.8,
+   "t1": 21.188,
+   "hl": true
+  },
+  {
+   "scene": "s2",
+   "i": 29,
+   "text": "en",
+   "t0": 21.2,
+   "t1": 21.287,
+   "hl": false
+  },
+  {
+   "scene": "s2",
+   "i": 30,
+   "text": "construcción.",
+   "t0": 21.3,
+   "t1": 22.05,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 0,
+   "text": "Durante",
+   "t0": 23.05,
+   "t1": 23.375,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 1,
+   "text": "el",
+   "t0": 23.388,
+   "t1": 23.468,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 2,
+   "text": "Porfiriato,",
+   "t0": 23.462,
+   "t1": 24.099,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 3,
+   "text": "autores",
+   "t0": 24.363,
+   "t1": 24.813,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 4,
+   "text": "como",
+   "t0": 24.825,
+   "t1": 25.075,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 5,
+   "text": "Justo",
+   "t0": 25.088,
+   "t1": 25.438,
+   "hl": true
+  },
+  {
+   "scene": "s3",
+   "i": 6,
+   "text": "Sierra",
+   "t0": 25.45,
+   "t1": 25.775,
+   "hl": true
+  },
+  {
+   "scene": "s3",
+   "i": 7,
+   "text": "interpretaron",
+   "t0": 25.787,
+   "t1": 26.437,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 8,
+   "text": "la",
+   "t0": 26.45,
+   "t1": 26.53,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 9,
+   "text": "historia",
+   "t0": 26.525,
+   "t1": 26.925,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 10,
+   "text": "nacional",
+   "t0": 26.937,
+   "t1": 27.462,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 11,
+   "text": "desde",
+   "t0": 27.475,
+   "t1": 27.75,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 12,
+   "text": "una",
+   "t0": 27.762,
+   "t1": 27.999,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 13,
+   "text": "perspectiva",
+   "t0": 28.012,
+   "t1": 28.662,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 14,
+   "text": "de",
+   "t0": 28.675,
+   "t1": 28.788,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 15,
+   "text": "progreso.",
+   "t0": 28.8,
+   "t1": 29.362,
+   "hl": true
+  },
+  {
+   "scene": "s3",
+   "i": 16,
+   "text": "Sin",
+   "t0": 30.237,
+   "t1": 30.425,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 17,
+   "text": "embargo,",
+   "t0": 30.437,
+   "t1": 30.862,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 18,
+   "text": "la",
+   "t0": 31.2,
+   "t1": 31.28,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 19,
+   "text": "Revolución",
+   "t0": 31.275,
+   "t1": 31.787,
+   "hl": true
+  },
+  {
+   "scene": "s3",
+   "i": 20,
+   "text": "mexicana",
+   "t0": 31.8,
+   "t1": 32.3,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 21,
+   "text": "transformó",
+   "t0": 32.313,
+   "t1": 32.938,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 22,
+   "text": "aquella",
+   "t0": 32.95,
+   "t1": 33.312,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 23,
+   "text": "visión",
+   "t0": 33.325,
+   "t1": 33.763,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 24,
+   "text": "y",
+   "t0": 33.775,
+   "t1": 33.855,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 25,
+   "text": "generó",
+   "t0": 33.837,
+   "t1": 34.237,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 26,
+   "text": "nuevas",
+   "t0": 34.25,
+   "t1": 34.7,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 27,
+   "text": "interrogantes",
+   "t0": 34.712,
+   "t1": 35.4,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 28,
+   "text": "sobre",
+   "t0": 35.413,
+   "t1": 35.638,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 29,
+   "text": "el",
+   "t0": 35.65,
+   "t1": 35.737,
+   "hl": false
+  },
+  {
+   "scene": "s3",
+   "i": 30,
+   "text": "país.",
+   "t0": 35.75,
+   "t1": 36.225,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 0,
+   "text": "Hacia",
+   "t0": 37.025,
+   "t1": 37.325,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 1,
+   "text": "los",
+   "t0": 37.337,
+   "t1": 37.549,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 2,
+   "text": "años",
+   "t0": 37.562,
+   "t1": 37.837,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 3,
+   "text": "cuarenta,",
+   "t0": 37.85,
+   "t1": 38.238,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 4,
+   "text": "la",
+   "t0": 38.487,
+   "t1": 38.567,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 5,
+   "text": "profesionalización",
+   "t0": 38.562,
+   "t1": 39.474,
+   "hl": true
+  },
+  {
+   "scene": "s4",
+   "i": 6,
+   "text": "de",
+   "t0": 39.487,
+   "t1": 39.567,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 7,
+   "text": "la",
+   "t0": 39.563,
+   "t1": 39.643,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 8,
+   "text": "historiografía",
+   "t0": 39.65,
+   "t1": 40.363,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 9,
+   "text": "mexicana",
+   "t0": 40.375,
+   "t1": 40.912,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 10,
+   "text": "y",
+   "t0": 40.925,
+   "t1": 41.005,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 11,
+   "text": "la",
+   "t0": 40.975,
+   "t1": 41.1,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 12,
+   "text": "llegada",
+   "t0": 41.113,
+   "t1": 41.475,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 13,
+   "text": "de",
+   "t0": 41.487,
+   "t1": 41.567,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 14,
+   "text": "intelectuales",
+   "t0": 41.575,
+   "t1": 42.212,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 15,
+   "text": "españoles",
+   "t0": 42.225,
+   "t1": 42.85,
+   "hl": true
+  },
+  {
+   "scene": "s4",
+   "i": 16,
+   "text": "impulsaron",
+   "t0": 42.863,
+   "t1": 43.4,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 17,
+   "text": "nuevas",
+   "t0": 43.412,
+   "t1": 43.724,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 18,
+   "text": "perspectivas",
+   "t0": 43.737,
+   "t1": 44.412,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 19,
+   "text": "filosóficas",
+   "t0": 44.425,
+   "t1": 45.175,
+   "hl": true
+  },
+  {
+   "scene": "s4",
+   "i": 20,
+   "text": "y",
+   "t0": 45.187,
+   "t1": 45.267,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 21,
+   "text": "metodológicas",
+   "t0": 45.237,
+   "t1": 46.137,
+   "hl": true
+  },
+  {
+   "scene": "s4",
+   "i": 22,
+   "text": "para",
+   "t0": 46.15,
+   "t1": 46.275,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 23,
+   "text": "estudiar",
+   "t0": 46.288,
+   "t1": 46.713,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 24,
+   "text": "el",
+   "t0": 46.725,
+   "t1": 46.825,
+   "hl": false
+  },
+  {
+   "scene": "s4",
+   "i": 25,
+   "text": "pasado.",
+   "t0": 46.837,
+   "t1": 47.337,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 0,
+   "text": "El",
+   "t0": 48.337,
+   "t1": 48.462,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 1,
+   "text": "movimiento",
+   "t0": 48.474,
+   "t1": 48.949,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 2,
+   "text": "estudiantil",
+   "t0": 48.962,
+   "t1": 49.587,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 3,
+   "text": "de",
+   "t0": 49.6,
+   "t1": 49.687,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 4,
+   "text": "1968",
+   "t0": 49.699,
+   "t1": 51.191,
+   "hl": true
+  },
+  {
+   "scene": "s5",
+   "i": 5,
+   "text": "marcó",
+   "t0": 51.191,
+   "t1": 51.599,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 6,
+   "text": "un",
+   "t0": 51.612,
+   "t1": 51.762,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 7,
+   "text": "punto",
+   "t0": 51.775,
+   "t1": 52.05,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 8,
+   "text": "de",
+   "t0": 52.062,
+   "t1": 52.142,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 9,
+   "text": "inflexión",
+   "t0": 52.137,
+   "t1": 52.674,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 10,
+   "text": "para",
+   "t0": 52.687,
+   "t1": 52.899,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 11,
+   "text": "una",
+   "t0": 52.912,
+   "t1": 53.162,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 12,
+   "text": "generación",
+   "t0": 53.175,
+   "t1": 53.788,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 13,
+   "text": "de",
+   "t0": 53.799,
+   "t1": 53.879,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 14,
+   "text": "historiadores.",
+   "t0": 53.862,
+   "t1": 54.749,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 15,
+   "text": "El",
+   "t0": 55.625,
+   "t1": 55.763,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 16,
+   "text": "estudio",
+   "t0": 55.774,
+   "t1": 56.149,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 17,
+   "text": "del",
+   "t0": 56.162,
+   "t1": 56.312,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 18,
+   "text": "poder,",
+   "t0": 56.325,
+   "t1": 56.65,
+   "hl": true
+  },
+  {
+   "scene": "s5",
+   "i": 19,
+   "text": "el",
+   "t0": 56.962,
+   "t1": 57.087,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 20,
+   "text": "Estado,",
+   "t0": 57.1,
+   "t1": 57.512,
+   "hl": true
+  },
+  {
+   "scene": "s5",
+   "i": 21,
+   "text": "los",
+   "t0": 57.85,
+   "t1": 57.95,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 22,
+   "text": "trabajadores",
+   "t0": 57.962,
+   "t1": 58.612,
+   "hl": true
+  },
+  {
+   "scene": "s5",
+   "i": 23,
+   "text": "y",
+   "t0": 58.624,
+   "t1": 58.704,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 24,
+   "text": "los",
+   "t0": 58.687,
+   "t1": 58.85,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 25,
+   "text": "movimientos",
+   "t0": 58.862,
+   "t1": 59.412,
+   "hl": true
+  },
+  {
+   "scene": "s5",
+   "i": 26,
+   "text": "sociales",
+   "t0": 59.425,
+   "t1": 59.987,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 27,
+   "text": "adquirió",
+   "t0": 59.999,
+   "t1": 60.449,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 28,
+   "text": "una",
+   "t0": 60.462,
+   "t1": 60.674,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 29,
+   "text": "nueva",
+   "t0": 60.687,
+   "t1": 61.037,
+   "hl": false
+  },
+  {
+   "scene": "s5",
+   "i": 30,
+   "text": "importancia.",
+   "t0": 61.049,
+   "t1": 61.787,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 0,
+   "text": "El",
+   "t0": 62.487,
+   "t1": 62.612,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 1,
+   "text": "acercamiento",
+   "t0": 62.624,
+   "t1": 63.261,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 2,
+   "text": "con",
+   "t0": 63.274,
+   "t1": 63.412,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 3,
+   "text": "disciplinas",
+   "t0": 63.425,
+   "t1": 63.987,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 4,
+   "text": "como",
+   "t0": 64.0,
+   "t1": 64.2,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 5,
+   "text": "la",
+   "t0": 64.212,
+   "t1": 64.337,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 6,
+   "text": "antropología,",
+   "t0": 64.349,
+   "t1": 65.111,
+   "hl": true
+  },
+  {
+   "scene": "s6",
+   "i": 7,
+   "text": "la",
+   "t0": 65.425,
+   "t1": 65.505,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 8,
+   "text": "sociología,",
+   "t0": 65.512,
+   "t1": 66.237,
+   "hl": true
+  },
+  {
+   "scene": "s6",
+   "i": 9,
+   "text": "la",
+   "t0": 66.499,
+   "t1": 66.579,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 10,
+   "text": "economía",
+   "t0": 66.575,
+   "t1": 67.125,
+   "hl": true
+  },
+  {
+   "scene": "s6",
+   "i": 11,
+   "text": "y",
+   "t0": 67.137,
+   "t1": 67.217,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 12,
+   "text": "la",
+   "t0": 67.199,
+   "t1": 67.312,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 13,
+   "text": "ciencia",
+   "t0": 67.325,
+   "t1": 67.713,
+   "hl": true
+  },
+  {
+   "scene": "s6",
+   "i": 14,
+   "text": "política",
+   "t0": 67.725,
+   "t1": 68.225,
+   "hl": true
+  },
+  {
+   "scene": "s6",
+   "i": 15,
+   "text": "permitió",
+   "t0": 68.237,
+   "t1": 68.662,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 16,
+   "text": "incorporar",
+   "t0": 68.674,
+   "t1": 69.249,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 17,
+   "text": "nuevos",
+   "t0": 69.262,
+   "t1": 69.637,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 18,
+   "text": "métodos,",
+   "t0": 69.65,
+   "t1": 70.175,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 19,
+   "text": "teorías",
+   "t0": 70.387,
+   "t1": 70.862,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 20,
+   "text": "y",
+   "t0": 70.875,
+   "t1": 70.955,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 21,
+   "text": "sujetos",
+   "t0": 70.937,
+   "t1": 71.462,
+   "hl": true
+  },
+  {
+   "scene": "s6",
+   "i": 22,
+   "text": "al",
+   "t0": 71.475,
+   "t1": 71.575,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 23,
+   "text": "conocimiento",
+   "t0": 71.587,
+   "t1": 72.287,
+   "hl": false
+  },
+  {
+   "scene": "s6",
+   "i": 24,
+   "text": "histórico.",
+   "t0": 72.299,
+   "t1": 72.912,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 0,
+   "text": "Estudiar",
+   "t0": 73.812,
+   "t1": 74.224,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 1,
+   "text": "la",
+   "t0": 74.237,
+   "t1": 74.324,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 2,
+   "text": "historia",
+   "t0": 74.337,
+   "t1": 74.775,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 3,
+   "text": "no",
+   "t0": 74.787,
+   "t1": 74.925,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 4,
+   "text": "significa",
+   "t0": 74.937,
+   "t1": 75.562,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 5,
+   "text": "únicamente",
+   "t0": 75.575,
+   "t1": 76.225,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 6,
+   "text": "recuperar",
+   "t0": 76.237,
+   "t1": 76.762,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 7,
+   "text": "el",
+   "t0": 76.774,
+   "t1": 76.874,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 8,
+   "text": "pasado.",
+   "t0": 76.887,
+   "t1": 77.387,
+   "hl": true
+  },
+  {
+   "scene": "s7",
+   "i": 9,
+   "text": "También",
+   "t0": 78.249,
+   "t1": 78.574,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 10,
+   "text": "significa",
+   "t0": 78.587,
+   "t1": 79.137,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 11,
+   "text": "comprender",
+   "t0": 79.15,
+   "t1": 79.662,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 12,
+   "text": "cómo",
+   "t0": 79.675,
+   "t1": 79.912,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 13,
+   "text": "ese",
+   "t0": 79.925,
+   "t1": 80.125,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 14,
+   "text": "pasado",
+   "t0": 80.137,
+   "t1": 80.549,
+   "hl": true
+  },
+  {
+   "scene": "s7",
+   "i": 15,
+   "text": "nos",
+   "t0": 80.562,
+   "t1": 80.75,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 16,
+   "text": "permite",
+   "t0": 80.762,
+   "t1": 81.174,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 17,
+   "text": "interpretar",
+   "t0": 81.187,
+   "t1": 81.8,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 18,
+   "text": "nuestro",
+   "t0": 81.812,
+   "t1": 82.124,
+   "hl": false
+  },
+  {
+   "scene": "s7",
+   "i": 19,
+   "text": "presente.",
+   "t0": 82.137,
+   "t1": 82.699,
+   "hl": true
+  }
+ ],
+ "cues": [
+  {
+   "scene": "s1",
+   "t0": 0.9,
+   "t1": 3.087,
+   "lines": [
+    [
+     {
+      "text": "La",
+      "hl": false,
+      "t0": 0.9
+     },
+     {
+      "text": "historia",
+      "hl": true,
+      "t0": 1.037
+     },
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 1.437
+     },
+     {
+      "text": "México",
+      "hl": false,
+      "t0": 1.538
+     }
+    ],
+    [
+     {
+      "text": "no",
+      "hl": false,
+      "t0": 2.012
+     },
+     {
+      "text": "siempre",
+      "hl": false,
+      "t0": 2.175
+     },
+     {
+      "text": "se",
+      "hl": false,
+      "t0": 2.55
+     },
+     {
+      "text": "ha",
+      "hl": false,
+      "t0": 2.675
+     },
+     {
+      "text": "escrito",
+      "hl": false,
+      "t0": 2.7
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s1",
+   "t0": 3.137,
+   "t1": 4.776,
+   "lines": [
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 3.137
+     },
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 3.25
+     },
+     {
+      "text": "misma",
+      "hl": false,
+      "t0": 3.362
+     },
+     {
+      "text": "manera.",
+      "hl": false,
+      "t0": 3.738
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s1",
+   "t0": 5.05,
+   "t1": 6.612,
+   "lines": [
+    [
+     {
+      "text": "Cada",
+      "hl": false,
+      "t0": 5.05
+     },
+     {
+      "text": "generación",
+      "hl": true,
+      "t0": 5.287
+     }
+    ],
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 5.862
+     },
+     {
+      "text": "historiadores",
+      "hl": false,
+      "t0": 5.925
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s1",
+   "t0": 6.662,
+   "t1": 9.05,
+   "lines": [
+    [
+     {
+      "text": "ha",
+      "hl": false,
+      "t0": 6.662
+     },
+     {
+      "text": "interpretado",
+      "hl": false,
+      "t0": 6.712
+     },
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 7.362
+     },
+     {
+      "text": "pasado",
+      "hl": false,
+      "t0": 7.462
+     }
+    ],
+    [
+     {
+      "text": "desde",
+      "hl": false,
+      "t0": 7.912
+     },
+     {
+      "text": "las",
+      "hl": false,
+      "t0": 8.175
+     },
+     {
+      "text": "preocupaciones",
+      "hl": false,
+      "t0": 8.35
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s1",
+   "t0": 9.1,
+   "t1": 10.862,
+   "lines": [
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 9.1
+     },
+     {
+      "text": "su",
+      "hl": false,
+      "t0": 9.2
+     },
+     {
+      "text": "propio",
+      "hl": false,
+      "t0": 9.35
+     },
+     {
+      "text": "presente.",
+      "hl": true,
+      "t0": 9.712
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s2",
+   "t0": 11.062,
+   "t1": 13.537,
+   "lines": [
+    [
+     {
+      "text": "Durante",
+      "hl": false,
+      "t0": 11.062
+     },
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 11.412
+     },
+     {
+      "text": "siglo",
+      "hl": false,
+      "t0": 11.512
+     },
+     {
+      "text": "XIX,",
+      "hl": false,
+      "t0": 11.825
+     }
+    ],
+    [
+     {
+      "text": "pensadores",
+      "hl": false,
+      "t0": 12.774
+     },
+     {
+      "text": "como",
+      "hl": false,
+      "t0": 13.337
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s2",
+   "t0": 13.587,
+   "t1": 15.087,
+   "lines": [
+    [
+     {
+      "text": "José",
+      "hl": false,
+      "t0": 13.587
+     },
+     {
+      "text": "María",
+      "hl": false,
+      "t0": 13.924
+     },
+     {
+      "text": "Luis",
+      "hl": false,
+      "t0": 14.312
+     },
+     {
+      "text": "Mora,",
+      "hl": true,
+      "t0": 14.562
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s2",
+   "t0": 15.137,
+   "t1": 16.637,
+   "lines": [
+    [
+     {
+      "text": "Mariano",
+      "hl": false,
+      "t0": 15.137
+     },
+     {
+      "text": "Otero",
+      "hl": true,
+      "t0": 15.499
+     }
+    ],
+    [
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 15.874
+     },
+     {
+      "text": "Lucas",
+      "hl": false,
+      "t0": 15.949
+     },
+     {
+      "text": "Alamán",
+      "hl": true,
+      "t0": 16.312
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s2",
+   "t0": 16.687,
+   "t1": 18.524,
+   "lines": [
+    [
+     {
+      "text": "recurrieron",
+      "hl": false,
+      "t0": 16.687
+     },
+     {
+      "text": "a",
+      "hl": false,
+      "t0": 17.237
+     },
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 17.287
+     },
+     {
+      "text": "historia",
+      "hl": false,
+      "t0": 17.4
+     }
+    ],
+    [
+     {
+      "text": "para",
+      "hl": false,
+      "t0": 17.862
+     },
+     {
+      "text": "comprender",
+      "hl": false,
+      "t0": 18.062
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s2",
+   "t0": 18.574,
+   "t1": 20.412,
+   "lines": [
+    [
+     {
+      "text": "los",
+      "hl": false,
+      "t0": 18.574
+     },
+     {
+      "text": "conflictos",
+      "hl": false,
+      "t0": 18.725
+     }
+    ],
+    [
+     {
+      "text": "políticos",
+      "hl": false,
+      "t0": 19.274
+     },
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 19.837
+     },
+     {
+      "text": "sociales",
+      "hl": false,
+      "t0": 19.887
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s2",
+   "t0": 20.462,
+   "t1": 22.65,
+   "lines": [
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 20.462
+     },
+     {
+      "text": "una",
+      "hl": false,
+      "t0": 20.575
+     },
+     {
+      "text": "nación",
+      "hl": true,
+      "t0": 20.8
+     }
+    ],
+    [
+     {
+      "text": "en",
+      "hl": false,
+      "t0": 21.2
+     },
+     {
+      "text": "construcción.",
+      "hl": false,
+      "t0": 21.3
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s3",
+   "t0": 23.05,
+   "t1": 25.737,
+   "lines": [
+    [
+     {
+      "text": "Durante",
+      "hl": false,
+      "t0": 23.05
+     },
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 23.388
+     },
+     {
+      "text": "Porfiriato,",
+      "hl": false,
+      "t0": 23.462
+     }
+    ],
+    [
+     {
+      "text": "autores",
+      "hl": false,
+      "t0": 24.363
+     },
+     {
+      "text": "como",
+      "hl": false,
+      "t0": 24.825
+     },
+     {
+      "text": "Justo",
+      "hl": true,
+      "t0": 25.088
+     },
+     {
+      "text": "Sierra",
+      "hl": true,
+      "t0": 25.45
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s3",
+   "t0": 25.787,
+   "t1": 27.425,
+   "lines": [
+    [
+     {
+      "text": "interpretaron",
+      "hl": false,
+      "t0": 25.787
+     }
+    ],
+    [
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 26.45
+     },
+     {
+      "text": "historia",
+      "hl": false,
+      "t0": 26.525
+     },
+     {
+      "text": "nacional",
+      "hl": false,
+      "t0": 26.937
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s3",
+   "t0": 27.475,
+   "t1": 29.962,
+   "lines": [
+    [
+     {
+      "text": "desde",
+      "hl": false,
+      "t0": 27.475
+     },
+     {
+      "text": "una",
+      "hl": false,
+      "t0": 27.762
+     },
+     {
+      "text": "perspectiva",
+      "hl": false,
+      "t0": 28.012
+     }
+    ],
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 28.675
+     },
+     {
+      "text": "progreso.",
+      "hl": true,
+      "t0": 28.8
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s3",
+   "t0": 30.237,
+   "t1": 32.263,
+   "lines": [
+    [
+     {
+      "text": "Sin",
+      "hl": false,
+      "t0": 30.237
+     },
+     {
+      "text": "embargo,",
+      "hl": false,
+      "t0": 30.437
+     }
+    ],
+    [
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 31.2
+     },
+     {
+      "text": "Revolución",
+      "hl": true,
+      "t0": 31.275
+     },
+     {
+      "text": "mexicana",
+      "hl": false,
+      "t0": 31.8
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s3",
+   "t0": 32.313,
+   "t1": 33.725,
+   "lines": [
+    [
+     {
+      "text": "transformó",
+      "hl": false,
+      "t0": 32.313
+     },
+     {
+      "text": "aquella",
+      "hl": false,
+      "t0": 32.95
+     },
+     {
+      "text": "visión",
+      "hl": false,
+      "t0": 33.325
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s3",
+   "t0": 33.775,
+   "t1": 36.825,
+   "lines": [
+    [
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 33.775
+     },
+     {
+      "text": "generó",
+      "hl": false,
+      "t0": 33.837
+     },
+     {
+      "text": "nuevas",
+      "hl": false,
+      "t0": 34.25
+     }
+    ],
+    [
+     {
+      "text": "interrogantes",
+      "hl": false,
+      "t0": 34.712
+     },
+     {
+      "text": "sobre",
+      "hl": false,
+      "t0": 35.413
+     },
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 35.65
+     },
+     {
+      "text": "país.",
+      "hl": false,
+      "t0": 35.75
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s4",
+   "t0": 37.025,
+   "t1": 39.437,
+   "lines": [
+    [
+     {
+      "text": "Hacia",
+      "hl": false,
+      "t0": 37.025
+     },
+     {
+      "text": "los",
+      "hl": false,
+      "t0": 37.337
+     },
+     {
+      "text": "años",
+      "hl": false,
+      "t0": 37.562
+     },
+     {
+      "text": "cuarenta,",
+      "hl": false,
+      "t0": 37.85
+     }
+    ],
+    [
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 38.487
+     },
+     {
+      "text": "profesionalización",
+      "hl": true,
+      "t0": 38.562
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s4",
+   "t0": 39.487,
+   "t1": 40.875,
+   "lines": [
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 39.487
+     },
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 39.563
+     },
+     {
+      "text": "historiografía",
+      "hl": false,
+      "t0": 39.65
+     },
+     {
+      "text": "mexicana",
+      "hl": false,
+      "t0": 40.375
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s4",
+   "t0": 40.925,
+   "t1": 42.813,
+   "lines": [
+    [
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 40.925
+     },
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 40.975
+     },
+     {
+      "text": "llegada",
+      "hl": false,
+      "t0": 41.113
+     }
+    ],
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 41.487
+     },
+     {
+      "text": "intelectuales",
+      "hl": false,
+      "t0": 41.575
+     },
+     {
+      "text": "españoles",
+      "hl": true,
+      "t0": 42.225
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s4",
+   "t0": 42.863,
+   "t1": 44.375,
+   "lines": [
+    [
+     {
+      "text": "impulsaron",
+      "hl": false,
+      "t0": 42.863
+     }
+    ],
+    [
+     {
+      "text": "nuevas",
+      "hl": false,
+      "t0": 43.412
+     },
+     {
+      "text": "perspectivas",
+      "hl": false,
+      "t0": 43.737
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s4",
+   "t0": 44.425,
+   "t1": 46.1,
+   "lines": [
+    [
+     {
+      "text": "filosóficas",
+      "hl": true,
+      "t0": 44.425
+     }
+    ],
+    [
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 45.187
+     },
+     {
+      "text": "metodológicas",
+      "hl": true,
+      "t0": 45.237
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s4",
+   "t0": 46.15,
+   "t1": 47.937,
+   "lines": [
+    [
+     {
+      "text": "para",
+      "hl": false,
+      "t0": 46.15
+     },
+     {
+      "text": "estudiar",
+      "hl": false,
+      "t0": 46.288
+     },
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 46.725
+     },
+     {
+      "text": "pasado.",
+      "hl": false,
+      "t0": 46.837
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s5",
+   "t0": 48.337,
+   "t1": 51.141,
+   "lines": [
+    [
+     {
+      "text": "El",
+      "hl": false,
+      "t0": 48.337
+     },
+     {
+      "text": "movimiento",
+      "hl": false,
+      "t0": 48.474
+     },
+     {
+      "text": "estudiantil",
+      "hl": false,
+      "t0": 48.962
+     }
+    ],
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 49.6
+     },
+     {
+      "text": "1968",
+      "hl": true,
+      "t0": 49.699
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s5",
+   "t0": 51.191,
+   "t1": 52.637,
+   "lines": [
+    [
+     {
+      "text": "marcó",
+      "hl": false,
+      "t0": 51.191
+     },
+     {
+      "text": "un",
+      "hl": false,
+      "t0": 51.612
+     },
+     {
+      "text": "punto",
+      "hl": false,
+      "t0": 51.775
+     }
+    ],
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 52.062
+     },
+     {
+      "text": "inflexión",
+      "hl": false,
+      "t0": 52.137
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s5",
+   "t0": 52.687,
+   "t1": 55.349,
+   "lines": [
+    [
+     {
+      "text": "para",
+      "hl": false,
+      "t0": 52.687
+     },
+     {
+      "text": "una",
+      "hl": false,
+      "t0": 52.912
+     },
+     {
+      "text": "generación",
+      "hl": false,
+      "t0": 53.175
+     }
+    ],
+    [
+     {
+      "text": "de",
+      "hl": false,
+      "t0": 53.799
+     },
+     {
+      "text": "historiadores.",
+      "hl": false,
+      "t0": 53.862
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s5",
+   "t0": 55.625,
+   "t1": 57.8,
+   "lines": [
+    [
+     {
+      "text": "El",
+      "hl": false,
+      "t0": 55.625
+     },
+     {
+      "text": "estudio",
+      "hl": false,
+      "t0": 55.774
+     },
+     {
+      "text": "del",
+      "hl": false,
+      "t0": 56.162
+     },
+     {
+      "text": "poder,",
+      "hl": true,
+      "t0": 56.325
+     }
+    ],
+    [
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 56.962
+     },
+     {
+      "text": "Estado,",
+      "hl": true,
+      "t0": 57.1
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s5",
+   "t0": 57.85,
+   "t1": 59.949,
+   "lines": [
+    [
+     {
+      "text": "los",
+      "hl": false,
+      "t0": 57.85
+     },
+     {
+      "text": "trabajadores",
+      "hl": true,
+      "t0": 57.962
+     }
+    ],
+    [
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 58.624
+     },
+     {
+      "text": "los",
+      "hl": false,
+      "t0": 58.687
+     },
+     {
+      "text": "movimientos",
+      "hl": true,
+      "t0": 58.862
+     },
+     {
+      "text": "sociales",
+      "hl": false,
+      "t0": 59.425
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s5",
+   "t0": 59.999,
+   "t1": 62.387,
+   "lines": [
+    [
+     {
+      "text": "adquirió",
+      "hl": false,
+      "t0": 59.999
+     },
+     {
+      "text": "una",
+      "hl": false,
+      "t0": 60.462
+     },
+     {
+      "text": "nueva",
+      "hl": false,
+      "t0": 60.687
+     }
+    ],
+    [
+     {
+      "text": "importancia.",
+      "hl": false,
+      "t0": 61.049
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s6",
+   "t0": 62.487,
+   "t1": 64.162,
+   "lines": [
+    [
+     {
+      "text": "El",
+      "hl": false,
+      "t0": 62.487
+     },
+     {
+      "text": "acercamiento",
+      "hl": false,
+      "t0": 62.624
+     }
+    ],
+    [
+     {
+      "text": "con",
+      "hl": false,
+      "t0": 63.274
+     },
+     {
+      "text": "disciplinas",
+      "hl": false,
+      "t0": 63.425
+     },
+     {
+      "text": "como",
+      "hl": false,
+      "t0": 64.0
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s6",
+   "t0": 64.212,
+   "t1": 66.449,
+   "lines": [
+    [
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 64.212
+     },
+     {
+      "text": "antropología,",
+      "hl": true,
+      "t0": 64.349
+     }
+    ],
+    [
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 65.425
+     },
+     {
+      "text": "sociología,",
+      "hl": true,
+      "t0": 65.512
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s6",
+   "t0": 66.499,
+   "t1": 68.187,
+   "lines": [
+    [
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 66.499
+     },
+     {
+      "text": "economía",
+      "hl": true,
+      "t0": 66.575
+     }
+    ],
+    [
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 67.137
+     },
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 67.199
+     },
+     {
+      "text": "ciencia",
+      "hl": true,
+      "t0": 67.325
+     },
+     {
+      "text": "política",
+      "hl": true,
+      "t0": 67.725
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s6",
+   "t0": 68.237,
+   "t1": 70.337,
+   "lines": [
+    [
+     {
+      "text": "permitió",
+      "hl": false,
+      "t0": 68.237
+     },
+     {
+      "text": "incorporar",
+      "hl": false,
+      "t0": 68.674
+     }
+    ],
+    [
+     {
+      "text": "nuevos",
+      "hl": false,
+      "t0": 69.262
+     },
+     {
+      "text": "métodos,",
+      "hl": false,
+      "t0": 69.65
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s6",
+   "t0": 70.387,
+   "t1": 71.425,
+   "lines": [
+    [
+     {
+      "text": "teorías",
+      "hl": false,
+      "t0": 70.387
+     },
+     {
+      "text": "y",
+      "hl": false,
+      "t0": 70.875
+     },
+     {
+      "text": "sujetos",
+      "hl": true,
+      "t0": 70.937
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s6",
+   "t0": 71.475,
+   "t1": 73.512,
+   "lines": [
+    [
+     {
+      "text": "al",
+      "hl": false,
+      "t0": 71.475
+     },
+     {
+      "text": "conocimiento",
+      "hl": false,
+      "t0": 71.587
+     },
+     {
+      "text": "histórico.",
+      "hl": false,
+      "t0": 72.299
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s7",
+   "t0": 73.812,
+   "t1": 76.187,
+   "lines": [
+    [
+     {
+      "text": "Estudiar",
+      "hl": false,
+      "t0": 73.812
+     },
+     {
+      "text": "la",
+      "hl": false,
+      "t0": 74.237
+     },
+     {
+      "text": "historia",
+      "hl": false,
+      "t0": 74.337
+     }
+    ],
+    [
+     {
+      "text": "no",
+      "hl": false,
+      "t0": 74.787
+     },
+     {
+      "text": "significa",
+      "hl": false,
+      "t0": 74.937
+     },
+     {
+      "text": "únicamente",
+      "hl": false,
+      "t0": 75.575
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s7",
+   "t0": 76.237,
+   "t1": 77.987,
+   "lines": [
+    [
+     {
+      "text": "recuperar",
+      "hl": false,
+      "t0": 76.237
+     },
+     {
+      "text": "el",
+      "hl": false,
+      "t0": 76.774
+     },
+     {
+      "text": "pasado.",
+      "hl": true,
+      "t0": 76.887
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s7",
+   "t0": 78.249,
+   "t1": 79.875,
+   "lines": [
+    [
+     {
+      "text": "También",
+      "hl": false,
+      "t0": 78.249
+     },
+     {
+      "text": "significa",
+      "hl": false,
+      "t0": 78.587
+     }
+    ],
+    [
+     {
+      "text": "comprender",
+      "hl": false,
+      "t0": 79.15
+     },
+     {
+      "text": "cómo",
+      "hl": false,
+      "t0": 79.675
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s7",
+   "t0": 79.925,
+   "t1": 81.137,
+   "lines": [
+    [
+     {
+      "text": "ese",
+      "hl": false,
+      "t0": 79.925
+     },
+     {
+      "text": "pasado",
+      "hl": true,
+      "t0": 80.137
+     },
+     {
+      "text": "nos",
+      "hl": false,
+      "t0": 80.562
+     },
+     {
+      "text": "permite",
+      "hl": false,
+      "t0": 80.762
+     }
+    ]
+   ]
+  },
+  {
+   "scene": "s7",
+   "t0": 81.187,
+   "t1": 83.249,
+   "lines": [
+    [
+     {
+      "text": "interpretar",
+      "hl": false,
+      "t0": 81.187
+     },
+     {
+      "text": "nuestro",
+      "hl": false,
+      "t0": 81.812
+     },
+     {
+      "text": "presente.",
+      "hl": true,
+      "t0": 82.137
+     }
+    ]
+   ]
+  }
+ ]
+}

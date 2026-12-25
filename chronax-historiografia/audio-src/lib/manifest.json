@@ -1,0 +1,529 @@
+{
+ "aliento": {
+  "design": "rise/breath"
+ },
+ "arpa_A3": {
+  "design": "note/harp",
+  "pitch": "A3"
+ },
+ "arpa_A4": {
+  "design": "note/harp",
+  "pitch": "A4"
+ },
+ "arpa_A5": {
+  "design": "note/harp",
+  "pitch": "A5"
+ },
+ "arpa_C5": {
+  "design": "note/harp",
+  "pitch": "C5"
+ },
+ "arpa_D3": {
+  "design": "note/harp",
+  "pitch": "D3"
+ },
+ "arpa_D4": {
+  "design": "note/harp",
+  "pitch": "D4"
+ },
+ "arpa_D5": {
+  "design": "note/harp",
+  "pitch": "D5"
+ },
+ "arpa_D6": {
+  "design": "note/harp",
+  "pitch": "D6"
+ },
+ "arpa_E5": {
+  "design": "note/harp",
+  "pitch": "E5"
+ },
+ "arpa_F#4": {
+  "design": "note/harp",
+  "pitch": "F#4"
+ },
+ "arpa_F#5": {
+  "design": "note/harp",
+  "pitch": "F#5"
+ },
+ "arpa_F4": {
+  "design": "note/harp",
+  "pitch": "F4"
+ },
+ "arpa_F5": {
+  "design": "note/harp",
+  "pitch": "F5"
+ },
+ "bajo_A1": {
+  "design": "note/upright_bass",
+  "pitch": "A1"
+ },
+ "bajo_Bb1": {
+  "design": "note/upright_bass",
+  "pitch": "Bb1"
+ },
+ "bajo_C2": {
+  "design": "note/upright_bass",
+  "pitch": "C2"
+ },
+ "bajo_D2": {
+  "design": "note/upright_bass",
+  "pitch": "D2"
+ },
+ "bajo_E2": {
+  "design": "note/upright_bass",
+  "pitch": "E2"
+ },
+ "bajo_F2": {
+  "design": "note/upright_bass",
+  "pitch": "F2"
+ },
+ "bajo_G1": {
+  "design": "note/upright_bass",
+  "pitch": "G1"
+ },
+ "bombo": {
+  "design": "bass_drum/orchestral"
+ },
+ "bombo_suave": {
+  "design": "kick/soft"
+ },
+ "bronce": {
+  "design": "brass/low"
+ },
+ "cajon": {
+  "design": "drawer/slide"
+ },
+ "campana_D3": {
+  "design": "note/church_bell",
+  "pitch": "D3"
+ },
+ "campana_G3": {
+  "design": "note/church_bell",
+  "pitch": "G3"
+ },
+ "carton": {
+  "design": "paper/card"
+ },
+ "ciudad": {
+  "design": "city/street"
+ },
+ "cuenco_A3": {
+  "design": "note/singing_bowl",
+  "pitch": "A3"
+ },
+ "cuenco_D3": {
+  "design": "note/singing_bowl",
+  "pitch": "D3"
+ },
+ "destellos": {
+  "design": "sparkle/magic"
+ },
+ "disparo": {
+  "design": "gunshot/rifle"
+ },
+ "escobilla": {
+  "design": "snare/brush"
+ },
+ "fuego": {
+  "design": "fire/large"
+ },
+ "golpe_ancho": {
+  "design": "boom/wide"
+ },
+ "guitarra_A4": {
+  "design": "note/nylon_guitar",
+  "pitch": "A4"
+ },
+ "guitarra_B4": {
+  "design": "note/nylon_guitar",
+  "pitch": "B4"
+ },
+ "guitarra_Bb4": {
+  "design": "note/nylon_guitar",
+  "pitch": "Bb4"
+ },
+ "guitarra_C#4": {
+  "design": "note/nylon_guitar",
+  "pitch": "C#4"
+ },
+ "guitarra_C#5": {
+  "design": "note/nylon_guitar",
+  "pitch": "C#5"
+ },
+ "guitarra_C4": {
+  "design": "note/nylon_guitar",
+  "pitch": "C4"
+ },
+ "guitarra_C5": {
+  "design": "note/nylon_guitar",
+  "pitch": "C5"
+ },
+ "guitarra_D4": {
+  "design": "note/nylon_guitar",
+  "pitch": "D4"
+ },
+ "guitarra_D5": {
+  "design": "note/nylon_guitar",
+  "pitch": "D5"
+ },
+ "guitarra_E4": {
+  "design": "note/nylon_guitar",
+  "pitch": "E4"
+ },
+ "guitarra_E5": {
+  "design": "note/nylon_guitar",
+  "pitch": "E5"
+ },
+ "guitarra_F#4": {
+  "design": "note/nylon_guitar",
+  "pitch": "F#4"
+ },
+ "guitarra_F4": {
+  "design": "note/nylon_guitar",
+  "pitch": "F4"
+ },
+ "guitarra_F5": {
+  "design": "note/nylon_guitar",
+  "pitch": "F5"
+ },
+ "guitarra_G4": {
+  "design": "note/nylon_guitar",
+  "pitch": "G4"
+ },
+ "hoja": {
+  "design": "paper/page"
+ },
+ "lapiz": {
+  "design": "pencil/write"
+ },
+ "libro_abre": {
+  "design": "book/open"
+ },
+ "libro_cierra": {
+  "design": "book/close"
+ },
+ "libro_pone": {
+  "design": "book/place"
+ },
+ "llamarada": {
+  "design": "fire/whoosh"
+ },
+ "marimba_A4": {
+  "design": "note/marimba",
+  "pitch": "A4"
+ },
+ "marimba_B4": {
+  "design": "note/marimba",
+  "pitch": "B4"
+ },
+ "marimba_Bb4": {
+  "design": "note/marimba",
+  "pitch": "Bb4"
+ },
+ "marimba_C#4": {
+  "design": "note/marimba",
+  "pitch": "C#4"
+ },
+ "marimba_C#5": {
+  "design": "note/marimba",
+  "pitch": "C#5"
+ },
+ "marimba_C4": {
+  "design": "note/marimba",
+  "pitch": "C4"
+ },
+ "marimba_C5": {
+  "design": "note/marimba",
+  "pitch": "C5"
+ },
+ "marimba_D4": {
+  "design": "note/marimba",
+  "pitch": "D4"
+ },
+ "marimba_D5": {
+  "design": "note/marimba",
+  "pitch": "D5"
+ },
+ "marimba_E4": {
+  "design": "note/marimba",
+  "pitch": "E4"
+ },
+ "marimba_E5": {
+  "design": "note/marimba",
+  "pitch": "E5"
+ },
+ "marimba_F#4": {
+  "design": "note/marimba",
+  "pitch": "F#4"
+ },
+ "marimba_F4": {
+  "design": "note/marimba",
+  "pitch": "F4"
+ },
+ "marimba_F5": {
+  "design": "note/marimba",
+  "pitch": "F5"
+ },
+ "marimba_G4": {
+  "design": "note/marimba",
+  "pitch": "G4"
+ },
+ "multitud": {
+  "design": "crowd/cheer"
+ },
+ "obturador": {
+  "design": "camera/shutter"
+ },
+ "olas": {
+  "design": "waves/rocks"
+ },
+ "pagina": {
+  "design": "page/turn"
+ },
+ "pagina_corta": {
+  "design": "next/page"
+ },
+ "papel": {
+  "design": "slide/paper"
+ },
+ "piano_A3": {
+  "design": "note/felt_piano",
+  "pitch": "A3"
+ },
+ "piano_A4": {
+  "design": "note/felt_piano",
+  "pitch": "A4"
+ },
+ "piano_A5": {
+  "design": "note/felt_piano",
+  "pitch": "A5"
+ },
+ "piano_B4": {
+  "design": "note/felt_piano",
+  "pitch": "B4"
+ },
+ "piano_Bb3": {
+  "design": "note/felt_piano",
+  "pitch": "Bb3"
+ },
+ "piano_Bb4": {
+  "design": "note/felt_piano",
+  "pitch": "Bb4"
+ },
+ "piano_C#4": {
+  "design": "note/felt_piano",
+  "pitch": "C#4"
+ },
+ "piano_C#5": {
+  "design": "note/felt_piano",
+  "pitch": "C#5"
+ },
+ "piano_C4": {
+  "design": "note/felt_piano",
+  "pitch": "C4"
+ },
+ "piano_C5": {
+  "design": "note/felt_piano",
+  "pitch": "C5"
+ },
+ "piano_D3": {
+  "design": "note/felt_piano",
+  "pitch": "D3"
+ },
+ "piano_D4": {
+  "design": "note/felt_piano",
+  "pitch": "D4"
+ },
+ "piano_D5": {
+  "design": "note/felt_piano",
+  "pitch": "D5"
+ },
+ "piano_E4": {
+  "design": "note/felt_piano",
+  "pitch": "E4"
+ },
+ "piano_E5": {
+  "design": "note/felt_piano",
+  "pitch": "E5"
+ },
+ "piano_F#4": {
+  "design": "note/felt_piano",
+  "pitch": "F#4"
+ },
+ "piano_F3": {
+  "design": "note/felt_piano",
+  "pitch": "F3"
+ },
+ "piano_F4": {
+  "design": "note/felt_piano",
+  "pitch": "F4"
+ },
+ "piano_F5": {
+  "design": "note/felt_piano",
+  "pitch": "F5"
+ },
+ "piano_G3": {
+  "design": "note/felt_piano",
+  "pitch": "G3"
+ },
+ "piano_G4": {
+  "design": "note/felt_piano",
+  "pitch": "G4"
+ },
+ "piano_G5": {
+  "design": "note/felt_piano",
+  "pitch": "G5"
+ },
+ "pizz_A4": {
+  "design": "note/pizzicato",
+  "pitch": "A4"
+ },
+ "pizz_B4": {
+  "design": "note/pizzicato",
+  "pitch": "B4"
+ },
+ "pizz_Bb4": {
+  "design": "note/pizzicato",
+  "pitch": "Bb4"
+ },
+ "pizz_C#4": {
+  "design": "note/pizzicato",
+  "pitch": "C#4"
+ },
+ "pizz_C#5": {
+  "design": "note/pizzicato",
+  "pitch": "C#5"
+ },
+ "pizz_C4": {
+  "design": "note/pizzicato",
+  "pitch": "C4"
+ },
+ "pizz_C5": {
+  "design": "note/pizzicato",
+  "pitch": "C5"
+ },
+ "pizz_D4": {
+  "design": "note/pizzicato",
+  "pitch": "D4"
+ },
+ "pizz_D5": {
+  "design": "note/pizzicato",
+  "pitch": "D5"
+ },
+ "pizz_E4": {
+  "design": "note/pizzicato",
+  "pitch": "E4"
+ },
+ "pizz_E5": {
+  "design": "note/pizzicato",
+  "pitch": "E5"
+ },
+ "pizz_F#4": {
+  "design": "note/pizzicato",
+  "pitch": "F#4"
+ },
+ "pizz_F4": {
+  "design": "note/pizzicato",
+  "pitch": "F4"
+ },
+ "pizz_F5": {
+  "design": "note/pizzicato",
+  "pitch": "F5"
+ },
+ "pizz_G4": {
+  "design": "note/pizzicato",
+  "pitch": "G4"
+ },
+ "redoble": {
+  "design": "roll/drum"
+ },
+ "relincho": {
+  "design": "horse/neigh"
+ },
+ "reloj": {
+  "design": "clock/ticktock"
+ },
+ "sala": {
+  "design": "room_tone/quiet"
+ },
+ "sello": {
+  "design": "stamp/press"
+ },
+ "sirena": {
+  "design": "ship_horn/blast"
+ },
+ "taller": {
+  "design": "factory/workshop"
+ },
+ "tambor": {
+  "design": "frame_drum/deep"
+ },
+ "tecla": {
+  "design": "typewriter/key"
+ },
+ "tic": {
+  "design": "tick/wood"
+ },
+ "timbal": {
+  "design": "timpani/hit"
+ },
+ "timbre": {
+  "design": "bicycle_bell/ring"
+ },
+ "tom": {
+  "design": "tom/floor"
+ },
+ "tren": {
+  "design": "train/pass"
+ },
+ "trote": {
+  "design": "horse/trot"
+ },
+ "vapor": {
+  "design": "steam_engine/chuff"
+ },
+ "vibra_A4": {
+  "design": "note/vibraphone",
+  "pitch": "A4"
+ },
+ "vibra_C5": {
+  "design": "note/vibraphone",
+  "pitch": "C5"
+ },
+ "vibra_D4": {
+  "design": "note/vibraphone",
+  "pitch": "D4"
+ },
+ "vibra_D5": {
+  "design": "note/vibraphone",
+  "pitch": "D5"
+ },
+ "vibra_E5": {
+  "design": "note/vibraphone",
+  "pitch": "E5"
+ },
+ "vibra_F4": {
+  "design": "note/vibraphone",
+  "pitch": "F4"
+ },
+ "vibra_F5": {
+  "design": "note/vibraphone",
+  "pitch": "F5"
+ },
+ "viento": {
+  "design": "wind/open"
+ },
+ "voces": {
+  "design": "cafe/busy"
+ },
+ "whoosh_grave": {
+  "design": "whoosh/deep"
+ },
+ "whoosh_largo": {
+  "design": "whoosh/long"
+ },
+ "whoosh_suave": {
+  "design": "whoosh/soft"
+ }
+}

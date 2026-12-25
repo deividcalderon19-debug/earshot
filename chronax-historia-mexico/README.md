@@ -8,6 +8,7 @@ Documental vertical de CHRONAX sobre la historia de México, del poblamiento a 1
 |---|---|
 | `entregables/video/` | Cinco episodios y portada. El documental completo se genera con `tools/entrega.py maestro`: supera el límite de 100 MB por archivo de GitHub |
 | `entregables/subtitulos/` | SRT del documental y de cada acto |
+| `entregables/descripciones/` | Texto para publicar cada video, con las atribuciones que exigen las licencias CC BY y CC BY-SA |
 | `audio-src/narracion/` | Un MP3 por escena y las marcas de tiempo de cada palabra |
 | `entregables/audio/` | Pistas separadas de narración, música y efectos, y partitura en MIDI |
 | `blender/`, `entregables/modelos/` | Código de las reconstrucciones y archivos .blend con materiales, luces y cámara animada |

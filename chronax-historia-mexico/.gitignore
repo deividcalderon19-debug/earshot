@@ -1,0 +1,20 @@
+node_modules/
+out/
+cache/
+__pycache__/
+# se regeneran con las herramientas del proyecto (ver README)
+public/cache/
+public/prof/
+audio-src/lib/*.wav
+audio-src/musica/*.wav
+audio-src/premezcla.wav
+public/audio/*.wav
+# el .gitignore del repositorio excluye medios: aquí son parte de la entrega
+!audio-src/**/*.mp3
+!public/audio/*.mp3
+!entregables/**/*.mp4
+!entregables/**/*.mp3
+!public/**/*.jpg
+!public/**/*.png
+# pistas maestras en flac: se entregan en mp3 dentro de entregables/audio
+audio-src/stems/

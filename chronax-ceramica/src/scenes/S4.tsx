@@ -44,7 +44,7 @@ export const S4: React.FC = () => {
 				const x = Math.min(x0, 900);
 				const act = t < fin[i] ? 1 : 0.8;
 				return (
-					<div key={r.k} style={{position: 'absolute', left: x - 200, top: y - (r.k === 'golfo' ? 68 : 40), width: 400, textAlign: 'center', opacity: p * act, transform: `translateY(${(1 - p) * 16}px)`, fontFamily: FONT.serif, fontWeight: 700, fontSize: 47, lineHeight: 0.96, color: C.crema, textShadow: '0 2px 3px rgba(20,8,2,.9), 0 0 16px rgba(30,12,4,.85), 0 0 30px rgba(30,12,4,.6)'}}>
+					<div key={r.k} style={{position: 'absolute', left: x - 200, top: r.k === 'golfo' ? Math.max(y - 68, 654) : y - 40, width: 400, textAlign: 'center', opacity: p * act, transform: `translateY(${(1 - p) * 16}px)`, fontFamily: FONT.serif, fontWeight: 700, fontSize: 47, lineHeight: 0.96, color: C.crema, textShadow: '0 2px 3px rgba(20,8,2,.9), 0 0 16px rgba(30,12,4,.85), 0 0 30px rgba(30,12,4,.6)'}}>
 						{r.n.map((l) => (
 							<div key={l}>{l}</div>
 						))}
@@ -69,7 +69,7 @@ export const S4: React.FC = () => {
 				const k = lerp(t, [ini[i] + 0.2, fin[i]], [0, 1]);
 				const an = r.alto * r.prop;
 				return (
-					<div key={r.src} style={{position: 'absolute', right: SAFE.left, top: 236, width: 560, opacity: o, textAlign: 'right'}}>
+					<div key={r.src} style={{position: 'absolute', right: SAFE.left, top: 206, width: 560, opacity: o, textAlign: 'right'}}>
 						<Img src={staticFile(`img/${r.src}.png`)} style={{height: r.alto, width: an, marginLeft: 'auto', display: 'block', marginTop: 300 - r.alto, transform: `translateX(${(1 - o) * 40}px) scale(${1 + k * 0.05})`, transformOrigin: '100% 100%', filter: 'contrast(1.050) drop-shadow(0 16px 18px rgba(0,0,0,.8))'}} />
 						<div style={{fontFamily: FONT.serif, fontWeight: 700, fontSize: 35, lineHeight: 1.05, color: C.crema, marginTop: 20, textShadow: SOMBRA}}>{r.t}</div>
 						<div style={{fontFamily: FONT.sans, fontWeight: 500, fontSize: 23, lineHeight: 1.3, color: C.crema, opacity: 0.92, marginTop: 5, marginLeft: 'auto', width: 540, textShadow: SOMBRA}}>{r.m}</div>

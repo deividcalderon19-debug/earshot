@@ -77,6 +77,8 @@ Fichas tomadas de la página de cada archivo. La columna «Clave» es el nombre 
 | orizaba_fabrica | Fábrica de algodón en Orizaba, hilado (vista estereoscópica) | sin autor registrado | h. 1900 | Sin restricciones conocidas (Library of Congress) | [ficha](https://www.loc.gov/item/2021637036/) |
 | catedral_1880s | Catedral de México | William H. Jackson, Detroit Publishing Co. | 1880-1900 | Sin restricciones conocidas (Library of Congress) | [ficha](https://www.loc.gov/item/2016817905/) |
 | cdmx_actual | Avenida 20 de Noviembre, vista aérea | ProtoplasmaKid | 2025 | CC BY-SA 4.0 | [ficha](https://commons.wikimedia.org/wiki/User:ProtoplasmaKid) |
+| cristeros | General Matías R. Villa | User:Tatehuari el 01 de Junio de 2007 | 1929 | Dominio público | [ficha](https://commons.wikimedia.org/wiki/File:General_Matías_R._Villa.JPG) |
+| pino_suarez | Jose Maria Pino Suarez | Bain News Service, publisher. | Fecha desconocida | Dominio público | [ficha](https://commons.wikimedia.org/wiki/File:Jose_Maria_Pino_Suarez.jpg) |
 | campesinos | Lázaro Cárdenas y campesinos | Agustín Víctor Casasola | 2013-08-23 09:18:48 | Dominio público | [ficha](https://commons.wikimedia.org/wiki/File:Lázaro_Cárdenas_y_campesinos.jpg) |
 | calles | Plutarco Elias Calles | National Photo Company Collection. | 1924-10-31 | Dominio público | [ficha](https://commons.wikimedia.org/wiki/File:Plutarco_Elias_Calles.jpg) |
 | vasconcelos | Jose Vasconcelos portriat c.1920s | anónimo | Circa 1920s | Dominio público | [ficha](https://commons.wikimedia.org/wiki/File:Jose_Vasconcelos_portriat_c.1920s.jpg) |

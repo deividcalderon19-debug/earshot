@@ -25,6 +25,7 @@ Los siguientes datos se verificaron fuera del artículo:
 
 ## Decisiones de edición
 
+- Años de la línea del tiempo de la escena 1: 1836, edición de *Méjico y sus revoluciones* de Mora; 1849, prólogo de la *Historia de Méjico* de Alamán; 1902, conclusión de *México: su evolución social*, dirigida por Sierra; 1911, entrada de los revolucionarios a Ciudad Juárez; 1939, llegada del Sinaia; 1968, movimiento estudiantil.
 - No se encontró una portada digitalizada de *Méjico y sus revoluciones* con licencia abierta. Se recreó con los datos bibliográficos de la edición de 1836 y se etiquetó como recreación.
 - De Alamán se muestra el manuscrito de sus *Memorias* de 1840. El artículo cita su *Historia de Méjico*, cuyo prólogo es de 1849.
 - No se localizaron retratos de José Gaos ni de José Miranda con licencia que permita publicarlos. Se les representa con fichas bibliográficas de obras suyas.

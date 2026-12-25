@@ -268,7 +268,7 @@ def abre(t, t0=0.35):
 
 
 # ------------------------------------------------------------------ línea del tiempo
-HITOS = [("1836", "Mora", "mora"), ("1849", "Alamán", "alaman"), ("1902", "Sierra", "sierra"), ("1911", "Revolución", "juarez"), ("1940", "Exilio", "exilio"), ("1968", "Movimiento estudiantil", "m68")]
+HITOS = [("1836", "Mora", "mora"), ("1849", "Alamán", "alaman"), ("1902", "Sierra", "sierra"), ("1911", "Revolución", "juarez"), ("1939", "Exilio", "exilio"), ("1968", "Movimiento estudiantil", "m68")]
 LUZ_ORO = liso("#F2B24A", brillo=5.0)
 HILO = liso("#FFC566", brillo=9.0)
 BASE = LIB.location + Vector((0, 0.0, 0.03))

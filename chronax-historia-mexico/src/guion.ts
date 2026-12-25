@@ -25,7 +25,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 	e01: {fecha: 'Poblamiento y primeras aldeas', tomas: [
 		{en: 0, mapa: 'beringia', ced: F('Beringia y el poblamiento de América', 'Fechas y rutas siguen en debate', {arriba: true})},
 		{en: 'Durante', toma: 'origenes', u: [0, 0.42], tr: 'zoom', fx: {...CALIDA, paso: {modo: 'radio', c: [0, 0], r: [0, 200], t0: 2, t1: 3}, humo: [[3, 2, 0.6, 0.5]], aves: 7}, ced: H('Cazadores-recolectores', 'Cuenca de México, final de la Edad de Hielo')},
-		{en: 'recolección', foto: 'tequixquiac', estilo: 'vitrina', tr: 'fundido', ced: F('Punta acanalada tipo Clovis', 'Pieza de Utah; el mismo tipo se halló en Sonora')},
+		{en: 'recolección', foto: 'tequixquiac', estilo: 'vitrina', tr: 'fundido', ced: F('Punta tipo Clovis', 'Pieza de Utah; el mismo tipo se halló en Sonora')},
 		{en: 'domesticar', toma: 'maiz', tr: 'fundido', fx: {polvo: 90, vin: 0.3}, doc: 'maiz', ced: H('Del teocintle al maíz', 'Miles de años de selección')},
 		{en: 'establecimiento', toma: 'origenes', u: [0.4, 1], tr: 'barrido', fx: {...CALIDA, paso: {modo: 'radio', c: [0, 0], r: [2, 150], t0: 0.02, t1: 0.42, borde: 3}, humo: [[3, 2, 0.6, 0.5]], aves: 5}, ced: H('De campamento a aldea agrícola', 'Preclásico temprano')},
 		{en: 'cerámica', doc: 'piezas', d: {p: [{f: '316301', t: 'Tecomate', s: 'Olmeca, 1250-800 a. C.'}, {f: '312156', t: 'Plato inciso', s: 'Olmeca, siglos IX-VI a. C.'}], pie: 'The Metropolitan Museum of Art, CC0'}, tr: 'cortina'},
@@ -88,7 +88,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 	e09: {fecha: '1519-1521', tomas: [
 		{en: 0, foto: 'cortes', estilo: 'vitrina', ced: F('Hernán Cortés', 'José Salomé Pina, hacia 1879')},
 		{en: ['rivalidades', 0], mapa: 'alianzas', tr: 'zoom', ced: F('Poderes y alianzas indígenas', 'Ruta de 1519', {arriba: true})},
-		{en: ['tlaxcaltecas', 0], foto: 'lienzo', estilo: 'plena', tr: 'fundido', ced: F('Cortés y Malintzin', 'Lámina del Lienzo de Tlaxcala')},
+		{en: ['tlaxcaltecas', 0], foto: 'lienzo', estilo: 'plena', tr: 'fundido', enc: [0.25, 0.45, 1.02, 0.6, 0.45, 1.02], ced: F('Cortés y Malintzin', 'Lámina del Lienzo de Tlaxcala')},
 		{en: ['derrota', 0], foto: 'moctezuma', estilo: 'vitrina', tr: 'fundido', ced: F('Moctezuma Xocoyotzin', 'Códice Florentino, libro IX, siglo XVI')},
 		{en: ['epidemias', 0], foto: 'viruela', estilo: 'mesa', tr: 'tinta', ced: F('Enfermos de viruela', 'Códice Florentino, libro XII')},
 		{en: ['1521', 0], foto: 'conquista_pintura', estilo: 'vitrina', tr: 'fundido', ced: F('Conquista de Tenochtitlan', 'Óleo anónimo, segunda mitad del siglo XVII')},
@@ -145,7 +145,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 		{en: ['José', 0], foto: 'morelos', estilo: 'plena', tr: 'fundido', ced: F('José María Morelos', 'Grabado del siglo XIX')},
 		{en: ['lucha', 0], mapa: 'morelos', tr: 'zoom', ced: F('La insurgencia en el sur', '1811-1814', {arriba: true})},
 		{en: ['Congreso', 0], doc: 'sentimientos', tr: 'cortina', ced: F('Sentimientos de la Nación', 'Transcripción parcial')},
-		{en: ['Constitución', 0], foto: 'apatzingan', estilo: 'mesa', tr: 'fundido', ced: F('Decreto Constitucional de Apatzingán', '22 de octubre de 1814')},
+		{en: ['Constitución', 0], foto: 'apatzingan', estilo: 'mesa', tr: 'fundido', ced: F('Decreto Constitucional de Apatzingán', '22 de octubre de 1814, reimpreso en 1821')},
 	]},
 	e17: {fecha: '1815-1823', tomas: [
 		{en: 0, mapa: 'sur1821', ced: F('Las guerrillas del sur', undefined, {arriba: true})},
@@ -157,7 +157,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 		{en: ['caída', 0], foto: 'manifiesto', estilo: 'mesa', tr: 'fundido', ced: F('Manifiesto de Iturbide', 'Escrito en el exilio, 1823')},
 	]},
 	e18: {fecha: '1824-1846', tomas: [
-		{en: 0, foto: 'constitucion1824', estilo: 'mesa', ced: F('Constitución de 1824')},
+		{en: 0, foto: 'constitucion1824', estilo: 'mesa', ced: F('Constitución de 1824', 'Portada de la edición original')},
 		{en: ['república', 0], toma: 'congreso', tr: 'zoom', fx: {polvo: 90, pcol: '#FFE0A6'}, ced: H('Sesión del Congreso', 'Década de 1820')},
 		{en: ['federalistas', 0], mapa: 'federal', tr: 'fundido', ced: F('Dos formas de organizar el país', undefined, {arriba: true})},
 		{en: ['Antonio', 0], foto: 'santaanna', estilo: 'plena', tr: 'fundido', ced: F('Antonio López de Santa Anna')},
@@ -191,7 +191,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 	e22: {fecha: '1867-1876', tomas: [
 		{en: 0, doc: 'retratos', d: {fotos: [{f: 'juarez', t: 'Benito Juárez', s: 'Presidente hasta 1872'}, {f: 'lerdo_sebastian', t: 'Sebastián Lerdo de Tejada', s: 'Presidente de 1872 a 1876'}]}},
 		{en: ['instituciones', 0], toma: 'tren_fondo', sujeto: 'tren_convoy', tr: 'zoom', fx: {fcol: '#C9D3CE', niebla0: 60, niebla: 620, exp: 1.45, vapor: [[5, 0, 34.7, 0.8]], aves: 7}, ced: H('Ferrocarril Mexicano', 'Viaducto de hierro en la sierra')},
-		{en: ['códigos', 0], foto: 'periodico', estilo: 'mesa', tr: 'fundido', ced: F('Prensa y opinión pública')},
+		{en: ['códigos', 0], foto: 'periodico', estilo: 'mesa', tr: 'fundido', ced: F('El Monitor Republicano', 'Ciudad de México, 17 de enero de 1858')},
 		{en: ['ferroviario', 0], mapa: 'fc1873', tr: 'barrido', ced: F('Línea México-Veracruz', undefined, {arriba: true})},
 		{en: ['rebeliones', 0], foto: 'catedral_1880s', estilo: 'plena', tr: 'fundido', ced: F('Plaza Mayor y Catedral de México', 'William H. Jackson, década de 1880')},
 	]},
@@ -233,7 +233,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 	]},
 	e27: {fecha: '1920-1929', tomas: [
 		{en: 0, foto: 'revolucion_ruinas', estilo: 'plena', ced: F('Refugiados en un tren cerca de Torreón', 'Años de la Revolución')},
-		{en: ['instituciones', 0], doc: 'retratos', tr: 'fundido', d: {fotos: [{f: 'obregon', t: 'Álvaro Obregón', s: 'Presidente de 1920 a 1924'}, {f: 'vasconcelos', t: 'José Vasconcelos', s: 'Secretario de Educación, 1921-1924'}]}},
+		{en: ['instituciones', 0], doc: 'retratos', tr: 'fundido', d: {fotos: [{f: 'obregon', t: 'Álvaro Obregón', s: 'Presidente de 1920 a 1924'}, {f: 'vasconcelos', t: 'José Vasconcelos', s: 'Educación, de 1921 a 1924'}]}},
 		{en: ['educación', 0], toma: 'escuela', tr: 'zoom', fx: {...HUMEDA, niebla: 1300, niebla0: 80, aves: 6}, ced: H('Escuela rural', 'Década de 1920')},
 		{en: ['Plutarco', 0], foto: 'calles', estilo: 'vitrina', tr: 'fundido', ced: F('Plutarco Elías Calles', 'Presidente de 1924 a 1928')},
 		{en: ['Banco', 0], foto: 'banxico', estilo: 'plena', tr: 'fundido', ced: F('Banco de México', 'Fundado el 1 de septiembre de 1925')},
@@ -244,7 +244,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 	e28: {fecha: '1934-1940', tomas: [
 		{en: 0, foto: 'cardenas', estilo: 'plena', ced: F('Lázaro Cárdenas', 'Nacionalización de los ferrocarriles, 1937')},
 		{en: ['gobierno', 0], doc: 'reparto', tr: 'cortina', ced: F('Reparto agrario', 'Representación gráfica', {arriba: true})},
-		{en: ['organizaciones', 0], foto: 'campesinos', estilo: 'plena', tr: 'fundido', ced: F('Campesinos mexicanos')},
+		{en: ['organizaciones', 0], foto: 'campesinos', estilo: 'plena', tr: 'fundido', ced: F('Cárdenas con campesinos', 'Hacia 1934')},
 		{en: ['cultural', 0], foto: 'indigenismo', estilo: 'plena', tr: 'fundido', ced: F('Castillo de Chapultepec en 1884', 'Museo Nacional de Historia por ley de 1939')},
 		{en: ['1938', 0], mapa: 'petroleo', tr: 'zoom', ced: F('Regiones petroleras', undefined, {arriba: true})},
 		{en: ['conflicto', 0], toma: 'petroleo', tr: 'barrido', fx: {...CALIDA, niebla: 1500, niebla0: 80, humo: [[8, 20, 14, 1.4]], hcol: '#7A7068'}, ced: H('Campo petrolero', 'Década de 1930')},
@@ -253,9 +253,9 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 	e29: {fecha: '1940-1970', tomas: [
 		{en: 0, toma: 'ciudad', u: [0, 0.6], tr: 'zoom', fx: {fcol: '#D3D8D6', niebla0: 200, niebla: 2600, paso: {modo: 'x', dir: [0.4, 0.92], r: [-260, 900], t0: 0.14, t1: 0.72, borde: 18, trazo: 1}, aves: 4}, ced: H('Ciudad de México, de 1930 a 1960', 'Volúmenes urbanos esquemáticos')},
 		{en: ['construyeron', 0], foto: 'presa', estilo: 'plena', tr: 'fundido', ced: F('Presa Álvaro Obregón, Sonora', 'Construida entre 1947 y 1952')},
-		{en: ['escuelas', 0], foto: 'cu', estilo: 'plena', tr: 'fundido', ced: F('Ciudad Universitaria', 'Inaugurada en 1952')},
+		{en: ['escuelas', 0], foto: 'cu', estilo: 'plena', tr: 'fundido', ced: F('Biblioteca Central, Ciudad Universitaria', 'Campus inaugurado en 1952')},
 		{en: ['expansión', 0], mapa: 'migracion', tr: 'zoom', ced: F('Del campo a la ciudad', 'Flujos esquemáticos', {arriba: true})},
-		{en: ['centros', 0], doc: 'cine', tr: 'cortina', ced: F('Época de oro del cine', 'Recreación gráfica')},
+		{en: ['centros', 0], doc: 'cine', tr: 'cortina', ced: F('Época de oro del cine', 'Tito Guízar, Esther Fernández y Luis Aguilar')},
 		{en: ['Sin', 0], foto: 'latino', estilo: 'plena', tr: 'fundido', ced: F('Torre Latinoamericana', 'Terminada en 1956')},
 		{en: ['sistema', 0], toma: 'ciudad', u: [0.5, 1], tr: 'fundido', fx: {fcol: '#D3D8D6', niebla0: 200, niebla: 2600, est: ['b'], aves: 4}, ced: H('La capital hacia 1960', 'Volúmenes urbanos esquemáticos')},
 	]},

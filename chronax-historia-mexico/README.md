@@ -9,7 +9,7 @@ Documental vertical de CHRONAX sobre la historia de México, del poblamiento a 1
 | `entregables/` | Documental completo, cinco episodios, portada y subtítulos SRT |
 | `audio-src/narracion/` | Un MP3 por escena y las marcas de tiempo de cada palabra |
 | `entregables/audio/` | Pistas separadas de narración, música y efectos, y partitura en MIDI |
-| `blender/`, `entregables/modelos/` | Código de las reconstrucciones y modelos GLB |
+| `blender/`, `entregables/modelos/` | Código de las reconstrucciones y archivos .blend con materiales, luces y cámara animada |
 | `public/img/`, `public/mapas/` | Imágenes de archivo y capas de los mapas |
 | `docs/fuentes.md` | Bibliografía, contraste de datos y criterios de reconstrucción |
 | `docs/creditos_imagenes.md` | Autoría, procedencia y licencia de cada imagen |
@@ -36,6 +36,7 @@ python tools/tts.py && python tools/linea_tiempo.py      # voz y línea de tiemp
 python tools/imagenes.py && python tools/creditos.py     # imágenes y créditos
 node tools/exporta.mjs                                   # lista de planos
 python blender/escenas_a.py teotihuacan                  # vistas de una reconstrucción
+python blender/guarda_modelos.py entregables/modelos      # archivos .blend editables
 python tools/camara.py e03_1                             # cuadros de una toma
 python tools/profundidad.py modelo.onnx && python tools/fotos.py
 MITAD=1 node tools/mapas3d.mjs tomas && python tools/intermedios.py

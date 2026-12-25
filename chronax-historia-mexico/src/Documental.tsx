@@ -14,13 +14,11 @@ export const Documental: React.FC<{sonido?: boolean}> = ({sonido = true}) => {
 	const n = s.f1 - s.f0;
 	const vivos = PLANOS.filter((q) => f >= q.f0 && f < q.f1);
 	const H = HISTORIA[s.id];
-	/* los mapas son claros: la cabecera y la cédula necesitan un velo que entra y sale con ellos */
-	const velo = Math.max(0, ...vivos.filter((q) => q.tipo === 'mapa').map((q) => Math.min(1, (f - q.f0) / 12, (q.f1 - f) / 12)));
 	return (
 		<AbsoluteFill style={{background: '#0B0705'}}>
 			<Precarga />
 			{/^e\d/.test(s.id) || vivos.length ? vivos.map((q) => <Toma key={q.id} q={q} f={f - q.f0} demora={q.id.endsWith('_0') && q.esc !== 'e32' ? 100 : 0} />) : null}
-			{H && s.id !== 'e32' ? <Cabecera titulo={s.titulo as string} fecha={H.fecha} acto={s.acto} num={Number(s.id.slice(1))} f={g} n={n} velo={velo} /> : null}
+			{H && s.id !== 'e32' ? <Cabecera titulo={s.titulo as string} fecha={H.fecha} acto={s.acto} num={Number(s.id.slice(1))} f={g} n={n} /> : null}
 			{s.id === 'intro' ? <Intro f={g} n={n} /> : null}
 			{/^c\d$/.test(s.id) ? <Acto acto={Number(s.id[1])} f={g} n={n} /> : null}
 			{s.id === 'cierre' ? <Cierre f={g} n={n} /> : null}

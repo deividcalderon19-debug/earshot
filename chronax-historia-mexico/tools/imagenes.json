@@ -564,16 +564,16 @@
   "corto": "Juan Álvarez"
  },
  "juarez": {
-  "titulo": "Presidente Benito Pablo Juárez García",
-  "autor": "Pelegrín Clavé",
-  "fecha": "circa 1862",
+  "titulo": "Benito Juárez standing photo",
+  "autor": "anónimoanónimo",
+  "fecha": "circa 1860",
   "licencia": "Dominio público",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Presidente_Benito_Pablo_Ju%C3%A1rez_Garc%C3%ADa.jpg",
-  "ficha": "https://commons.wikimedia.org/wiki/File:Presidente_Benito_Pablo_Juárez_García.jpg",
-  "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Presidente_Benito_Pablo_Ju%C3%A1rez_Garc%C3%ADa.jpg/330px-Presidente_Benito_Pablo_Ju%C3%A1rez_Garc%C3%ADa.jpg",
-  "w": 1680,
-  "h": 2048,
-  "corto": "Juárez"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Benito_Ju%C3%A1rez_standing_photo.jpg",
+  "ficha": "https://commons.wikimedia.org/wiki/File:Benito_Juárez_standing_photo.jpg",
+  "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Benito_Ju%C3%A1rez_standing_photo.jpg/330px-Benito_Ju%C3%A1rez_standing_photo.jpg",
+  "w": 722,
+  "h": 1200,
+  "corto": "Benito Juárez, h. 1860"
  },
  "puebla": {
   "titulo": "Batalla de Puebla, 5-5-1862 (1870)",
@@ -1339,5 +1339,62 @@
   "w": 2304,
   "h": 1728,
   "corto": "Presa Álvaro Obregón, Sonora"
+ },
+ "cu": {
+  "titulo": "Biblioteca Central UNAM Campus CU",
+  "autor": "Ritmodelalluvia",
+  "fecha": "2026-05-29 12:54:36",
+  "licencia": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Biblioteca_Central_UNAM_Campus_CU.jpg",
+  "ficha": "https://commons.wikimedia.org/wiki/File:Biblioteca_Central_UNAM_Campus_CU.jpg",
+  "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Biblioteca_Central_UNAM_Campus_CU.jpg/330px-Biblioteca_Central_UNAM_Campus_CU.jpg",
+  "w": 3000,
+  "h": 4000,
+  "corto": "Biblioteca Central, UNAM"
+ },
+ "lerdo_miguel": {
+  "titulo": "Miguel Lerdo de Tejada-drawing",
+  "autor": "C. Castro",
+  "fecha": "1856",
+  "licencia": "Dominio público",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Miguel_Lerdo_de_Tejada-drawing.jpg",
+  "ficha": "https://commons.wikimedia.org/wiki/File:Miguel_Lerdo_de_Tejada-drawing.jpg",
+  "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Miguel_Lerdo_de_Tejada-drawing.jpg/330px-Miguel_Lerdo_de_Tejada-drawing.jpg",
+  "w": 1352,
+  "h": 1580,
+  "corto": "Miguel Lerdo de Tejada, 1856"
+ },
+ "constitucion1824": {
+  "titulo": "Constitucion federal de los Estados Unidos Mexicanos 1824",
+  "autor": "[Mexico] Impr. del supremo gobierno [1824?]",
+  "fecha": "1824",
+  "licencia": "Dominio público",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Constitucion_federal_de_los_Estados_Unidos_Mexicanos_1824.jpg",
+  "ficha": "https://commons.wikimedia.org/wiki/File:Constitucion_federal_de_los_Estados_Unidos_Mexicanos_1824.jpg",
+  "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Constitucion_federal_de_los_Estados_Unidos_Mexicanos_1824.jpg/330px-Constitucion_federal_de_los_Estados_Unidos_Mexicanos_1824.jpg",
+  "w": 1562,
+  "h": 2368,
+  "corto": "Constitución federal de 1824"
+ },
+ "periodico": {
+  "titulo": "Charnay anuncia a Michaud El Monitor Republicano 1858-01-17",
+  "autor": "El Monitor Republicano",
+  "fecha": "1858-01-17",
+  "licencia": "Dominio público",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Charnay_anuncia_a_Michaud_El_Monitor_Republicano_1858-01-17.jpg",
+  "ficha": "https://commons.wikimedia.org/wiki/File:Charnay_anuncia_a_Michaud_El_Monitor_Republicano_1858-01-17.jpg",
+  "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Charnay_anuncia_a_Michaud_El_Monitor_Republicano_1858-01-17.jpg/330px-Charnay_anuncia_a_Michaud_El_Monitor_Republicano_1858-01-17.jpg",
+  "w": 2587,
+  "h": 3394,
+  "corto": "El Monitor Republicano, 1858"
+ },
+ "apatzingan": {
+  "titulo": "Decreto constitucional para la libertad de la America mexicana, sancionado en Apatzingan á 22 de octubre de 1814 (reimpresión de 1821)",
+  "autor": "Oficina de Mariano de Zúñiga y Ontiveros",
+  "fecha": "1821",
+  "licencia": "Dominio público (Library of Congress, Law Library)",
+  "url": "https://tile.loc.gov/image-services/iiif/public:law:0020755604A:00001/full/pct:100.0/0/default.jpg",
+  "ficha": "https://www.loc.gov/item/44015778/",
+  "corto": "Decreto de Apatzingán, impreso de 1821"
  }
 }

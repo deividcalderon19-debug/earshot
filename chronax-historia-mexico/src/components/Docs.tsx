@@ -155,7 +155,7 @@ const Siglos: React.FC<PD> = ({f, n, acto}) => {
 				const vivo = cur <= b;
 				return (
 					<div key={t}>
-						<div style={{position: 'absolute', left: a > 640 ? undefined : X(a), right: a > 640 ? 1080 - X(b) : undefined, top: y, ...sans(29, vivo ? '#FFF6E2' : C.beige), textShadow: S, whiteSpace: 'nowrap'}}>{t}</div>
+						<div style={{position: 'absolute', left: X(a), top: y, ...sans(29, vivo ? '#FFF6E2' : C.beige), textShadow: S, whiteSpace: 'nowrap'}}>{t}</div>
 						<div style={{position: 'absolute', left: X(a), top: y + 42, height: 16, width: (w / 1000) * 880, borderRadius: 4, background: C.ocre, opacity: vivo ? 1 : 0.62, boxShadow: vivo ? '0 0 22px rgba(214,162,74,0.55)' : 'none'}} />
 					</div>
 				);
@@ -185,6 +185,8 @@ const Chinampa: React.FC<PD> = ({f, n}) => {
 	);
 };
 
+/** Oscurece las bandas donde van cabecera, cédula y subtítulos cuando el fondo es claro o tiene letra */
+const Bandas: React.FC<{abajo?: number}> = ({abajo = 0.86}) => <div style={{position: 'absolute', inset: 0, background: `linear-gradient(rgba(8,6,4,0.86), rgba(8,6,4,0.7) 15%, transparent 21%, transparent 58%, rgba(8,6,4,${abajo}) 67%, rgba(8,6,4,${abajo}) 80%, rgba(8,6,4,0.62))`}} />;
 const Florentino: React.FC<PD> = ({f, n}) => {
 	const m = CREDITOS_FOTO.florentino;
 	const x = f / n;
@@ -198,11 +200,11 @@ const Florentino: React.FC<PD> = ({f, n}) => {
 			<Img src={img('florentino')} style={{position: 'absolute', left: (1080 - w) / 2, top, width: w, height: h, boxShadow: '0 30px 80px rgba(0,0,0,0.7)', filter: 'brightness(0.92)'}} />
 			{([['español', 0], ['náhuatl', 1]] as const).map(([t, i]) => (
 				<React.Fragment key={t}>
-					<div style={{position: 'absolute', left: i ? '51%' : '9%', width: '40%', top: 440, height: 830 * g(i), background: `linear-gradient(rgba(255,220,130,0.22), rgba(255,220,130,0.10))`, borderTop: `3px solid ${i ? C.rojoClaro : C.ocre}`, mixBlendMode: 'screen'}} />
+					<div style={{position: 'absolute', left: i ? '51%' : '9%', width: '40%', top: 440, height: 700 * g(i), background: `linear-gradient(rgba(255,220,130,0.22), rgba(255,220,130,0.10))`, borderTop: `3px solid ${i ? C.rojoClaro : C.ocre}`, mixBlendMode: 'screen'}} />
 					<div style={{position: 'absolute', left: i ? 560 : 104, top: 384, padding: '6px 16px 9px', background: 'rgba(16,10,6,0.86)', borderRadius: 3, opacity: g(i), ...sans(30)}}>{t}</div>
 				</React.Fragment>
 			))}
-			<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(70% 60% at 50% 42%, transparent 40%, rgba(8,5,3,0.72))'}} />
+			<Bandas />
 		</AbsoluteFill>
 	);
 };
@@ -482,8 +484,8 @@ const Prensa: React.FC<PD> = ({f, n, d}) => {
 };
 
 /** Película en marcha: el cine como parte de la vida urbana */
-const Cine: React.FC<PD> = ({f, n}) => {
-	const L = ['cine_a', 'cine_b', 'cine_c', 'latino', 'cu'].filter((k) => CREDITOS_FOTO[k]);
+const Cine: React.FC<PD> = ({f}) => {
+	const L = ['cine_a', 'cine_c', 'cine_b'].filter((k) => CREDITOS_FOTO[k]);
 	const v = f * 5.2;
 	const par = 0.94 + 0.06 * Math.sin(f * 2.1) * Math.sin(f * 0.7);
 	return (
@@ -493,8 +495,7 @@ const Cine: React.FC<PD> = ({f, n}) => {
 				{Array.from({length: 7}, (_, i) => { const y = ((i * 470 - v) % (7 * 470) + 7 * 470) % (7 * 470) - 470; const k = L[i % L.length]; return k ? <div key={i} style={{position: 'absolute', left: 88, top: y, width: 564, height: 440, overflow: 'hidden', borderRadius: 10}}><Img src={img(k)} style={{width: '100%', height: '100%', objectFit: 'cover', filter: `grayscale(1) sepia(0.25) contrast(1.15) brightness(${par})`}} /></div> : null; })}
 				{[26, 676].map((x) => Array.from({length: 34}, (_, i) => <div key={`${x}-${i}`} style={{position: 'absolute', left: x, top: ((i * 74 - v) % 2516 + 2516) % 2516 - 74, width: 38, height: 46, borderRadius: 8, background: 'rgba(255,236,196,0.72)'}} />))}
 			</div>
-			<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(80% 60% at 50% 42%, transparent 40%, rgba(5,4,3,0.86))'}} />
-			<div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 20 * (f / n)}} />
+			<Bandas />
 		</AbsoluteFill>
 	);
 };

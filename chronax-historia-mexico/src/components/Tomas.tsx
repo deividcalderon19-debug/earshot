@@ -39,6 +39,7 @@ const Contenido: React.FC<{q: Plano; f: number}> = ({q, f}) => {
 	return (
 		<AbsoluteFill>
 			<Img src={cuadro(q.id, Math.min(f, q.n - 1))} style={LLENA} />
+			{q.tipo === 'mapa' ? <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 760, background: MAPAS[q.mapa as string].base === 'mundo' ? 'linear-gradient(rgba(11,7,5,0.8), rgba(11,7,5,0.55) 55%, transparent)' : 'linear-gradient(#0B0705 24%, rgba(11,7,5,0.86) 37%, rgba(11,7,5,0.6) 54%, rgba(11,7,5,0.22) 78%, transparent)'}} /> : null}
 			{q.tipo === 'mapa' ? <RotulosMapa m={MAPAS[q.mapa as string]} t={(f / FPS) * (q.ritmo ?? 1)} f={f} n={q.n} /> : null}
 			{D ? <D f={f} n={q.n} acto={q.acto} d={q.d ?? {}} /> : null}
 		</AbsoluteFill>

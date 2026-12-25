@@ -20,7 +20,7 @@ export const Subtitles: React.FC<{desde?: number}> = ({desde = 0}) => {
 				{cue.lines.map((line, li) => (
 					<div key={li} style={{fontFamily: FONT.sans, fontWeight: 600, fontSize: 48, lineHeight: 1.22, textAlign: 'center', whiteSpace: 'nowrap', textShadow: '0 2px 3px rgba(0,0,0,0.95), 0 0 14px rgba(0,0,0,0.8), 0 0 34px rgba(0,0,0,0.6)'}}>
 						{line.map((w, wi) => (
-							<span key={wi} style={{color: w.hl ? C.ocreClaro : '#FBF5E6', opacity: lerp(t, [w.t0 - 0.05, w.t0 + 0.12], [0.55, 1])}}>{w.text}{wi < line.length - 1 ? ' ' : ''}</span>
+							<span key={wi} style={{color: w.hl ? C.ocreClaro : '#FBF5E6', opacity: lerp(t, [w.t0 - 0.05, w.t0 + 0.12], [0.64, 1])}}>{w.text}{wi < line.length - 1 ? ' ' : ''}</span>
 						))}
 					</div>
 				))}

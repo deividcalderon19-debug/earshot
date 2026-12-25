@@ -26,14 +26,14 @@ export const Cedula: React.FC<{c: Ced; f: number; n: number; acto: number; demor
 };
 
 /** Cabecera de escena: el título entra grande y se retira a la esquina con la fecha. */
-export const Cabecera: React.FC<{titulo: string; fecha: string; acto: number; num: number; f: number; n: number; velo?: number}> = ({titulo, fecha, acto, num, f, n, velo = 0}) => {
+export const Cabecera: React.FC<{titulo: string; fecha: string; acto: number; num: number; f: number; n: number}> = ({titulo, fecha, acto, num, f, n}) => {
 	const e = lerp(f, [6, 26], [0, 1], ease.out);
 	const k = lerp(f, [84, 108], [0, 1], ease.inOut);
 	const s = lerp(f, [n - 14, n - 2], [1, 0]);
 	const g = 1 - k;
 	return (
 		<div style={{position: 'absolute', left: SAFE.left - 10, right: SAFE.left - 10, top: SAFE.top, opacity: Math.min(e, s)}}>
-			<div style={{position: 'absolute', left: -SAFE.left, right: -SAFE.left, top: -SAFE.top, height: 640, background: 'linear-gradient(rgba(6,5,4,0.78), rgba(6,5,4,0.5) 55%, transparent)', opacity: Math.max(0.42 + 0.58 * g, velo)}} />
+			<div style={{position: 'absolute', left: -SAFE.left, right: -SAFE.left, top: -SAFE.top, height: 400 + 240 * g, background: 'linear-gradient(rgba(6,5,4,0.78), rgba(6,5,4,0.5) 55%, transparent)', opacity: 0.42 + 0.58 * g}} />
 			<div style={{position: 'relative', display: 'flex', alignItems: 'baseline', gap: 16, fontFamily: FONT.sans, fontWeight: 600, fontSize: titulo.length > 40 ? 26 : 28, color: ACTO[acto].acento, textShadow: S, whiteSpace: 'nowrap'}}>
 				<span style={{fontVariantNumeric: 'tabular-nums'}}>{num}</span>
 				<span style={{color: C.beige, opacity: k, position: 'absolute', left: 50}}>{titulo}</span>

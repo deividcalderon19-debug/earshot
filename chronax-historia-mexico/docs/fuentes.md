@@ -35,6 +35,16 @@ Las barras de la escena 5 son aproximadas: Teotihuacan 200-600, Monte Albán 300
 
 Los pliegos, hojas y tarjetas que muestran estos textos son composiciones gráficas del proyecto. No son facsímiles.
 
+El impreso del Decreto de Apatzingán que aparece en la escena 16 sí es un documento original: la reimpresión de 1821 hecha en la oficina de Mariano de Zúñiga y Ontiveros, digitalizada por la [Biblioteca del Congreso de Estados Unidos](https://www.loc.gov/item/44015778/). También son originales la portada de la Constitución de 1824 y la plana de *El Monitor Republicano* del 17 de enero de 1858.
+
+## Material pedido que no se pudo incluir
+
+- Sacro de Tequixquiac: no se halló una fotografía con licencia que permita publicarla. La escena 1 muestra una punta tipo Clovis procedente de Utah, y la cédula aclara que el mismo tipo se ha encontrado en Sonora. El sacro se menciona en la tabla de arriba.
+- Murales de Diego Rivera (m. 1957) y José Clemente Orozco (m. 1949): el [artículo 29 de la Ley Federal del Derecho de Autor](https://mley.mx/LFDA/articulo/29/) protege la obra hasta cien años después de la muerte del autor. Por prudencia se trataron como obras con derechos vigentes; para reproducirlos habría que consultar a los titulares. La escena 27 usa fotografías de la época y una reconstrucción de escuela rural.
+- Portadas de periódicos de 1982: están protegidas. La crisis se explica con una línea de tiempo y una gráfica de deuda.
+- Fotografías de la Mediateca INAH: su licencia general (CC BY-NC-ND) impide modificarlas y usarlas con fines comerciales. Solo se tomaron imágenes que Wikimedia Commons registra en dominio público, algunas procedentes del fondo Casasola.
+- Ilustraciones y fotografías del libro de González y González: la edición reserva todos los derechos y no se reprodujo ninguna.
+
 ## Cifras
 
 - Red ferroviaria: unos 640 km en 1876 y más de 19 000 en 1910. Las cifras de cada año varían un poco entre autores ([UAM, *Sociológica*](https://sociologicamexico.azc.uam.mx/index.php/Sociologica/article/download/701/674); [INAH, *Historias*](https://revistas.inah.gob.mx/index.php/historias/article/download/13906/15004/27967); [Museo de los Ferrocarriles](https://www.museodelferrocarril.org/literaturaferroviaria/mx/Historia/03-LuzCarregha.pdf)).
@@ -55,6 +65,6 @@ El relieve sale de Terrain Tiles (AWS Open Data) y las costas y ríos de Natural
 
 ## Reconstrucciones digitales
 
-Todas llevan la leyenda «Reconstrucción hipotética». Plantas, proporciones y colores parten de descripciones publicadas y de fotografías de los sitios, con simplificaciones: las figuras humanas, la vegetación, el número de casas y los acabados son conjeturas razonables, no datos de excavación. La cabeza colosal es un escaneo tridimensional de rmark con licencia CC BY 4.0. Las escenas «tipo», como la hacienda, el puerto o el campo petrolero, no retratan un lugar concreto.
+Todas llevan la leyenda «Reconstrucción hipotética». Plantas, proporciones y colores parten de descripciones publicadas y de fotografías de los sitios, con simplificaciones: las figuras humanas, la vegetación, el número de casas y los acabados son conjeturas razonables, no datos de excavación. La cabeza colosal es un escaneo tridimensional de rmark con licencia CC BY 4.0. Las yácatas, Mitla y Tenochtitlan muestran el estado hacia 1500. Las escenas «tipo», como la hacienda, el puerto o el campo petrolero, no retratan un lugar concreto.
 
 No se usaron imágenes generadas por inteligencia artificial.

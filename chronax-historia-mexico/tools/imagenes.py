@@ -14,7 +14,7 @@ def direccion(o):
     """Wikimedia pide usar sus miniaturas en vez de los originales: toma la menor que cubre 1080 x 1920"""
     if not o.get("mini"): return o["url"]
     w, h = o["w"], o["h"]; meta = max(1500, 2050 * w / h); c = [p for p in PASOS if p < w]
-    if not c: return o["url"]  # el original solo cuando es más chico que la menor miniatura
+    if not c: return re.sub(r"\d+px-(?=[^/]*$)", "500px-", o["mini"]) if os.environ.get("CHICAS") else o["url"]  # originales pequeños; CHICAS=1 acepta la miniatura de 500 px
     p = next((p for p in c if p >= min(meta, w)), c[-1]); p = min(p, int(sys_max)); return re.sub(r"\d+px-(?=[^/]*$)", f"{p}px-", o["mini"])
 def baja(u):
     for i in range(4):

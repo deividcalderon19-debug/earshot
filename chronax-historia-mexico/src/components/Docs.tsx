@@ -474,11 +474,11 @@ const Prensa: React.FC<PD> = ({f, n, d}) => {
 			{L.map((k, i) => {
 				const m = CREDITOS_FOTO[k];
 				const e = p01(f, i * 22, 20 + i * 22);
-				const w = 700;
-				const h = Math.min((w * m.h) / m.w, 960);
-				return <div key={k} style={{position: 'absolute', left: 130 + i * 110, top: 330 + i * 70, width: w, height: h, overflow: 'hidden', opacity: Math.min(1, e * 3), transform: `translate(${(1 - e) * (i % 2 ? 500 : -400)}px, ${(1 - e) * 400}px) rotate(${(i % 2 ? 4 : -5) + (1 - e) * 50 + 1.2 * x}deg) scale(${1.2 - 0.2 * e + 0.05 * x})`, boxShadow: '0 30px 60px rgba(0,0,0,0.7)', background: '#E3D5B4'}}><Img src={img(k)} style={{width: w, height: (w * m.h) / m.w}} /><div style={{position: 'absolute', inset: 0, background: 'linear-gradient(115deg, rgba(120,80,30,0.16), transparent 50%, rgba(60,30,10,0.25))'}} /></div>;
+				const w = 610;
+				const h = Math.min((w * m.h) / m.w, 800);
+				return <div key={k} style={{position: 'absolute', left: 130 + i * 210, top: 318 + i * 50, width: w, height: h, overflow: 'hidden', opacity: Math.min(1, e * 3), transform: `translate(${(1 - e) * (i % 2 ? 500 : -400)}px, ${(1 - e) * 400}px) rotate(${(i % 2 ? 4 : -5) + (1 - e) * 50 + 1.2 * x}deg) scale(${1.2 - 0.2 * e + 0.05 * x})`, boxShadow: '0 30px 60px rgba(0,0,0,0.7)', background: '#E3D5B4'}}><Img src={img(k)} style={{width: w, height: (w * m.h) / m.w}} /><div style={{position: 'absolute', inset: 0, background: 'linear-gradient(115deg, rgba(120,80,30,0.16), transparent 50%, rgba(60,30,10,0.25))'}} /></div>;
 			})}
-			<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(70% 58% at 50% 42%, transparent 45%, rgba(8,5,3,0.72))'}} />
+			<Bandas abajo={0.8} />
 		</AbsoluteFill>
 	);
 };
@@ -535,7 +535,7 @@ const Mosaico: React.FC<PD> = ({f, n, d}) => {
 			<div style={{position: 'absolute', left: 30, top: 60, width: 1020, display: 'grid', gridTemplateColumns: 'repeat(3, 332px)', gap: 12, transform: `scale(${z})`, transformOrigin: '52% 30%'}}>
 				{L.map((k, i) => <div key={k} style={{height: 436, overflow: 'hidden', opacity: 0.35 + 0.65 * p01(f, i * 3, 20 + i * 3)}}><Img src={img(k)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 25%', filter: 'sepia(0.28) contrast(1.04)'}} /></div>)}
 			</div>
-			<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(75% 60% at 50% 44%, transparent 40%, rgba(8,5,3,0.80))'}} />
+			<div style={{position: 'absolute', inset: 0, background: 'linear-gradient(rgba(8,5,3,0.5), transparent 18%, transparent 60%, rgba(8,5,3,0.82) 71%, rgba(8,5,3,0.82) 80%, rgba(8,5,3,0.5))'}} />
 		</AbsoluteFill>
 	);
 };

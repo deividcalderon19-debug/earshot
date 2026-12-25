@@ -174,7 +174,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 	]},
 	e20: {fecha: '1854-1861', tomas: [
 		{en: 0, foto: 'alvarez', estilo: 'vitrina', ced: F('Juan Álvarez', 'Dirigente de la Revolución de Ayutla')},
-		{en: ['liberales', 0], foto: 'juarez', estilo: 'plena', tr: 'fundido', ced: F('Benito Juárez')},
+		{en: ['liberales', 0], foto: 'juarez', estilo: 'plena', tr: 'fundido', ced: F('Benito Juárez', 'Óleo de Pelegrín Clavé, hacia 1862')},
 		{en: ['leyes', 0], foto: 'lerdo_miguel', estilo: 'vitrina', tr: 'fundido', ced: F('Miguel Lerdo de Tejada', 'Autor de la ley de desamortización de 1856')},
 		{en: ['Constitución', 0], doc: 'c1857', tr: 'cortina', ced: F('Constitución de 1857', 'Paráfrasis de los artículos 3, 7 y 13')},
 		{en: ['conservadores', 0], mapa: 'reforma', tr: 'zoom', ced: F('Dos gobiernos, 1858-1861', undefined, {arriba: true})},
@@ -209,7 +209,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 		{en: ['perdieron', 0], doc: 'tierra', tr: 'cortina', ced: F('Concentración de la tierra', 'Representación gráfica, no a escala', {arriba: true})},
 		{en: ['agrícolas', 0], foto: 'cananea', estilo: 'plena', tr: 'fundido', ced: F('Huelga de Cananea, Sonora', 'William C. Greene habla a los mineros, 1906')},
 		{en: ['huelgas', 0], mapa: 'huelgas', tr: 'zoom', ced: F('Cananea y Río Blanco', undefined, {arriba: true})},
-		{en: ['prensa', 0], doc: 'prensa', tr: 'fundido', d: {fotos: ['ahuizote_1903', 'regeneracion']}, ced: F('Prensa de oposición', 'El Hijo del Ahuizote, 1903, y Regeneración')},
+		{en: ['prensa', 0], doc: 'prensa', tr: 'fundido', d: {fotos: ['ahuizote_1903', 'regeneracion']}, ced: F('Prensa de oposición', 'El Hijo del Ahuizote, 1903, y Regeneración, 1914')},
 		{en: ['Ricardo', 0], foto: 'flores_magon', estilo: 'plena', tr: 'fundido', ced: F('Ricardo Flores Magón')},
 	]},
 	e25: {fecha: '1908-1911', tomas: [
@@ -238,7 +238,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 		{en: ['Plutarco', 0], foto: 'calles', estilo: 'vitrina', tr: 'fundido', ced: F('Plutarco Elías Calles', 'Presidente de 1924 a 1928')},
 		{en: ['Banco', 0], foto: 'banxico', estilo: 'plena', tr: 'fundido', ced: F('Banco de México', 'Fundado el 1 de septiembre de 1925')},
 		{en: ['conflictos', 0], mapa: 'cristera', tr: 'zoom', ced: F('Guerra Cristera', undefined, {arriba: true})},
-		{en: ['dieron', 0], foto: 'cristeros', estilo: 'plena', tr: 'fundido', ced: F('Combatientes cristeros')},
+		{en: ['dieron', 0], foto: 'cristeros', estilo: 'vitrina', tr: 'fundido', ced: F('Amnistía cristera', 'San Gabriel, Jalisco, 1929')},
 		{en: ['1929', 0], doc: 'instituciones', tr: 'cortina', ced: F('Instituciones de la posrevolución', undefined, {arriba: true})},
 	]},
 	e28: {fecha: '1934-1940', tomas: [

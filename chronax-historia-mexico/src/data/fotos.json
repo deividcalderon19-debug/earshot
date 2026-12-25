@@ -39,6 +39,16 @@
   "url": "https://commons.wikimedia.org/wiki/File:Western_Mexico_Shaft_tomb_house_3.jpg",
   "corto": "Casa, Nayarit"
  },
+ "ameca": {
+  "w": 500,
+  "h": 793,
+  "titulo": "Ameca style figurine from Jalisco (Zeetz Jones)",
+  "autor": "Zeetz Jones",
+  "fecha": "2007-05-01",
+  "licencia": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ameca_style_figurine_from_Jalisco_(Zeetz_Jones).jpg",
+  "corto": "Figura Ameca"
+ },
  "chinesca": {
   "w": 1280,
   "h": 1920,
@@ -459,6 +469,16 @@
   "url": "https://commons.wikimedia.org/wiki/File:General_Juan_Álvarez.jpg",
   "corto": "Juan Álvarez"
  },
+ "juarez": {
+  "w": 1280,
+  "h": 1560,
+  "titulo": "Presidente Benito Pablo Juárez García",
+  "autor": "Pelegrín Clavé",
+  "fecha": "circa 1862",
+  "licencia": "Dominio público",
+  "url": "https://commons.wikimedia.org/wiki/File:Presidente_Benito_Pablo_Juárez_García.jpg",
+  "corto": "Benito Juárez, por Pelegrín Clavé"
+ },
  "puebla": {
   "w": 1920,
   "h": 1547,
@@ -478,6 +498,16 @@
   "licencia": "Dominio público",
   "url": "https://commons.wikimedia.org/wiki/File:Maximilian_of_Mexico_bw.jpg",
   "corto": "Maximiliano"
+ },
+ "carlota": {
+  "w": 500,
+  "h": 624,
+  "titulo": "Carlotta-of-Mexico",
+  "autor": "Photo by J. Malovich, Trieste.",
+  "fecha": "1864",
+  "licencia": "Dominio público",
+  "url": "https://commons.wikimedia.org/wiki/File:Carlotta-of-Mexico.jpg",
+  "corto": "Carlota"
  },
  "queretaro_1867": {
   "w": 1920,
@@ -499,6 +529,16 @@
   "url": "https://commons.wikimedia.org/wiki/File:Manifiesto_al_mundo_de_Agustin_de_Iturbide.jpg",
   "corto": "Manifiesto de Iturbide"
  },
+ "lerdo_sebastian": {
+  "w": 500,
+  "h": 695,
+  "titulo": "Sebastian Lerdo de Tejada 2",
+  "autor": "sin autor registrado",
+  "fecha": "",
+  "licencia": "Dominio público",
+  "url": "https://commons.wikimedia.org/wiki/File:Sebastian_Lerdo_de_Tejada_2.jpg",
+  "corto": "Lerdo de Tejada"
+ },
  "diaz": {
   "w": 330,
   "h": 463,
@@ -518,6 +558,16 @@
   "licencia": "Dominio público",
   "url": "https://commons.wikimedia.org/wiki/File:Gabinete_Porfirio_Diaz.tif",
   "corto": "Gabinete de Díaz"
+ },
+ "regeneracion": {
+  "w": 500,
+  "h": 660,
+  "titulo": "Tierra y Libertad Regeneracion 1914",
+  "autor": "anónimo",
+  "fecha": "1914",
+  "licencia": "Dominio público",
+  "url": "https://commons.wikimedia.org/wiki/File:Tierra_y_Libertad_Regeneracion_1914.jpg",
+  "corto": "Regeneración"
  },
  "ahuizote": {
   "w": 1920,

@@ -15,8 +15,9 @@ export const Cedula: React.FC<{c: Ced; f: number; n: number; acto: number; demor
 	const pos: React.CSSProperties = c.arriba ? {top: SAFE.top + 74} : {bottom: SAFE.bottom + 172};
 	return (
 		<div style={{position: 'absolute', left: SAFE.left - 10, maxWidth: 800, ...pos, opacity: Math.min(e, s), display: 'flex', gap: 18}}>
-			<div style={{width: 4, background: ACTO[acto].acento, transform: `scaleY(${e})`, transformOrigin: 'top', borderRadius: 2}} />
-			<div style={{transform: `translateX(${(1 - e) * -16}px)`}}>
+			<div style={{position: 'absolute', left: -150, right: -170, top: -90, bottom: -90, background: 'radial-gradient(50% 50% at 46% 50%, rgba(6,5,4,0.66), rgba(6,5,4,0.44) 45%, transparent)'}} />
+			<div style={{position: 'relative', width: 4, background: ACTO[acto].acento, transform: `scaleY(${e})`, transformOrigin: 'top', borderRadius: 2}} />
+			<div style={{position: 'relative', transform: `translateX(${(1 - e) * -16}px)`}}>
 				<div style={{fontFamily: FONT.sans, fontWeight: 600, fontSize: 35, lineHeight: 1.2, color: C.crema, textShadow: S}}>{c.t}</div>
 				{c.s ? <div style={{fontFamily: FONT.sans, fontWeight: 500, fontSize: 29, lineHeight: 1.28, marginTop: 5, color: C.beige, textShadow: S}}>{c.s}</div> : null}
 				{c.hip ? <div style={{display: 'inline-block', marginTop: 11, padding: '6px 13px 7px', fontFamily: FONT.sans, fontWeight: 600, fontSize: 25, letterSpacing: '0.02em', color: '#FFF1DC', background: 'rgba(140,50,32,0.88)', borderRadius: 3}}>{c.hip === true ? 'Reconstrucción hipotética' : c.hip}</div> : null}
@@ -33,12 +34,12 @@ export const Cabecera: React.FC<{titulo: string; fecha: string; acto: number; nu
 	const g = 1 - k;
 	return (
 		<div style={{position: 'absolute', left: SAFE.left - 10, right: SAFE.left - 10, top: SAFE.top, opacity: Math.min(e, s)}}>
-			<div style={{position: 'absolute', left: -SAFE.left, right: -SAFE.left, top: -SAFE.top, height: 400 + 240 * g, background: 'linear-gradient(rgba(6,5,4,0.78), rgba(6,5,4,0.5) 55%, transparent)', opacity: 0.42 + 0.58 * g}} />
+			<div style={{position: 'absolute', left: -SAFE.left, right: -SAFE.left, top: -SAFE.top, height: 430 + 210 * g, background: "linear-gradient(rgba(6,5,4,0.8), rgba(6,5,4,0.6) 58%, transparent)", opacity: 0.92 + 0.08 * g}} />
 			<div style={{position: 'relative', display: 'flex', alignItems: 'baseline', gap: 16, fontFamily: FONT.sans, fontWeight: 600, fontSize: titulo.length > 40 ? 26 : 28, color: ACTO[acto].acento, textShadow: S, whiteSpace: 'nowrap'}}>
 				<span style={{fontVariantNumeric: 'tabular-nums'}}>{num}</span>
 				<span style={{color: C.beige, opacity: k, position: 'absolute', left: 50}}>{titulo}</span>
 				<span style={{color: ACTO[acto].acento, opacity: g, position: 'absolute', left: 50}}>{fecha}</span>
-				<span style={{marginLeft: 'auto', opacity: k}}>{fecha}</span>
+				<span style={{marginLeft: 'auto', opacity: k, color: C.ocreClaro}}>{fecha}</span>
 			</div>
 			<div style={{position: 'relative', height: 2, marginTop: 12, background: `linear-gradient(90deg, ${ACTO[acto].acento}, rgba(255,255,255,0.12))`, transform: `scaleX(${e})`, transformOrigin: 'left', opacity: 0.8}} />
 			{g > 0 ? <div style={{position: 'absolute', top: 62, fontFamily: FONT.serif, fontWeight: 600, fontSize: titulo.length > 34 ? 74 : 84, lineHeight: 1.02, color: '#FBF3DF', textShadow: '0 2px 4px rgba(0,0,0,0.9), 0 0 34px rgba(0,0,0,0.7)', opacity: g, transform: `translateY(${(1 - e) * 26 - k * 30}px)`, textWrap: 'balance' as never}}>{titulo}</div> : null}

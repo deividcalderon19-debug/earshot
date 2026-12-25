@@ -46,7 +46,7 @@ Requiere Node 20 o posterior, FFmpeg y Python 3.11 o posterior.
 npm install
 npm run studio      # previsualización
 npm run tomas       # prerrenderiza las tomas de Three.js en public/cache3d
-npm run render      # out/chronax-historiografia.mp4
+npm run render      # out/imagen.mp4, por tramos y sin audio
 npm run entrega     # entregables/chronax-historiografia.mp4
 npm run cover       # portada
 ```
@@ -61,6 +61,6 @@ python e3_calle.py
 python e4_escritorio.py
 ```
 
-En esta entrega se renderizó un cuadro de cada dos o tres y los intermedios se interpolaron con RIFE (`tools/interpola.py`). Sin las opciones `--paso`, `--escala` y `--muestras` se renderizan todos a calidad completa.
+En esta entrega se renderizó un cuadro de cada dos, tres o cuatro, según la toma, y los intermedios se interpolaron con RIFE (`tools/interpola.py`). Sin las opciones `--paso`, `--escala` y `--muestras` se renderizan todos a calidad completa.
 
 Para cambiar la narración se edita `tools/narracion.json` y se ejecutan `tools/tts.py` (Edge TTS) o `tools/tts_azure.py` (Azure Speech), `tools/linea_tiempo.py` y `tools/mezcla.py`. Los efectos y las notas se generan con `tools/sonidos.py`, que usa el paquete earshot de este repositorio.

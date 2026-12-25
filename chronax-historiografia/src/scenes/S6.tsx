@@ -24,7 +24,7 @@ const Nombres: React.FC = () => {
 				const k = lerp(t, [n.t - 0.1, n.t + 0.25], [0, 1], ease.out);
 				const abajo = n.p[1] > 0;
 				return (
-					<div key={n.id} style={{position: 'absolute', left: Math.min(880, Math.max(230, x)) - 230, width: 460, top: y + (abajo ? 62 : -118), textAlign: 'center', fontFamily: FONT.serif, fontWeight: 700, fontSize: 52, lineHeight: 1, color: C.ocreClaro, textShadow: SOMBRA, opacity: k, transform: `translateY(${(1 - k) * 16}px)`}}>
+					<div key={n.id} style={{position: 'absolute', left: Math.min(880, Math.max(230, x)) - 230, width: 460, top: y + (abajo ? 90 : -146), textAlign: 'center', fontFamily: FONT.serif, fontWeight: 700, fontSize: 52, lineHeight: 1, color: C.ocreClaro, textShadow: SOMBRA, opacity: k, transform: `translateY(${(1 - k) * 16}px)`}}>
 						{n.nombre}
 					</div>
 				);
@@ -39,8 +39,8 @@ export const S6: React.FC = () => (
 			<Capa3D id="red" />
 			<Velos />
 			<Nombres />
-			<ChapterMark n="V" label="Ciencias sociales" hold={3.4} />
-			<Etiqueta tipo="digital" texto="Red de disciplinas, animación 3D" de={-0.1} a={6.15} />
+			<ChapterMark n="V" label="Ciencias sociales" hold={2.35} />
+			<Etiqueta tipo="digital" texto="Red de disciplinas, animación 3D" de={-0.1} a={2.4} />
 		</Plano>
 		<Plano de={6.15} a={7.7} entra="fundido" d={0.2}>
 			<Sala luz={[44, 38]} />

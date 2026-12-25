@@ -21,7 +21,7 @@ const Fuego: React.FC = () => {
 export const S3: React.FC = () => (
 	<>
 		<Plano de={-0.4} a={2.5} entra="pagina" d={0.5}>
-			<Blender id="e3" de={-0.4} n={108} />
+			<Blender id="e3" de={-0.4} n={92} />
 			<Velos />
 			<ChapterMark n="II" label="Porfiriato y Revolución" hold={2.4} />
 			<Etiqueta tipo="digital" texto="Recreación digital, h. 1905" de={-0.1} a={2.35} />

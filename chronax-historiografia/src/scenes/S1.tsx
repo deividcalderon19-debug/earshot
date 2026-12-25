@@ -22,7 +22,7 @@ export const S1: React.FC = () => (
 			<Velos />
 		</Plano>
 		<Etiqueta tipo="digital" texto="Recreación digital" de={-0.2} a={10.6} />
-		<Plano de={-0.4} a={3.4}>
+		<Plano de={-0.4} a={3.4} cola={0}>
 			<AbsoluteFill style={{background: 'linear-gradient(to bottom, rgba(8,5,3,0) 8%, rgba(8,5,3,0.62) 19%, rgba(8,5,3,0.62) 33%, rgba(8,5,3,0) 46%)'}} />
 		</Plano>
 		<Rotulo

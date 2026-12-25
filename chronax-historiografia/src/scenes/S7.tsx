@@ -59,7 +59,7 @@ export const S7: React.FC = () => (
 			<Ficha titulo="Catedral de México" credito="Detroit Publishing Co., Library of Congress" de={T1 + 0.4} a={T2 + 0.4} y={1222} />
 			<Ficha titulo="Catedral de México" credito="Foto: ProtoplasmaKid, CC BY-SA 4.0" de={T2 + 0.4} a={5.5} y={1222} />
 		</Plano>
-		<Plano de={5.6} a={9.75} entra="fundido" d={0.25}>
+		<Plano de={5.6} a={9.7} entra="fundido" d={0.25}>
 			<Capa3D id="galeria" />
 			<Velos />
 			<Etiqueta tipo="digital" texto="Galería 3D con imágenes originales" de={5.7} a={9.3} />

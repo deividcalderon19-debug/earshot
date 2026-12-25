@@ -12,7 +12,10 @@ const [MUESTRAS, ESCALA] = (process.env.REMOTION_CALIDAD3D ?? '5,0.74').split(',
 export const Capa3D: React.FC<{id: string; t?: number}> = ({id, t}) => (CACHE && t === undefined ? <Guardada id={id} /> : <Viva id={id} fijo={t} />);
 
 const Guardada: React.FC<{id: string}> = ({id}) => {
-	const f = useCurrentFrame();
+	const {fps} = useVideoConfig();
+	const {escena, a} = toma(id);
+	// al terminar la toma se sostiene su último cuadro mientras entra el plano siguiente
+	const f = Math.min(useCurrentFrame(), cuadroEscena(escena) + Math.ceil(a * fps));
 	return (
 		<AbsoluteFill>
 			<Img src={staticFile(`cache3d/${id}/${String(f).padStart(5, '0')}.jpg`)} style={{width: '100%', height: '100%'}} />

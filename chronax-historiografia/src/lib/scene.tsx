@@ -14,10 +14,14 @@ export const useT = () => {
 
 export type Entrada = 'corte' | 'fundido' | 'pagina' | 'luz';
 
-/** Un plano del montaje. Se pinta sobre el anterior y entra por corte, fundido, vuelta de página o golpe de luz. */
-export const Plano: React.FC<{de: number; a: number; entra?: Entrada; d?: number; children: React.ReactNode}> = ({de, a, entra = 'corte', d = 0.4, children}) => {
+/**
+ * Un plano del montaje. Se pinta sobre el anterior y entra por corte, fundido, vuelta de página o golpe de luz.
+ * `cola`: segundos que sigue debajo del plano siguiente, para que las transiciones no pasen por negro.
+ */
+export const COLA = 0.45;
+export const Plano: React.FC<{de: number; a: number; entra?: Entrada; d?: number; cola?: number; children: React.ReactNode}> = ({de, a, entra = 'corte', d = 0.4, cola = COLA, children}) => {
 	const t = useT();
-	if (t < de - 1e-4 || t >= a) return null;
+	if (t < de - 1e-4 || t >= a + cola) return null;
 	const p = prog(t, de, de + d, (x) => x);
 	if (entra === 'corte' || p >= 1) return <AbsoluteFill>{children}</AbsoluteFill>;
 	if (entra === 'fundido') return <AbsoluteFill style={{opacity: ease.inOut(p)}}>{children}</AbsoluteFill>;

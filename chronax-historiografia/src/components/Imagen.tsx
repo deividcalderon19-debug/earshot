@@ -1,7 +1,7 @@
 import React, {useEffect, useLayoutEffect, useRef, useState} from 'react';
 import {AbsoluteFill, Img, continueRender, delayRender, staticFile} from 'remotion';
 import {ease, lerp} from '../lib/animframe';
-import {useT} from '../lib/scene';
+import {COLA, useT} from '../lib/scene';
 
 /** Encuadre: centro (x, y) y ancho visible, en fracciones de la imagen. */
 export type Enc = [number, number, number];
@@ -148,7 +148,7 @@ export const Sala: React.FC<{luz?: [number, number]; fuerza?: number}> = ({luz =
 /** Copia fotográfica con borde de papel, flotando en perspectiva. Con `integra` la imagen se muestra completa y sin tratamiento. */
 export const Copia: React.FC<{src: string; ancho: number; prop: number; x: number; y: number; de: number; a: number; r?: number; ry?: number; deriva?: [number, number]; integra?: boolean; borde?: number; desde?: [number, number]; filtro?: string; dur?: number; escala?: [number, number]; /** desplazamiento de salida en los últimos 0.35 s */ sale?: [number, number]}> = ({src, ancho, prop, x, y, de, a, r = 0, ry = 0, deriva = [0, -14], integra = false, borde = 16, desde = [0, 160], filtro, dur = 0.55, escala = [1, 1.04], sale}) => {
 	const t = useT();
-	if (t < de || t >= a) return null;
+	if (t < de || t >= a + (sale ? 0 : COLA)) return null;
 	const p = lerp(t, [de, de + dur], [0, 1], ease.out);
 	const k = lerp(t, [de, a], [0, 1]);
 	const s = escala[0] + (escala[1] - escala[0]) * k;

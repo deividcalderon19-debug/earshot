@@ -13,11 +13,18 @@ const img = (k: string) => staticFile(`img/${k}.jpg`);
 const sans = (tam: number, color: string = C.crema, w = 600): React.CSSProperties => ({fontFamily: FONT.sans, fontWeight: w, fontSize: tam, lineHeight: 1.28, color});
 const serif = (tam: number, color: string = C.crema, w = 600): React.CSSProperties => ({fontFamily: FONT.serif, fontWeight: w, fontSize: tam, lineHeight: 1.08, color});
 
+/** Mientras el título de la escena está en grande, lo expuesto se encoge hacia abajo para no quedar debajo de él. */
+export const Hueco = React.createContext(1);
+const Expuesto: React.FC<{children?: React.ReactNode}> = ({children}) => {
+	const s = React.useContext(Hueco);
+	return s < 1 ? <div style={{position: 'absolute', inset: 0, transform: `scale(${s})`, transformOrigin: '540px 1310px'}}>{children}</div> : <>{children}</>;
+};
+
 export const Sala: React.FC<{f: number; n: number; muro?: string; children?: React.ReactNode}> = ({f, n, muro = 'muro', children}) => (
 	<AbsoluteFill style={{background: '#0B0907', overflow: 'hidden'}}>
 		<Img src={staticFile(`tex/${muro}.jpg`)} style={{position: 'absolute', width: 1188, height: 2112, left: -54 - (f / n) * 26, top: -96, transform: `scale(${1 + 0.05 * (f / n)})`}} />
 		<div style={{position: 'absolute', inset: 0, background: `radial-gradient(46% 34% at ${44 + 10 * (f / n)}% 36%, rgba(255,226,170,0.17), transparent 72%)`}} />
-		{children}
+		<Expuesto>{children}</Expuesto>
 	</AbsoluteFill>
 );
 const MURO = ['muro', 'muro2', 'muro', 'muro3', 'muro', 'muro3', 'muro'];

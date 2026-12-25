@@ -1,9 +1,10 @@
 import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {ease, lerp} from '../lib/animframe';
+import claridad from '../data/claridad.json';
 import {ACTO, C} from '../theme';
 import {MAPAS, type Plano, TR} from '../guion';
-import {DOCS, ENCIMA, Sala} from './Docs';
+import {DOCS, ENCIMA, Hueco, Sala} from './Docs';
 import {Cedula, RotulosMapa} from './Rotulos';
 
 const FPS = 30;
@@ -36,12 +37,14 @@ const Contenido: React.FC<{q: Plano; f: number}> = ({q, f}) => {
 	}
 	if (q.tipo === 'foto' && q.estilo !== 'plena') return <Vitrina q={q} f={f} />;
 	const D = q.doc && ENCIMA.has(q.doc) ? DOCS[q.doc] : null;
+	const franja = (claridad as Record<string, number>)[q.id]; // respaldo del texto en imágenes claras
 	return (
 		<AbsoluteFill>
 			<Img src={cuadro(q.id, Math.min(f, q.n - 1))} style={LLENA} />
 			{q.tipo === 'mapa' ? <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 760, background: MAPAS[q.mapa as string].base === 'mundo' ? 'linear-gradient(rgba(11,7,5,0.8), rgba(11,7,5,0.55) 55%, transparent)' : 'linear-gradient(#0B0705 24%, rgba(11,7,5,0.86) 37%, rgba(11,7,5,0.6) 54%, rgba(11,7,5,0.22) 78%, transparent)'}} /> : null}
 			{q.tipo === 'mapa' && MAPAS[q.mapa as string].base !== 'mundo' ? <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 220, background: 'linear-gradient(transparent, rgba(11,7,5,0.75) 70%, #0B0705 92%)'}} /> : null}
 			{q.tipo === 'mapa' ? <RotulosMapa m={MAPAS[q.mapa as string]} t={(f / FPS) * (q.ritmo ?? 1)} f={f} n={q.n} /> : null}
+			{franja ? <div style={{position: 'absolute', inset: 0, background: `linear-gradient(transparent 56%, rgba(9,7,5,${franja}) 63.5%, rgba(9,7,5,${franja}) 79%, rgba(9,7,5,${(franja * 0.55).toFixed(2)}) 90%)`}} /> : null}
 			{D ? <D f={f} n={q.n} acto={q.acto} d={q.d ?? {}} /> : null}
 		</AbsoluteFill>
 	);
@@ -67,9 +70,11 @@ const Entra: React.FC<{q: Plano; f: number; children: React.ReactNode}> = ({q, f
 	return <AbsoluteFill style={{opacity: p}}>{children}</AbsoluteFill>;
 };
 
-export const Toma: React.FC<{q: Plano; f: number; demora: number}> = ({q, f, demora}) => (
+export const Toma: React.FC<{q: Plano; f: number; demora: number; lineas?: number}> = ({q, f, demora, lineas = 1}) => (
 	<Entra q={q} f={f}>
-		<Contenido q={q} f={f} />
+		<Hueco.Provider value={demora ? lerp(f, [84, 112], [lineas > 1 ? 0.81 : 0.88, 1], ease.inOut) : 1}>
+			<Contenido q={q} f={f} />
+		</Hueco.Provider>
 		{q.ced && q.n - demora > 50 ? <Cedula c={q.ced} f={f} n={q.n - 6} acto={q.acto} demora={demora} /> : null}
 	</Entra>
 );

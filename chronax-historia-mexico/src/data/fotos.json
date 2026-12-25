@@ -140,8 +140,8 @@
   "corto": "Cortés"
  },
  "lienzo": {
-  "w": 1280,
-  "h": 1047,
+  "w": 1702,
+  "h": 1392,
   "titulo": "Meetfigure11",
   "autor": "Diego Muñoz Camargo",
   "fecha": "from 1581 until 1584",
@@ -540,8 +540,8 @@
   "corto": "Lerdo de Tejada"
  },
  "diaz": {
-  "w": 330,
-  "h": 463,
+  "w": 1920,
+  "h": 2693,
   "titulo": "General Porfirio Diaz",
   "autor": "Bain News Service",
   "fecha": "Fecha desconocida",
@@ -620,8 +620,8 @@
   "corto": "Madero"
  },
  "madero_entrada": {
-  "w": 1280,
-  "h": 727,
+  "w": 1504,
+  "h": 854,
   "titulo": "Francisco I Madero and leaders",
   "autor": "sin autor registrado",
   "fecha": "",
@@ -700,8 +700,8 @@
   "corto": "Huerta"
  },
  "cardenas": {
-  "w": 1280,
-  "h": 1011,
+  "w": 1900,
+  "h": 1500,
   "titulo": "Lazaro Cardenas nacionaliza ferrocarriles 1937",
   "autor": "Unknown",
   "fecha": "1937",
@@ -710,8 +710,8 @@
   "corto": "Cárdenas, 1937"
  },
  "revolucion_ruinas": {
-  "w": 1024,
-  "h": 742,
+  "w": 3400,
+  "h": 2464,
   "titulo": "Mexico - part of Argumedo's Force Halt Refugee Train near Torreon",
   "autor": "bain news service",
   "fecha": "1911",
@@ -720,8 +720,8 @@
   "corto": "Refugiados, Torreón"
  },
  "reforma_paseo": {
-  "w": 1024,
-  "h": 669,
+  "w": 3400,
+  "h": 2222,
   "titulo": "Mexico C. Paseo de la Reforma",
   "autor": "sin autor registrado",
   "fecha": "1906",
@@ -1090,8 +1090,8 @@
   "corto": "Punta Clovis"
  },
  "indigenismo": {
-  "w": 1024,
-  "h": 522,
+  "w": 3400,
+  "h": 1734,
   "titulo": "Mexico, the Castle of Chapultepec",
   "autor": "jackson, william henry; detroit publishing co",
   "fecha": "1884",

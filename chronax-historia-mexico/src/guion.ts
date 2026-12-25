@@ -33,7 +33,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 	]},
 	e02: {fecha: '1200-400 a. C.', tomas: [
 		{en: 0, mapa: 'olmeca', ced: F('Redes de intercambio olmecas', 'Rutas esquemáticas', {arriba: true})},
-		{en: ['extraordinaria', 0], toma: 'cabeza', tr: 'zoom', fx: {polvo: 80}, ced: H('Cabeza colosal olmeca', 'Escaneo 3D de rmark, CC BY 4.0')},
+		{en: ['extraordinaria', 0], toma: 'cabeza', tr: 'zoom', fx: {polvo: 80}, ced: F('Cabeza colosal olmeca', 'Escaneo 3D de rmark, CC BY 4.0')},
 		{en: ['Venta', 0], toma: 'laventa', tr: 'barrido', fx: {...HUMEDA, agua: 0, agua_esc: 22, aves: 9, humo: [[-60, 120, 4, 2]]}, ced: H('La Venta, Tabasco', 'Hacia 900-400 a. C.')},
 		{en: ['grandes', 0], foto: 'laventa_foto', estilo: 'plena', tr: 'fundido', ced: F('La Venta: gran construcción de tierra', 'Fotografía actual')},
 		{en: ['Mientras', 0], toma: 'cuicuilco', tr: 'tinta', fx: {...HUMEDA, agua: 0, agua_esc: 22, aves: 8, humo: [[30, -40, 3, 1.6]]}, ced: H('Cuicuilco', 'Basamento circular, sur de la Cuenca de México')},
@@ -196,7 +196,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 		{en: ['rebeliones', 0], foto: 'catedral_1880s', estilo: 'plena', tr: 'fundido', ced: F('Plaza Mayor y Catedral de México', 'William H. Jackson, década de 1880')},
 	]},
 	e23: {fecha: '1876-1910', tomas: [
-		{en: 0, foto: 'diaz', estilo: 'plena', ced: F('Porfirio Díaz')},
+		{en: 0, foto: 'diaz', estilo: 'vitrina', ced: F('Porfirio Díaz')},
 		{en: ['prolongado', 0], mapa: 'rieles', tr: 'zoom', ced: F('La red ferroviaria', '1876-1910', {arriba: true})},
 		{en: ['minería', 0], toma: 'loco_fondo', sujeto: 'loco_convoy', tr: 'barrido', fx: {fcol: '#DCCBA8', niebla0: 40, niebla: 520, exp: 1.4, vapor: [[5, 0, 34.7, 0.9]], aves: 4}, ced: H('Locomotora de vapor 4-6-0')},
 		{en: ['ciudades', 0], foto: 'reforma_paseo', estilo: 'plena', tr: 'fundido', ced: F('Paseo de la Reforma', 'Ciudad de México, 1906')},
@@ -213,7 +213,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 		{en: ['Ricardo', 0], foto: 'flores_magon', estilo: 'plena', tr: 'fundido', ced: F('Ricardo Flores Magón')},
 	]},
 	e25: {fecha: '1908-1911', tomas: [
-		{en: 0, foto: 'madero', estilo: 'plena', ced: F('Francisco I. Madero')},
+		{en: 0, foto: 'madero', estilo: 'vitrina', ced: F('Francisco I. Madero')},
 		{en: ['Su', 0], doc: 'sanluis', tr: 'cortina', ced: F('Plan de San Luis', '5 de octubre de 1910')},
 		{en: ['1910', 0], mapa: 'maderismo', tr: 'zoom', ced: F('Focos del levantamiento', '1910-1911', {arriba: true})},
 		{en: ['caída', 0], foto: 'madero_entrada', estilo: 'plena', tr: 'fundido', ced: F('Madero entre sus partidarios', '1911')},
@@ -242,9 +242,9 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 		{en: ['1929', 0], doc: 'instituciones', tr: 'cortina', ced: F('Instituciones de la posrevolución', undefined, {arriba: true})},
 	]},
 	e28: {fecha: '1934-1940', tomas: [
-		{en: 0, foto: 'cardenas', estilo: 'plena', ced: F('Lázaro Cárdenas', 'Nacionalización de los ferrocarriles, 1937')},
+		{en: 0, foto: 'cardenas', estilo: 'plena', enc: [0.55, 0.5, 1.0, 0.7, 0.44, 1.08], ced: F('Lázaro Cárdenas', 'Nacionalización de los ferrocarriles, 1937')},
 		{en: ['gobierno', 0], doc: 'reparto', tr: 'cortina', ced: F('Reparto agrario', 'Representación gráfica', {arriba: true})},
-		{en: ['organizaciones', 0], foto: 'campesinos', estilo: 'plena', tr: 'fundido', ced: F('Cárdenas con campesinos', 'Hacia 1934')},
+		{en: ['organizaciones', 0], foto: 'campesinos', estilo: 'vitrina', tr: 'fundido', ced: F('Cárdenas con campesinos', 'Hacia 1934')},
 		{en: ['cultural', 0], foto: 'indigenismo', estilo: 'plena', tr: 'fundido', ced: F('Castillo de Chapultepec en 1884', 'Museo Nacional de Historia por ley de 1939')},
 		{en: ['1938', 0], mapa: 'petroleo', tr: 'zoom', ced: F('Regiones petroleras', undefined, {arriba: true})},
 		{en: ['conflicto', 0], toma: 'petroleo', tr: 'barrido', fx: {...CALIDA, niebla: 1500, niebla0: 80, humo: [[8, 20, 14, 1.4]], hcol: '#7A7068'}, ced: H('Campo petrolero', 'Década de 1930')},

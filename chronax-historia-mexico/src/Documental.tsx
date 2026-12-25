@@ -17,7 +17,7 @@ export const Documental: React.FC<{sonido?: boolean}> = ({sonido = true}) => {
 	return (
 		<AbsoluteFill style={{background: '#0B0705'}}>
 			<Precarga />
-			{/^e\d/.test(s.id) || vivos.length ? vivos.map((q) => <Toma key={q.id} q={q} f={f - q.f0} demora={q.id.endsWith('_0') && q.esc !== 'e32' ? 100 : 0} />) : null}
+			{/^e\d/.test(s.id) || vivos.length ? vivos.map((q) => <Toma key={q.id} q={q} f={f - q.f0} demora={q.id.endsWith('_0') && q.esc !== 'e32' ? 100 : 0} lineas={(s.titulo as string ?? '').length > 24 ? 2 : 1} />) : null}
 			{H && s.id !== 'e32' ? <Cabecera titulo={s.titulo as string} fecha={H.fecha} acto={s.acto} num={Number(s.id.slice(1))} f={g} n={n} /> : null}
 			{s.id === 'intro' ? <Intro f={g} n={n} /> : null}
 			{/^c\d$/.test(s.id) ? <Acto acto={Number(s.id[1])} f={g} n={n} /> : null}

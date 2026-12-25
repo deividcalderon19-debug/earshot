@@ -70,7 +70,7 @@ export const HISTORIA: Record<string, {fecha: string; tomas: Entrada[]}> = {
 		{en: ['elaborados', 0], foto: 'mitla_foto', estilo: 'plena', tr: 'fundido', enc: [0.36, 0.4, 1.05, 0.3, 0.42, 1.6], ced: F('Grecas de Mitla', 'Fotografía actual')},
 	]},
 	e07: {fecha: '1325-1521', tomas: [
-		{en: 0, toma: 'tenochtitlan', tr: 'zoom', fx: {...CALIDA, niebla: 11000, niebla0: 700, agua: 0, agua_esc: 34, aves: 8, humo: [[60, 0, 40, 4], [900, -300, 6, 8], [-700, 500, 6, 8]]}, ced: H('México-Tenochtitlan', 'Hacia 1519')},
+		{en: 0, toma: 'tenochtitlan', tr: 'zoom', fx: {...CALIDA, niebla: 11000, niebla0: 700, agua: 0, agua_esc: 34, aves: 8, humo: [[60, 0, 40, 4], [900, -300, 6, 8], [-700, 500, 6, 8]]}, ced: H('México-Tenochtitlan', 'Hacia 1519. Al fondo, el dique de Nezahualcóyotl')},
 		{en: ['lacustre', 0], toma: 'chinampas', tr: 'fundido', fx: {...HUMEDA, agua: 0, agua_esc: 5, aves: 6}, doc: 'chinampa', ced: H('Chinampas', 'Parcelas de cultivo ganadas al lago')},
 		{en: ['calzadas', 0], toma: 'mercado', tr: 'barrido', fx: {...CALIDA, niebla: 1500, polvo: 90}, ced: H('Mercado de Tlatelolco')},
 		{en: ['poder', 0], toma: 'templo_mayor', tr: 'cortina', fx: {...CALIDA, niebla: 2600, humo: [[0, -6, 32, 1.2], [0, 6, 32, 1.2]], aves: 5}, ced: H('Templo Mayor', 'Adoratorios de Tláloc y Huitzilopochtli')},

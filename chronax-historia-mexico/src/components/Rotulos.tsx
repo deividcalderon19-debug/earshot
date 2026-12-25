@@ -1,7 +1,8 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {ease, lerp} from '../lib/animframe';
-import {type Mapa, type Rotulo, proyecta} from '../lib/mapa';
+import type {Mapa, Rotulo} from '../lib/mapa';
+import {type Caja, cajaCedula, coloca, lados} from '../lib/rotulos';
 import {ACTO, C, FONT, SAFE} from '../theme';
 import type {Ced} from '../guion';
 
@@ -47,22 +48,20 @@ export const Cabecera: React.FC<{titulo: string; fecha: string; acto: number; nu
 	);
 };
 
-const Uno: React.FC<{r: Rotulo; m: Mapa; t: number}> = ({r, m, t}) => {
+const Uno: React.FC<{r: Rotulo; m: Mapa; t: number; l: ReturnType<typeof lados>[number]; ced: Caja | null}> = ({r, m, t, l, ced}) => {
 	const a = Math.min(lerp(t, [r.en, r.en + 0.45], [0, 1], ease.out), r.hasta === undefined ? 1 : lerp(t, [r.hasta, r.hasta + 0.5], [1, 0]));
 	if (a <= 0) return null;
-	const p = proyecta(m, r.ll[0], r.ll[1], t);
-	const borde = Math.min(1, Math.max(0, Math.min(p.x - 10, 1070 - p.x) / 60)) * Math.min(1, Math.max(0, (1330 - p.y) / 60)) * Math.min(1, Math.max(0, (p.y - 330) / 40));
-	const o = a * p.vis * borde;
+	const {p, c, o: v} = coloca(r, m, t, l, ced);
+	const o = a * v;
 	if (o <= 0.01) return null;
 	const k = r.k ?? 'ciudad';
 	const base: React.CSSProperties = {position: 'absolute', whiteSpace: 'nowrap', textShadow: S, opacity: o};
 	if (k === 'ciudad') {
-		const izq = p.x > 700 || (r.dx ?? 0) < 0;
 		return (
 			<>
 				<div style={{position: 'absolute', left: p.x - 8, top: p.y - 8, width: 16, height: 16, borderRadius: 8, background: '#FFF6E2', boxShadow: `0 0 0 3px rgba(20,14,8,0.85), 0 0 16px ${r.c ?? C.ocre}`, opacity: o, transform: `scale(${0.4 + 0.6 * a})`}} />
 				<div style={{position: 'absolute', left: p.x - 8, top: p.y - 8, width: 16, height: 16, borderRadius: 8, border: `2px solid ${r.c ?? C.ocreClaro}`, opacity: o * Math.max(0, 1 - (t - r.en) / 1.2), transform: `scale(${1 + Math.max(0, t - r.en) * 3})`}} />
-				<div style={{...base, top: p.y - 19 + (r.dy ?? 0), ...(izq ? {right: 1080 - p.x + 18 - Math.min(0, (r.dx ?? 0) + 10)} : {left: p.x + 18 + Math.max(0, r.dx ?? 0)}), fontFamily: FONT.sans, fontWeight: 600, fontSize: 29, color: r.c ?? '#FFF9EC'}}>{r.txt}</div>
+				<div style={{...base, top: p.y - 19 + l.dy, ...(l.izq ? {right: 1080 - c.x1} : {left: c.x0}), fontFamily: FONT.sans, fontWeight: 600, fontSize: 29, color: r.c ?? '#FFF9EC'}}>{r.txt}</div>
 			</>
 		);
 	}
@@ -72,8 +71,10 @@ const Uno: React.FC<{r: Rotulo; m: Mapa; t: number}> = ({r, m, t}) => {
 		nota: {fontFamily: FONT.sans, fontWeight: 600, fontSize: 26, color: r.c ?? C.beige},
 		fecha: {fontFamily: FONT.serif, fontWeight: 700, fontSize: 84, color: r.c ?? C.ocreClaro},
 	};
-	return <div style={{...base, left: p.x + (r.dx ?? 0), top: p.y + (r.dy ?? 0), transform: 'translate(-50%,-50%)', ...est[k]}}>{r.txt}</div>;
+	return <div style={{...base, left: (c.x0 + c.x1) / 2, top: (c.y0 + c.y1) / 2, transform: 'translate(-50%,-50%)', ...est[k]}}>{r.txt}</div>;
 };
-export const RotulosMapa: React.FC<{m: Mapa; t: number; f: number; n: number}> = ({m, t, f, n}) => (
-	<AbsoluteFill style={{opacity: lerp(f, [n - 14, n - 4], [1, 0])}}>{(m.rot ?? []).map((r, i) => <Uno key={i} r={r} m={m} t={t} />)}</AbsoluteFill>
-);
+export const RotulosMapa: React.FC<{id: string; m: Mapa; t: number; f: number; n: number; fin: number; ced?: Ced}> = ({id, m, t, f, n, fin, ced}) => {
+	const L = lados(m, id, fin);
+	const caja = cajaCedula(ced);
+	return <AbsoluteFill style={{opacity: lerp(f, [n - 14, n - 4], [1, 0])}}>{(m.rot ?? []).map((r, i) => <Uno key={i} r={r} m={m} t={t} l={L[i]} ced={caja} />)}</AbsoluteFill>;
+};

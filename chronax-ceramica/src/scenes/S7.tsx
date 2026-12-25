@@ -43,7 +43,7 @@ export const S7: React.FC = () => {
 	const cal = P(PARTES7.calentador);
 	return (
 		<>
-			<Plano de={-0.2} a={X + 0.3} entra="fractura" origen={[540, 800]}>
+			<Plano de={-0.2} a={X + 0.15} entra="fractura" origen={[540, 800]}>
 				<Capa3D id="e7a" />
 				<Velos />
 				<AbsoluteFill style={{background: 'linear-gradient(to bottom, rgba(6,9,11,0.55) 0%, rgba(6,9,11,0.6) 26%, rgba(6,9,11,0) 38%)', opacity: lerp(t, [0.7, 1.2], [0, 1])}} />
@@ -59,7 +59,7 @@ export const S7: React.FC = () => {
 				/>
 				<Etiqueta tipo="digital" texto="Recreación digital" de={0.1} a={X} />
 			</Plano>
-			<Plano de={X - 0.1} a={L + 0.2} entra="fundido" d={0.3}>
+			<Plano de={X - 0.1} a={L + 0.17} entra="fundido" d={0.24}>
 				<Capa3D id="e7b" />
 				<Velos />
 				<Etiqueta tipo="digital" texto="Esquema sin escala" de={X + 0.05} a={L} />
@@ -75,7 +75,7 @@ export const S7: React.FC = () => {
 				/>
 				<Rotulo de={X + 1.75} a={L - 0.02} lineas={[{texto: 'Radiación natural: uranio, torio y potasio', tam: 32, peso: 600, fuente: FONT.sans}]} style={{top: 1262}} />
 			</Plano>
-			<Plano de={L} a={11.1} entra="fundido" d={0.2}>
+			<Plano de={L} a={11.1} entra="fundido" d={0.15}>
 				<Capa3D id="e7c" />
 				<Velos />
 				<Etiqueta tipo="digital" texto="Esquema de medición" de={L + 0.05} a={10.9} />

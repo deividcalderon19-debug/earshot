@@ -6,7 +6,7 @@ Reel documental vertical para Chronax (1080 × 1920, 30 fps, 2 min 27 s), hecho 
 
 | Archivo | Contenido |
 |---|---|
-| `entregables/chronax-musica.mp4` | Video final: H.264, BT.709, AAC 256 kb/s, −14 LUFS |
+| `entregables/chronax-musica.mp4` | Video final: H.264 a 5 Mb/s, BT.709, AAC 256 kb/s, −14 LUFS |
 | `entregables/chronax-musica.srt` | Subtítulos por separado (ya van incrustados en el video) |
 | `entregables/portada.png` | Portada; el título queda dentro del recorte 3:4 del perfil |
 | `entregables/descripcion.txt` | Texto para la publicación, con créditos |

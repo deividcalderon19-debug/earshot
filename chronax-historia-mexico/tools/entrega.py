@@ -14,10 +14,10 @@ def meta(t): return ["-metadata", f"title={t}", "-metadata", "artist=CHRONAX", "
 def maestro():
     s = V / "chronax-mexico-un-viaje-a-traves-de-su-historia.mp4"; V.mkdir(parents=True, exist_ok=True)
     ff("-i", O / "imagen.mp4", "-i", R / "public/audio/mezcla.wav", "-map", "0:v", "-map", "1:a", "-vf", COLOR, *CV, "-crf", 20, "-maxrate", "9000k", "-bufsize", "18000k", *CA, *meta("México: un viaje a través de su historia"), s); print(s)
-def publicacion(tope_mb=465):
-    """el documental completo en dos pasadas, por debajo del límite de envío de 500 MB"""
+def publicacion(tope_mb=385):
+    """el documental completo en dos pasadas, por debajo del límite de envío de 400 MB"""
     s = V / "chronax-mexico-un-viaje-a-traves-de-su-historia-publicacion.mp4"; d = T["scenes"][-1]["f1"] / FPS; k = int(tope_mb * 8 * 1048576 / 1000 / d - 262); r = [*CV, "-b:v", f"{k}k", "-maxrate", f"{2 * k}k", "-bufsize", f"{4 * k}k", "-passlogfile", O / "pasada"]
-    ff("-i", O / "imagen.mp4", "-vf", COLOR, *r, "-pass", 1, "-an", "-f", "null", "/dev/null")
+    if not (O / "pasada-0.log").exists(): ff("-i", O / "imagen.mp4", "-vf", COLOR, *r, "-pass", 1, "-an", "-f", "null", "/dev/null")
     ff("-i", O / "imagen.mp4", "-i", R / "public/audio/mezcla.wav", "-map", "0:v", "-map", "1:a", "-vf", COLOR, *r, "-pass", 2, *CA, *meta("México: un viaje a través de su historia"), s); print(s, f"{s.stat().st_size / 1048576:.0f} MB")
 def tramo(a):
     e = [x for x in T["scenes"] if x["acto"] == a and x["id"][0] == "e" and x["id"] != "e32"]; return e[0]["f0"], e[-1]["f1"]

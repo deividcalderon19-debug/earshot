@@ -63,6 +63,9 @@ if (modo === 'tramos') {
 		}
 	}));
 	await nav.close({silent: true});
+} else if (modo === 'miniatura') {
+	const composition = await selectComposition({...comun, id: 'Miniatura'});
+	await renderStill({...comun, composition, imageFormat: 'png', scale: 1.5, output: a[0]});
 } else if (modo === 'portada') {
 	const composition = await selectComposition({...comun, id: 'Portada'});
 	await renderStill({...comun, composition, imageFormat: 'png', output: a[0]});

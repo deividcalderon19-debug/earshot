@@ -1,6 +1,7 @@
 import React from 'react';
 import {Composition, Still} from 'remotion';
 import {Documental, EP_FIN, EP_INI, Portadilla, Salida} from './Documental';
+import {Miniatura} from './Miniatura';
 import {Portada} from './Portada';
 import {TL} from './lib/timeline';
 import {loadFonts} from './fonts';
@@ -13,5 +14,6 @@ export const Root: React.FC = () => (
 		<Composition id="Portadilla" component={Portadilla} durationInFrames={EP_INI} {...V} defaultProps={{acto: 1}} />
 		<Composition id="Salida" component={Salida} durationInFrames={EP_FIN} {...V} />
 		<Still id="Portada" component={Portada} width={1080} height={1920} />
+		<Still id="Miniatura" component={Miniatura} width={1280} height={720} />
 	</>
 );

@@ -1,0 +1,3 @@
+#!/bin/sh
+# Hoja de fotogramas de prueba: tools/prueba.sh salida ancho t1 t2 ...
+node tools/fotogramas.mjs "$@" 2>&1 | grep -v -i "memory\|docker\|^$" || true

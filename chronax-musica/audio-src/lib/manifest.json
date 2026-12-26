@@ -1,0 +1,103 @@
+{
+ "aire_grave": {
+  "diseño": "whoosh/deep"
+ },
+ "aire_largo": {
+  "diseño": "whoosh/long"
+ },
+ "aire_suave": {
+  "diseño": "whoosh/soft"
+ },
+ "aliento": {
+  "diseño": "rise/breath"
+ },
+ "barrido": {
+  "diseño": "swoosh/in"
+ },
+ "bombo": {
+  "diseño": "boom/deep"
+ },
+ "cine": {
+  "diseño": "impact/swell"
+ },
+ "cinta": {
+  "diseño": "tape/roll"
+ },
+ "corte": {
+  "diseño": "whoosh_fast/tight"
+ },
+ "corte_grave": {
+  "diseño": "whoosh_big/thump_airy"
+ },
+ "crotal_A6": {
+  "diseño": "note/crotales",
+  "nota": "A6"
+ },
+ "crotal_D6": {
+  "diseño": "note/crotales",
+  "nota": "D6"
+ },
+ "crotal_F6": {
+  "diseño": "note/crotales",
+  "nota": "F6"
+ },
+ "cuenco_A3": {
+  "diseño": "note/singing_bowl",
+  "nota": "A3"
+ },
+ "cuenco_D3": {
+  "diseño": "note/singing_bowl",
+  "nota": "D3"
+ },
+ "enciende": {
+  "diseño": "power_up/synth"
+ },
+ "golpe": {
+  "diseño": "impact/deep"
+ },
+ "libro": {
+  "diseño": "book/place"
+ },
+ "luz": {
+  "diseño": "switch/industrial"
+ },
+ "pagina": {
+  "diseño": "page/turn"
+ },
+ "palmada": {
+  "diseño": "clap/hands"
+ },
+ "papel": {
+  "diseño": "paper/card"
+ },
+ "platillo": {
+  "diseño": "swell/cymbal"
+ },
+ "posar": {
+  "diseño": "thump/soft"
+ },
+ "publico": {
+  "diseño": "crowd/cheer"
+ },
+ "selva": {
+  "diseño": "forest/morning"
+ },
+ "sub": {
+  "diseño": "sub_drop/long"
+ },
+ "sube": {
+  "diseño": "riser/swell"
+ },
+ "tecla": {
+  "diseño": "switch/small"
+ },
+ "tela": {
+  "diseño": "cloth/rustle"
+ },
+ "vidrio": {
+  "diseño": "glass/tap"
+ },
+ "viento": {
+  "diseño": "wind/open"
+ }
+}

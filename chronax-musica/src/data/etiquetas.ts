@@ -50,5 +50,5 @@ export const ETIQUETAS: Etiqueta[] = [
   { ini: esc("s9").ini + 0.25, fin: d("s9", "cine") - 0.1, epoca: "Pintura", nombre: "El flechador", lugar: "Saturnino Herrán, 1917" },
   { ini: d("s9", "cine"), fin: d("s9", "literatura") + 0.1, epoca: "Cine", nombre: "Otras miradas" },
   { ini: d("s9", "literatura") + 0.2, fin: P("artes").fin, epoca: "Literatura", nombre: "Otras palabras" },
-  plano("museo", { epoca: "Galería virtual", nombre: "Piezas arqueológicas", credito: "Fotos: The Met, CC0 · Escaneos: Världskulturmuseerna, CC BY" }),
+  plano("museo", { epoca: "Galería virtual", nombre: "Piezas arqueológicas", lugar: "La escultura de la derecha es una copia", credito: "Fotos: The Met, CC0 · Escaneos: Världskulturmuseerna, CC BY" }),
 ];

@@ -1,5 +1,5 @@
 """Archivos finales: maestro H.264, cinco episodios, narración y pistas de audio.
-python tools/entrega.py maestro | episodio <1-5> | audio
+python tools/entrega.py maestro | publicacion | episodio <1-5> | audio
 Necesita out/imagen.mp4, out/portadilla_<n>.mp4, out/salida.mp4 y public/audio/mezcla.wav"""
 import json, subprocess, sys
 from pathlib import Path
@@ -14,6 +14,11 @@ def meta(t): return ["-metadata", f"title={t}", "-metadata", "artist=CHRONAX", "
 def maestro():
     s = V / "chronax-mexico-un-viaje-a-traves-de-su-historia.mp4"; V.mkdir(parents=True, exist_ok=True)
     ff("-i", O / "imagen.mp4", "-i", R / "public/audio/mezcla.wav", "-map", "0:v", "-map", "1:a", "-vf", COLOR, *CV, "-crf", 20, "-maxrate", "9000k", "-bufsize", "18000k", *CA, *meta("México: un viaje a través de su historia"), s); print(s)
+def publicacion(tope_mb=465):
+    """el documental completo en dos pasadas, por debajo del límite de envío de 500 MB"""
+    s = V / "chronax-mexico-un-viaje-a-traves-de-su-historia-publicacion.mp4"; d = T["scenes"][-1]["f1"] / FPS; k = int(tope_mb * 8 * 1048576 / 1000 / d - 262); r = [*CV, "-b:v", f"{k}k", "-maxrate", f"{2 * k}k", "-bufsize", f"{4 * k}k", "-passlogfile", O / "pasada"]
+    ff("-i", O / "imagen.mp4", "-vf", COLOR, *r, "-pass", 1, "-an", "-f", "null", "/dev/null")
+    ff("-i", O / "imagen.mp4", "-i", R / "public/audio/mezcla.wav", "-map", "0:v", "-map", "1:a", "-vf", COLOR, *r, "-pass", 2, *CA, *meta("México: un viaje a través de su historia"), s); print(s, f"{s.stat().st_size / 1048576:.0f} MB")
 def tramo(a):
     e = [x for x in T["scenes"] if x["acto"] == a and x["id"][0] == "e" and x["id"] != "e32"]; return e[0]["f0"], e[-1]["f1"]
 def episodio(a, tope_mb=93):
@@ -24,7 +29,7 @@ def episodio(a, tope_mb=93):
     s = V / f"chronax-{NOMBRE[a]}.mp4"; ent = ["-i", O / f"portadilla_{a}.mp4", "-ss", f"{f0 / FPS:.4f}", "-i", O / "imagen.mp4", "-i", O / "salida.mp4", "-i", R / "public/audio/mezcla.wav"]
     ff(*ent, "-filter_complex", g, "-map", "[v]", "-map", "[a]", *CV, "-crf", 20, "-maxrate", f"{k}k", "-bufsize", f"{2 * k}k", *CA, *meta(f"México: un viaje a través de su historia. Acto {a}"), s); print(s, f"{s.stat().st_size / 1048576:.0f} MB")
 def audio():
-    (A / "narracion").mkdir(parents=True, exist_ok=True)
+    A.mkdir(parents=True, exist_ok=True)  # la narración por escena está en audio-src/narracion
     for n in ("narracion", "musica", "efectos"): ff("-i", R / f"audio-src/stems/{n}.flac", "-b:a", "256k", A / f"pista-{n}.mp3")
     ff("-i", R / "public/audio/mezcla.wav", "-b:a", "320k", A / "mezcla-completa.mp3"); ff("-i", R / "public/audio/mezcla.wav", "-b:a", "192k", R / "public/audio/mezcla.mp3")
     (A / "partitura").mkdir(exist_ok=True)
@@ -32,4 +37,4 @@ def audio():
     print("audio listo")
 if __name__ == "__main__":
     m, *r = sys.argv[1:] or ["maestro"]
-    {"maestro": maestro, "audio": audio, "episodio": lambda: [episodio(int(x)) for x in r or "12345"]}[m]()
+    {"maestro": maestro, "publicacion": publicacion, "audio": audio, "episodio": lambda: [episodio(int(x)) for x in r or "12345"]}[m]()

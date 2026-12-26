@@ -19,7 +19,7 @@ for (const [a, b] of solo ? tramos.filter(([a]) => solo.includes(a)) : ultimos ?
 }
 if (ultimos || solo) process.exit(0);
 for (const [a] of tramos) while (!existsSync(path.join(dir, `${String(a).padStart(5, "0")}.mp4`))) await new Promise((r) => setTimeout(r, 5000));      // espera a los otros procesos
-// tasa máxima de 5 Mb/s: el archivo queda por debajo de los 100 MB que admite GitHub
+// tasa máxima de 4.7 Mb/s: el archivo queda por debajo de los 100 MB que admite GitHub
 writeFileSync(path.join(dir, "lista.txt"), tramos.map(([a]) => `file '${String(a).padStart(5, "0")}.mp4'`).join("\n")); const ff = (...a) => execFileSync("ffmpeg", ["-y", "-v", "error", ...a], { stdio: "inherit" }); mkdirSync(path.join(R, "entregables"), { recursive: true });
-ff("-f", "concat", "-safe", "0", "-i", path.join(dir, "lista.txt"), "-i", path.join(R, "public/audio/mezcla.flac"), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "slower", "-crf", "19", "-maxrate", "5000k", "-bufsize", "10M", "-profile:v", "high", "-level", "4.2", "-pix_fmt", "yuv420p", "-r", "30", "-g", "60", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-shortest", "-movflags", "+faststart", path.join(R, "entregables/chronax-tv-arqueologia.mp4"));
+ff("-f", "concat", "-safe", "0", "-i", path.join(dir, "lista.txt"), "-i", path.join(R, "public/audio/mezcla.flac"), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "slower", "-crf", "19", "-maxrate", "4700k", "-bufsize", "9400k", "-profile:v", "high", "-level", "4.2", "-pix_fmt", "yuv420p", "-r", "30", "-g", "60", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-shortest", "-movflags", "+faststart", path.join(R, "entregables/chronax-tv-arqueologia.mp4"));
 console.log("listo: entregables/chronax-tv-arqueologia.mp4");

@@ -14,7 +14,7 @@ export const revela = <M extends THREE.Material>(m: M, b: Barrido, eje: 0 | 1 | 
     s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vRv;").replace("#include <project_vertex>", "#include <project_vertex>\n{ vec4 rv=vec4(transformed,1.);\n#ifdef USE_INSTANCING\n rv=instanceMatrix*rv;\n#endif\n vRv=(modelMatrix*rv).xyz; }");
     s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vRv; uniform float bH, bB; float hrv(vec3 p){ p=fract(p*.3183+.1); p*=17.; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }")
       .replace("#include <clipping_planes_fragment>", `#include <clipping_planes_fragment>\n float dRv=(bH-vRv.${k})*${lado.toFixed(1)}+(hrv(floor(vRv*9.))-.5)*${(filo * 1.2).toFixed(3)}; if(dRv<0.) discard;`)
-      .replace("#include <opaque_fragment>", `outgoingLight+=vec3(1.,.66,.26)*1.2*bB*exp(-dRv/${filo.toFixed(3)});\n#include <opaque_fragment>`); };
+      .replace("#include <opaque_fragment>", `float pRv=abs(normalize(cross(dFdx(vRv),dFdy(vRv))).${k}); outgoingLight+=vec3(1.,.66,.26)*1.2*bB*(1.-.9*smoothstep(.75,.97,pRv))*exp(-dRv/${filo.toFixed(3)});\n#include <opaque_fragment>`); };
   m.customProgramCacheKey = () => `revela${eje}${lado}${filo}${m.uuid}`; return m;
 };
 /** Repite el recorte en la sombra: lo que aún no se revela tampoco la proyecta. */

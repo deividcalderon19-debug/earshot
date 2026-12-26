@@ -1,0 +1,19 @@
+{
+ "titulo": "Cuando la arqueología llegó a la televisión mexicana",
+ "voz": "es-MX-DaliaNeural",
+ "rate": "+0%",
+ "pitch": "-1Hz",
+ "pronunciacion": {},
+ "destacar": ["televisión", "prehispánico", "1964", "1978", "1993", "tláloc", "coatlinchán", "antropología", "arqueológica", "coyolxauhqui", "tenochtitlan", "templo", "mayor", "matos", "moctezuma", "telenovelas", "vida", "muerte", "arqueólogo", "arqueólogos", "saqueo", "canal", "once", "22", "unam", "inah", "cosmovisiones", "patrimonio", "apuros", "delgado", "rubio", "niñas", "niños", "reporteros", "curiosidad", "selecciona", "interpreta", "transforma", "identidad", "estereotipos", "redes", "arqueología", "presente", "pantalla"],
+ "escenas": [
+  {"id": "s1", "nombre": "El pasado a través de una pantalla", "texto": "¿Sabías que la televisión mexicana ha desempeñado un papel importante en la manera en que conocemos e imaginamos nuestro pasado prehispánico?"},
+  {"id": "s2", "nombre": "El traslado de Tláloc, 1964", "texto": "En 1964, la televisión cubrió uno de los acontecimientos patrimoniales más emblemáticos del siglo XX mexicano: el traslado del monolito conocido popularmente como Tláloc, desde Coatlinchán hasta el Museo Nacional de Antropología. El acontecimiento convirtió una pieza arqueológica en protagonista de la atención pública."},
+  {"id": "s3", "nombre": "El descubrimiento de la Coyolxauhqui, 1978", "texto": "En 1978, trabajadores de la Compañía de Luz y Fuerza encontraron el monolito de la Coyolxauhqui en el Centro Histórico de la Ciudad de México. La cobertura televisiva permitió que la población conociera el descubrimiento y siguiera las excavaciones del Proyecto Templo Mayor, dirigido por Eduardo Matos Moctezuma."},
+  {"id": "s4", "nombre": "La arqueología en las telenovelas, 1993", "texto": "La arqueología también llegó al mundo de las telenovelas. En 1993, Televisa presentó Entre la vida y la muerte, una producción en la que Fernando Ciangherotti interpretó a un arqueólogo. La historia incorporó exploraciones, vestigios prehispánicos y conflictos relacionados con el saqueo arqueológico."},
+  {"id": "s5", "nombre": "La televisión cultural", "texto": "La televisión cultural dio un paso más allá. Canal Once, Canal 22 y TV UNAM, en colaboración con instituciones como el INAH, han producido series documentales que acercan al público a las investigaciones arqueológicas, las antiguas ciudades, las cosmovisiones mesoamericanas y la conservación del patrimonio cultural."},
+  {"id": "s6", "nombre": "Arqueólogos en apuros", "texto": "Una de las propuestas más interesantes es Arqueólogos en apuros, una serie dirigida por el arqueólogo Jaime Delgado Rubio y transmitida por Canal 22. En ella, niñas y niños se convierten en reporteros y ponen a prueba a los especialistas con preguntas sobre el pasado prehispánico. El proyecto demuestra que la arqueología también puede divulgarse mediante la curiosidad, el entretenimiento y la participación de las nuevas generaciones."},
+  {"id": "s7", "nombre": "La televisión como constructora del pasado", "texto": "Sin embargo, la televisión no solamente transmite conocimientos arqueológicos. También selecciona, interpreta y transforma el pasado, contribuyendo a construir la identidad nacional y, en ocasiones, reproduciendo estereotipos sobre las sociedades indígenas y el trabajo de los arqueólogos."},
+  {"id": "s8", "nombre": "De la televisión a las redes sociales", "texto": "Hoy, las redes sociales y las nuevas tecnologías continúan una labor que la televisión mexicana inició hace décadas. Porque la arqueología no solamente estudia nuestro pasado: también nos ayuda a comprender cómo lo representamos en el presente."},
+  {"id": "s9", "nombre": "Pregunta final", "texto": "¿Cuánto de lo que sabemos del México prehispánico lo aprendimos a través de una pantalla?"}
+ ]
+}

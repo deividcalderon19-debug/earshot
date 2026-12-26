@@ -1,0 +1,178 @@
+{
+ "aire_grave": {
+  "diseño": "whoosh/deep"
+ },
+ "aire_largo": {
+  "diseño": "whoosh/long"
+ },
+ "aire_suave": {
+  "diseño": "whoosh/soft"
+ },
+ "aliento": {
+  "diseño": "rise/breath"
+ },
+ "apaga": {
+  "diseño": "power_down/fall"
+ },
+ "aparece": {
+  "diseño": "thump/appear"
+ },
+ "auto": {
+  "diseño": "pass/car"
+ },
+ "barrido": {
+  "diseño": "swoosh/in"
+ },
+ "bombo": {
+  "diseño": "boom/deep"
+ },
+ "bosque": {
+  "diseño": "forest/morning"
+ },
+ "brocha": {
+  "diseño": "paper/crumple"
+ },
+ "cadena": {
+  "diseño": "chain/rattle"
+ },
+ "calle": {
+  "diseño": "city/street"
+ },
+ "campo": {
+  "diseño": "wind/trees"
+ },
+ "casete": {
+  "diseño": "tape/roll"
+ },
+ "cine": {
+  "diseño": "impact/swell"
+ },
+ "cinta": {
+  "diseño": "stop/tape"
+ },
+ "claqueta": {
+  "diseño": "clapperboard/clap"
+ },
+ "claxon": {
+  "diseño": "car_horn/honk"
+ },
+ "corte": {
+  "diseño": "whoosh_fast/tight"
+ },
+ "corte_grave": {
+  "diseño": "whoosh_big/thump_airy"
+ },
+ "crotal_A6": {
+  "diseño": "note/crotales",
+  "nota": "A6"
+ },
+ "crotal_D6": {
+  "diseño": "note/crotales",
+  "nota": "D6"
+ },
+ "crotal_F6": {
+  "diseño": "note/crotales",
+  "nota": "F6"
+ },
+ "cuarto": {
+  "diseño": "room_tone/quiet"
+ },
+ "cuenco_A3": {
+  "diseño": "note/singing_bowl",
+  "nota": "A3"
+ },
+ "cuenco_D3": {
+  "diseño": "note/singing_bowl",
+  "nota": "D3"
+ },
+ "desliza": {
+  "diseño": "swipe/glide"
+ },
+ "enciende": {
+  "diseño": "power_up/synth"
+ },
+ "fogata": {
+  "diseño": "fire/small"
+ },
+ "golpe": {
+  "diseño": "impact/deep"
+ },
+ "grillos": {
+  "diseño": "night/crickets"
+ },
+ "interruptor": {
+  "diseño": "switch/industrial"
+ },
+ "libro": {
+  "diseño": "book/place"
+ },
+ "lluvia": {
+  "diseño": "rain/street"
+ },
+ "madera": {
+  "diseño": "floor/creak"
+ },
+ "maquina": {
+  "diseño": "type/mechanical"
+ },
+ "metal": {
+  "diseño": "impact/metal"
+ },
+ "motor": {
+  "diseño": "steam_engine/chuff"
+ },
+ "obturador": {
+  "diseño": "camera/shutter"
+ },
+ "olla": {
+  "diseño": "pot/clang"
+ },
+ "pagina": {
+  "diseño": "page/turn"
+ },
+ "pala": {
+  "diseño": "step/gravel"
+ },
+ "papel": {
+  "diseño": "paper/card"
+ },
+ "perilla": {
+  "diseño": "switch/lamp"
+ },
+ "piedra": {
+  "diseño": "break/rock"
+ },
+ "platillo": {
+  "diseño": "swell/cymbal"
+ },
+ "publico": {
+  "diseño": "crowd/cheer"
+ },
+ "risa": {
+  "diseño": "laugh/crowd"
+ },
+ "selva": {
+  "diseño": "jungle/night"
+ },
+ "sub": {
+  "diseño": "sub_drop/long"
+ },
+ "sube": {
+  "diseño": "riser/swell"
+ },
+ "tierra": {
+  "diseño": "drop/sack"
+ },
+ "toque": {
+  "diseño": "notify/pop"
+ },
+ "trueno": {
+  "diseño": "thunder/distant"
+ },
+ "vidrio": {
+  "diseño": "glass/tap"
+ },
+ "viento": {
+  "diseño": "wind/open"
+ }
+}

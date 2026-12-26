@@ -23,7 +23,7 @@ const defs: Def[] = [
   ["mapaUruapan", esc("s5").ini, s5.mapaUruapan, 0.7, 0.6], ["reyes", dice("s5", "Jorge") - 0.12, s5.reyes, 0.5], ["estudio", dice("s5", "instrumentos") - 0.1, s5.estudio, 0.6], ["piedraSonora", dice("s5", "Su") - 0.25, s5.piedraSonora, 0.6], ["experiencia", dice("s5", "crear") - 0.05, s5.experiencia, 0.6],
   ["taller", esc("s6").ini, s6.taller, 0.7, 0.6], ["vitrinaEscena", dice("s6", "integrándolos") - 0.1, s6.vitrinaEscena, 0.6],
   ["escenaMetal", esc("s7").ini, s7.escenaMetal, 0.6, 0.6], ["cemican", dice("s7", "Agrupaciones") - 0.15, s7.cemican, 0.5], ["libro", dice("s7", "Este") - 0.2, s7.libroCastillo, 0.6], ["antiguos", dice("s7", "imaginarios") - 0.15, s7.antiguos, 0.4, 0.7],
-  ["plazaOndas", esc("s8").ini, s8.plazaOndas, 0.8, 0.6], ["mapaSitios", dice("s8", "Investigaciones") - 0.15, s8.mapaSitios, 0.6], ["castillo", dice("s8", "permiten") - 0.02, s8.castillo, 0.5], ["palenque", dice("s8", "plazas") + 0.1, s8.palenque, 0.5], ["monteAlban", dice("s8", "abriendo") - 0.2, s8.monteAlban, 0.6],
+  ["plazaOndas", esc("s8").ini, s8.plazaOndas, 0.8, 0.6], ["mapaSitios", dice("s8", "Investigaciones") - 0.15, s8.mapaSitios, 0.6], ["castillo", dice("s8", "permiten") + 0.22, s8.castillo, 0.5], ["palenque", dice("s8", "plazas") + 0.1, s8.palenque, 0.5], ["monteAlban", dice("s8", "abriendo") - 0.2, s8.monteAlban, 0.6],
   ["artes", esc("s9").ini, s9.artes, 0.7, 0.6], ["espiral", dice("s9", "música") - 0.1, s9.espiral, 0.6], ["museo", dice("s9", "Las") - 0.2, s9.museo, 0.6], ["conjunto", dice("s9", "también", 2) - 0.1, s9.conjunto, 0.7, 0.6],
   ["cierre", esc("cierre").ini, s9.fondoCierre, 1],
 ];

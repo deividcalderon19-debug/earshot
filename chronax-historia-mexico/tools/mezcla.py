@@ -66,12 +66,15 @@ def efectos():
     for e in ("c1", "c2", "c3", "c4", "c5"): t = ESC[e][0]; fx.pon("golpe2", t + .25, -13, pico=True); fx.pon("platillo", t - .2, -25, largo=2.5, sale=1)
     t = 118 / 30; fx.pon("subida", t, -20, pico=True); fx.pon("golpe", t, -11, pico=True); [fx.pon("grave", i * 25 / 30 + .1, -17, .3 * (-1) ** i, pico=True) for i in range(1, 5)]
     c = ESC["cierre"][0]; fx.pon("golpe2", c + .8, -13, pico=True); fx.pon("destello", c + 1.0, -25, 0, .4, 2)
+def aclara(f):
+    """voz limpia: sin graves de fondo, algo de cuerpo y presencia, y las eses contenidas"""
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout, np.float32); x = filt(x, 75, "high")
+    x = x + .12 * filt(x, [150, 320]) + .2 * filt(x, [1800, 3800]); g = signal.sosfiltfilt(signal.butter(2, 4800, fs=SR, output="sos"), x).astype(np.float32); h = x - g; en = np.sqrt(np.maximum(signal.sosfiltfilt(signal.butter(1, 45, fs=SR, output="sos"), h ** 2), 1e-12)); x = g + .85 * h * np.clip((.045 / np.maximum(en, .045)) ** .8, .3, 1)
+    return x.astype(np.float32)
 def voz():
     v = Bus()
     for f in sorted((R / "audio-src/narracion").glob("e*.mp3")):
-        e = f.stem; x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout, np.float32); x = filt(x, 75, "high")
-        x = x + .12 * filt(x, [150, 320]) + .2 * filt(x, [1800, 3800]); g = signal.sosfiltfilt(signal.butter(2, 4800, fs=SR, output="sos"), x).astype(np.float32); h = x - g; en = np.sqrt(np.maximum(signal.sosfiltfilt(signal.butter(1, 45, fs=SR, output="sos"), h ** 2), 1e-12)); x = g + .85 * h * np.clip((.045 / np.maximum(en, .045)) ** .8, .3, 1)
-        v.pon(x.astype(np.float32), next(q["desde"] for q in TL["narration"] if q["id"] == e))
+        v.pon(aclara(f), next(q["desde"] for q in TL["narration"] if q["id"] == f.stem))
     return v
 def sigue(x, sube=.05, baja=.55):
     h = 480; m = np.sqrt(np.add.reduceat(x.mean(1) ** 2, np.arange(0, len(x), h)) / h); s = 0.; o = np.zeros_like(m); a, b = np.exp(-h / (sube * SR)), np.exp(-h / (baja * SR))

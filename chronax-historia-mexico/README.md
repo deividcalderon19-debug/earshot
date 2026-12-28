@@ -7,6 +7,7 @@ Documental vertical de CHRONAX sobre la historia de México, del poblamiento a 1
 | Carpeta o archivo | Contenido |
 |---|---|
 | `entregables/video/` | Cinco episodios, portada vertical y miniatura 16:9 para YouTube (`node tools/render.mjs miniatura`). El documental completo supera el límite de 100 MB por archivo de GitHub; se genera con `tools/entrega.py maestro` (742 MB) o `publicacion` (385 MB) |
+| `entregables/avance/` | Avance vertical de 36 s para TikTok e Instagram, con portada, SRT y textos de publicación |
 | `entregables/subtitulos/` | SRT del documental y de cada acto |
 | `entregables/descripciones/` | Texto para publicar cada video, con las atribuciones que exigen las licencias CC BY y CC BY-SA |
 | `audio-src/narracion/` | Un MP3 por escena y las marcas de tiempo de cada palabra |
@@ -51,6 +52,18 @@ python tools/entrega.py maestro && python tools/entrega.py episodio && python to
 ```
 
 Los cuadros intermedios quedan en `cache/` y `public/cache/`, fuera del repositorio porque pesan varios gigabytes. `npm run studio` abre el proyecto en Remotion cuando ya existen.
+
+## Avance para redes
+
+`tools/avance.json` contiene el texto, los cortes de subtítulo y las palabras resaltadas. `src/Avance.tsx` coloca cada toma en la palabra que la motiva. `public/img/nebel_grande.jpg` es la litografía `nebel_plaza` de los créditos, a mayor resolución.
+
+```bash
+python tools/avance_voz.py                               # voz, tiempos y SRT
+node tools/render.mjs cortes                             # cortes de imagen para la mezcla
+(cd tools && python avance_audio.py)                     # música y efectos
+node tools/render.mjs pieza Avance out/avance.mp4
+python tools/entrega.py avance
+```
 
 ## Cambiar el logotipo
 

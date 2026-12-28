@@ -1,0 +1,1346 @@
+{
+"fps": 30,
+"total": 1082,
+"lineas": [
+{
+"id": "av1",
+"desde": 0.018,
+"t0": 0.12,
+"t1": 6.034
+},
+{
+"id": "av2",
+"desde": 6.232,
+"t0": 6.334,
+"t1": 10.676
+},
+{
+"id": "av3",
+"desde": 10.924,
+"t0": 11.026,
+"t1": 12.649
+},
+{
+"id": "av4",
+"desde": 12.997,
+"t0": 13.099,
+"t1": 19.451
+},
+{
+"id": "av5",
+"desde": 19.699,
+"t0": 19.801,
+"t1": 25.947
+},
+{
+"id": "av6",
+"desde": 26.295,
+"t0": 26.397,
+"t1": 28.497
+},
+{
+"id": "av7",
+"desde": 28.845,
+"t0": 28.947,
+"t1": 33.753
+}
+],
+"palabras": [
+{
+"linea": "av1",
+"text": "En",
+"hl": false,
+"t0": 0.12,
+"t1": 0.288
+},
+{
+"linea": "av1",
+"text": "1847,",
+"hl": true,
+"t0": 0.3,
+"t1": 1.872
+},
+{
+"linea": "av1",
+"text": "la",
+"hl": false,
+"t0": 2.22,
+"t1": 2.297
+},
+{
+"linea": "av1",
+"text": "bandera",
+"hl": true,
+"t0": 2.31,
+"t1": 2.684
+},
+{
+"linea": "av1",
+"text": "de",
+"hl": false,
+"t0": 2.697,
+"t1": 2.787
+},
+{
+"linea": "av1",
+"text": "Estados",
+"hl": true,
+"t0": 2.8,
+"t1": 3.225
+},
+{
+"linea": "av1",
+"text": "Unidos",
+"hl": true,
+"t0": 3.238,
+"t1": 3.676
+},
+{
+"linea": "av1",
+"text": "ondeó",
+"hl": false,
+"t0": 3.689,
+"t1": 4.024
+},
+{
+"linea": "av1",
+"text": "sobre",
+"hl": false,
+"t0": 4.037,
+"t1": 4.295
+},
+{
+"linea": "av1",
+"text": "el",
+"hl": false,
+"t0": 4.308,
+"t1": 4.385
+},
+{
+"linea": "av1",
+"text": "Palacio",
+"hl": true,
+"t0": 4.398,
+"t1": 4.823
+},
+{
+"linea": "av1",
+"text": "Nacional",
+"hl": true,
+"t0": 4.836,
+"t1": 5.364
+},
+{
+"linea": "av1",
+"text": "de",
+"hl": false,
+"t0": 5.377,
+"t1": 5.454
+},
+{
+"linea": "av1",
+"text": "México.",
+"hl": false,
+"t0": 5.467,
+"t1": 6.034
+},
+{
+"linea": "av2",
+"text": "Un",
+"hl": false,
+"t0": 6.334,
+"t1": 6.476
+},
+{
+"linea": "av2",
+"text": "año",
+"hl": false,
+"t0": 6.488,
+"t1": 6.707
+},
+{
+"linea": "av2",
+"text": "después,",
+"hl": false,
+"t0": 6.72,
+"t1": 7.21
+},
+{
+"linea": "av2",
+"text": "el",
+"hl": false,
+"t0": 7.545,
+"t1": 7.687
+},
+{
+"linea": "av2",
+"text": "país",
+"hl": false,
+"t0": 7.7,
+"t1": 8.087
+},
+{
+"linea": "av2",
+"text": "había",
+"hl": false,
+"t0": 8.099,
+"t1": 8.37
+},
+{
+"linea": "av2",
+"text": "perdido",
+"hl": false,
+"t0": 8.383,
+"t1": 8.834
+},
+{
+"linea": "av2",
+"text": "más",
+"hl": true,
+"t0": 8.846,
+"t1": 9.155
+},
+{
+"linea": "av2",
+"text": "de",
+"hl": true,
+"t0": 9.169,
+"t1": 9.246
+},
+{
+"linea": "av2",
+"text": "la",
+"hl": true,
+"t0": 9.259,
+"t1": 9.349
+},
+{
+"linea": "av2",
+"text": "mitad",
+"hl": true,
+"t0": 9.362,
+"t1": 9.723
+},
+{
+"linea": "av2",
+"text": "de",
+"hl": false,
+"t0": 9.736,
+"t1": 9.839
+},
+{
+"linea": "av2",
+"text": "su",
+"hl": false,
+"t0": 9.852,
+"t1": 9.994
+},
+{
+"linea": "av2",
+"text": "territorio.",
+"hl": false,
+"t0": 10.006,
+"t1": 10.676
+},
+{
+"linea": "av3",
+"text": "¿Cómo",
+"hl": false,
+"t0": 11.026,
+"t1": 11.309
+},
+{
+"linea": "av3",
+"text": "llegó",
+"hl": false,
+"t0": 11.322,
+"t1": 11.605
+},
+{
+"linea": "av3",
+"text": "México",
+"hl": false,
+"t0": 11.618,
+"t1": 12.095
+},
+{
+"linea": "av3",
+"text": "hasta",
+"hl": false,
+"t0": 12.108,
+"t1": 12.34
+},
+{
+"linea": "av3",
+"text": "ahí?",
+"hl": false,
+"t0": 12.353,
+"t1": 12.649
+},
+{
+"linea": "av4",
+"text": "La",
+"hl": false,
+"t0": 13.099,
+"t1": 13.228
+},
+{
+"linea": "av4",
+"text": "historia",
+"hl": false,
+"t0": 13.24,
+"t1": 13.614
+},
+{
+"linea": "av4",
+"text": "empieza",
+"hl": false,
+"t0": 13.627,
+"t1": 13.975
+},
+{
+"linea": "av4",
+"text": "miles",
+"hl": true,
+"t0": 13.988,
+"t1": 14.323
+},
+{
+"linea": "av4",
+"text": "de",
+"hl": true,
+"t0": 14.336,
+"t1": 14.439
+},
+{
+"linea": "av4",
+"text": "años",
+"hl": true,
+"t0": 14.452,
+"t1": 14.787
+},
+{
+"linea": "av4",
+"text": "antes,",
+"hl": false,
+"t0": 14.8,
+"t1": 15.238
+},
+{
+"linea": "av4",
+"text": "con",
+"hl": false,
+"t0": 15.47,
+"t1": 15.599
+},
+{
+"linea": "av4",
+"text": "los",
+"hl": false,
+"t0": 15.611,
+"t1": 15.766
+},
+{
+"linea": "av4",
+"text": "olmecas,",
+"hl": true,
+"t0": 15.779,
+"t1": 16.32
+},
+{
+"linea": "av4",
+"text": "Teotihuacan",
+"hl": true,
+"t0": 16.629,
+"t1": 17.325
+},
+{
+"linea": "av4",
+"text": "y",
+"hl": false,
+"t0": 17.338,
+"t1": 17.39
+},
+{
+"linea": "av4",
+"text": "una",
+"hl": false,
+"t0": 17.403,
+"t1": 17.583
+},
+{
+"linea": "av4",
+"text": "ciudad",
+"hl": false,
+"t0": 17.596,
+"t1": 17.996
+},
+{
+"linea": "av4",
+"text": "levantada",
+"hl": false,
+"t0": 18.008,
+"t1": 18.575
+},
+{
+"linea": "av4",
+"text": "sobre",
+"hl": false,
+"t0": 18.588,
+"t1": 18.91
+},
+{
+"linea": "av4",
+"text": "un",
+"hl": false,
+"t0": 18.923,
+"t1": 19.116
+},
+{
+"linea": "av4",
+"text": "lago.",
+"hl": true,
+"t0": 19.129,
+"t1": 19.451
+},
+{
+"linea": "av5",
+"text": "Siguen",
+"hl": false,
+"t0": 19.801,
+"t1": 20.162
+},
+{
+"linea": "av5",
+"text": "la",
+"hl": false,
+"t0": 20.174,
+"t1": 20.264
+},
+{
+"linea": "av5",
+"text": "conquista,",
+"hl": true,
+"t0": 20.277,
+"t1": 20.844
+},
+{
+"linea": "av5",
+"text": "tres",
+"hl": false,
+"t0": 21.192,
+"t1": 21.411
+},
+{
+"linea": "av5",
+"text": "siglos",
+"hl": false,
+"t0": 21.424,
+"t1": 21.759
+},
+{
+"linea": "av5",
+"text": "de",
+"hl": false,
+"t0": 21.772,
+"t1": 21.836
+},
+{
+"linea": "av5",
+"text": "virreinato,",
+"hl": true,
+"t0": 21.85,
+"t1": 22.559
+},
+{
+"linea": "av5",
+"text": "la",
+"hl": false,
+"t0": 22.816,
+"t1": 22.893
+},
+{
+"linea": "av5",
+"text": "Independencia,",
+"hl": true,
+"t0": 22.906,
+"t1": 23.692
+},
+{
+"linea": "av5",
+"text": "dos",
+"hl": false,
+"t0": 24.053,
+"t1": 24.272
+},
+{
+"linea": "av5",
+"text": "imperios",
+"hl": true,
+"t0": 24.285,
+"t1": 24.942
+},
+{
+"linea": "av5",
+"text": "y",
+"hl": false,
+"t0": 24.955,
+"t1": 25.032
+},
+{
+"linea": "av5",
+"text": "una",
+"hl": false,
+"t0": 25.045,
+"t1": 25.251
+},
+{
+"linea": "av5",
+"text": "Revolución.",
+"hl": true,
+"t0": 25.264,
+"t1": 25.947
+},
+{
+"linea": "av6",
+"text": "Quince",
+"hl": true,
+"t0": 26.397,
+"t1": 26.732
+},
+{
+"linea": "av6",
+"text": "minutos",
+"hl": true,
+"t0": 26.745,
+"t1": 27.222
+},
+{
+"linea": "av6",
+"text": "de",
+"hl": false,
+"t0": 27.234,
+"t1": 27.298
+},
+{
+"linea": "av6",
+"text": "historia",
+"hl": false,
+"t0": 27.311,
+"t1": 27.775
+},
+{
+"linea": "av6",
+"text": "de",
+"hl": false,
+"t0": 27.788,
+"t1": 27.891
+},
+{
+"linea": "av6",
+"text": "México.",
+"hl": false,
+"t0": 27.904,
+"t1": 28.497
+},
+{
+"linea": "av7",
+"text": "El",
+"hl": false,
+"t0": 28.947,
+"t1": 29.076
+},
+{
+"linea": "av7",
+"text": "documental",
+"hl": false,
+"t0": 29.088,
+"t1": 29.655
+},
+{
+"linea": "av7",
+"text": "completo",
+"hl": false,
+"t0": 29.668,
+"t1": 30.158
+},
+{
+"linea": "av7",
+"text": "está",
+"hl": false,
+"t0": 30.171,
+"t1": 30.416
+},
+{
+"linea": "av7",
+"text": "en",
+"hl": false,
+"t0": 30.428,
+"t1": 30.518
+},
+{
+"linea": "av7",
+"text": "YouTube:",
+"hl": true,
+"t0": 30.532,
+"t1": 30.893
+},
+{
+"linea": "av7",
+"text": "México,",
+"hl": false,
+"t0": 31.124,
+"t1": 31.665
+},
+{
+"linea": "av7",
+"text": "un",
+"hl": false,
+"t0": 31.949,
+"t1": 32.104
+},
+{
+"linea": "av7",
+"text": "viaje",
+"hl": false,
+"t0": 32.117,
+"t1": 32.504
+},
+{
+"linea": "av7",
+"text": "a",
+"hl": false,
+"t0": 32.516,
+"t1": 32.593
+},
+{
+"linea": "av7",
+"text": "través",
+"hl": false,
+"t0": 32.606,
+"t1": 32.98
+},
+{
+"linea": "av7",
+"text": "de",
+"hl": false,
+"t0": 32.993,
+"t1": 33.083
+},
+{
+"linea": "av7",
+"text": "su",
+"hl": false,
+"t0": 33.096,
+"t1": 33.199
+},
+{
+"linea": "av7",
+"text": "historia.",
+"hl": false,
+"t0": 33.212,
+"t1": 33.753
+}
+],
+"cues": [
+{
+"linea": "av1",
+"t0": 0.12,
+"t1": 3.659,
+"lines": [
+[
+{
+"text": "En",
+"hl": false,
+"t0": 0.12,
+"t1": 0.288
+},
+{
+"text": "1847,",
+"hl": true,
+"t0": 0.3,
+"t1": 1.872
+},
+{
+"text": "la",
+"hl": false,
+"t0": 2.22,
+"t1": 2.297
+},
+{
+"text": "bandera",
+"hl": true,
+"t0": 2.31,
+"t1": 2.684
+}
+],
+[
+{
+"text": "de",
+"hl": false,
+"t0": 2.697,
+"t1": 2.787
+},
+{
+"text": "Estados",
+"hl": true,
+"t0": 2.8,
+"t1": 3.225
+},
+{
+"text": "Unidos",
+"hl": true,
+"t0": 3.238,
+"t1": 3.676
+}
+]
+]
+},
+{
+"linea": "av1",
+"t0": 3.689,
+"t1": 6.304,
+"lines": [
+[
+{
+"text": "ondeó",
+"hl": false,
+"t0": 3.689,
+"t1": 4.024
+},
+{
+"text": "sobre",
+"hl": false,
+"t0": 4.037,
+"t1": 4.295
+},
+{
+"text": "el",
+"hl": false,
+"t0": 4.308,
+"t1": 4.385
+}
+],
+[
+{
+"text": "Palacio",
+"hl": true,
+"t0": 4.398,
+"t1": 4.823
+},
+{
+"text": "Nacional",
+"hl": true,
+"t0": 4.836,
+"t1": 5.364
+},
+{
+"text": "de",
+"hl": false,
+"t0": 5.377,
+"t1": 5.454
+},
+{
+"text": "México.",
+"hl": false,
+"t0": 5.467,
+"t1": 6.034
+}
+]
+]
+},
+{
+"linea": "av2",
+"t0": 6.334,
+"t1": 7.515,
+"lines": [
+[
+{
+"text": "Un",
+"hl": false,
+"t0": 6.334,
+"t1": 6.476
+},
+{
+"text": "año",
+"hl": false,
+"t0": 6.488,
+"t1": 6.707
+},
+{
+"text": "después,",
+"hl": false,
+"t0": 6.72,
+"t1": 7.21
+}
+]
+]
+},
+{
+"linea": "av2",
+"t0": 7.545,
+"t1": 8.816,
+"lines": [
+[
+{
+"text": "el",
+"hl": false,
+"t0": 7.545,
+"t1": 7.687
+},
+{
+"text": "país",
+"hl": false,
+"t0": 7.7,
+"t1": 8.087
+},
+{
+"text": "había",
+"hl": false,
+"t0": 8.099,
+"t1": 8.37
+},
+{
+"text": "perdido",
+"hl": false,
+"t0": 8.383,
+"t1": 8.834
+}
+]
+]
+},
+{
+"linea": "av2",
+"t0": 8.846,
+"t1": 10.996,
+"lines": [
+[
+{
+"text": "más",
+"hl": true,
+"t0": 8.846,
+"t1": 9.155
+},
+{
+"text": "de",
+"hl": true,
+"t0": 9.169,
+"t1": 9.246
+},
+{
+"text": "la",
+"hl": true,
+"t0": 9.259,
+"t1": 9.349
+},
+{
+"text": "mitad",
+"hl": true,
+"t0": 9.362,
+"t1": 9.723
+}
+],
+[
+{
+"text": "de",
+"hl": false,
+"t0": 9.736,
+"t1": 9.839
+},
+{
+"text": "su",
+"hl": false,
+"t0": 9.852,
+"t1": 9.994
+},
+{
+"text": "territorio.",
+"hl": false,
+"t0": 10.006,
+"t1": 10.676
+}
+]
+]
+},
+{
+"linea": "av3",
+"t0": 11.026,
+"t1": 12.999,
+"lines": [
+[
+{
+"text": "¿Cómo",
+"hl": false,
+"t0": 11.026,
+"t1": 11.309
+},
+{
+"text": "llegó",
+"hl": false,
+"t0": 11.322,
+"t1": 11.605
+},
+{
+"text": "México",
+"hl": false,
+"t0": 11.618,
+"t1": 12.095
+}
+],
+[
+{
+"text": "hasta",
+"hl": false,
+"t0": 12.108,
+"t1": 12.34
+},
+{
+"text": "ahí?",
+"hl": false,
+"t0": 12.353,
+"t1": 12.649
+}
+]
+]
+},
+{
+"linea": "av4",
+"t0": 13.099,
+"t1": 13.958,
+"lines": [
+[
+{
+"text": "La",
+"hl": false,
+"t0": 13.099,
+"t1": 13.228
+},
+{
+"text": "historia",
+"hl": false,
+"t0": 13.24,
+"t1": 13.614
+},
+{
+"text": "empieza",
+"hl": false,
+"t0": 13.627,
+"t1": 13.975
+}
+]
+]
+},
+{
+"linea": "av4",
+"t0": 13.988,
+"t1": 15.44,
+"lines": [
+[
+{
+"text": "miles",
+"hl": true,
+"t0": 13.988,
+"t1": 14.323
+},
+{
+"text": "de",
+"hl": true,
+"t0": 14.336,
+"t1": 14.439
+},
+{
+"text": "años",
+"hl": true,
+"t0": 14.452,
+"t1": 14.787
+},
+{
+"text": "antes,",
+"hl": false,
+"t0": 14.8,
+"t1": 15.238
+}
+]
+]
+},
+{
+"linea": "av4",
+"t0": 15.47,
+"t1": 16.599,
+"lines": [
+[
+{
+"text": "con",
+"hl": false,
+"t0": 15.47,
+"t1": 15.599
+},
+{
+"text": "los",
+"hl": false,
+"t0": 15.611,
+"t1": 15.766
+},
+{
+"text": "olmecas,",
+"hl": true,
+"t0": 15.779,
+"t1": 16.32
+}
+]
+]
+},
+{
+"linea": "av4",
+"t0": 16.629,
+"t1": 17.308,
+"lines": [
+[
+{
+"text": "Teotihuacan",
+"hl": true,
+"t0": 16.629,
+"t1": 17.325
+}
+]
+]
+},
+{
+"linea": "av4",
+"t0": 17.338,
+"t1": 19.771,
+"lines": [
+[
+{
+"text": "y",
+"hl": false,
+"t0": 17.338,
+"t1": 17.39
+},
+{
+"text": "una",
+"hl": false,
+"t0": 17.403,
+"t1": 17.583
+},
+{
+"text": "ciudad",
+"hl": false,
+"t0": 17.596,
+"t1": 17.996
+},
+{
+"text": "levantada",
+"hl": false,
+"t0": 18.008,
+"t1": 18.575
+}
+],
+[
+{
+"text": "sobre",
+"hl": false,
+"t0": 18.588,
+"t1": 18.91
+},
+{
+"text": "un",
+"hl": false,
+"t0": 18.923,
+"t1": 19.116
+},
+{
+"text": "lago.",
+"hl": true,
+"t0": 19.129,
+"t1": 19.451
+}
+]
+]
+},
+{
+"linea": "av5",
+"t0": 19.801,
+"t1": 21.162,
+"lines": [
+[
+{
+"text": "Siguen",
+"hl": false,
+"t0": 19.801,
+"t1": 20.162
+},
+{
+"text": "la",
+"hl": false,
+"t0": 20.174,
+"t1": 20.264
+},
+{
+"text": "conquista,",
+"hl": true,
+"t0": 20.277,
+"t1": 20.844
+}
+]
+]
+},
+{
+"linea": "av5",
+"t0": 21.192,
+"t1": 22.786,
+"lines": [
+[
+{
+"text": "tres",
+"hl": false,
+"t0": 21.192,
+"t1": 21.411
+},
+{
+"text": "siglos",
+"hl": false,
+"t0": 21.424,
+"t1": 21.759
+}
+],
+[
+{
+"text": "de",
+"hl": false,
+"t0": 21.772,
+"t1": 21.836
+},
+{
+"text": "virreinato,",
+"hl": true,
+"t0": 21.85,
+"t1": 22.559
+}
+]
+]
+},
+{
+"linea": "av5",
+"t0": 22.816,
+"t1": 24.023,
+"lines": [
+[
+{
+"text": "la",
+"hl": false,
+"t0": 22.816,
+"t1": 22.893
+},
+{
+"text": "Independencia,",
+"hl": true,
+"t0": 22.906,
+"t1": 23.692
+}
+]
+]
+},
+{
+"linea": "av5",
+"t0": 24.053,
+"t1": 24.925,
+"lines": [
+[
+{
+"text": "dos",
+"hl": false,
+"t0": 24.053,
+"t1": 24.272
+},
+{
+"text": "imperios",
+"hl": true,
+"t0": 24.285,
+"t1": 24.942
+}
+]
+]
+},
+{
+"linea": "av5",
+"t0": 24.955,
+"t1": 26.297,
+"lines": [
+[
+{
+"text": "y",
+"hl": false,
+"t0": 24.955,
+"t1": 25.032
+},
+{
+"text": "una",
+"hl": false,
+"t0": 25.045,
+"t1": 25.251
+},
+{
+"text": "Revolución.",
+"hl": true,
+"t0": 25.264,
+"t1": 25.947
+}
+]
+]
+},
+{
+"linea": "av6",
+"t0": 26.397,
+"t1": 28.847,
+"lines": [
+[
+{
+"text": "Quince",
+"hl": true,
+"t0": 26.397,
+"t1": 26.732
+},
+{
+"text": "minutos",
+"hl": true,
+"t0": 26.745,
+"t1": 27.222
+}
+],
+[
+{
+"text": "de",
+"hl": false,
+"t0": 27.234,
+"t1": 27.298
+},
+{
+"text": "historia",
+"hl": false,
+"t0": 27.311,
+"t1": 27.775
+},
+{
+"text": "de",
+"hl": false,
+"t0": 27.788,
+"t1": 27.891
+},
+{
+"text": "México.",
+"hl": false,
+"t0": 27.904,
+"t1": 28.497
+}
+]
+]
+},
+{
+"linea": "av7",
+"t0": 28.947,
+"t1": 31.094,
+"lines": [
+[
+{
+"text": "El",
+"hl": false,
+"t0": 28.947,
+"t1": 29.076
+},
+{
+"text": "documental",
+"hl": false,
+"t0": 29.088,
+"t1": 29.655
+},
+{
+"text": "completo",
+"hl": false,
+"t0": 29.668,
+"t1": 30.158
+}
+],
+[
+{
+"text": "está",
+"hl": false,
+"t0": 30.171,
+"t1": 30.416
+},
+{
+"text": "en",
+"hl": false,
+"t0": 30.428,
+"t1": 30.518
+},
+{
+"text": "YouTube:",
+"hl": true,
+"t0": 30.532,
+"t1": 30.893
+}
+]
+]
+},
+{
+"linea": "av7",
+"t0": 31.124,
+"t1": 34.103,
+"lines": [
+[
+{
+"text": "México,",
+"hl": false,
+"t0": 31.124,
+"t1": 31.665
+},
+{
+"text": "un",
+"hl": false,
+"t0": 31.949,
+"t1": 32.104
+},
+{
+"text": "viaje",
+"hl": false,
+"t0": 32.117,
+"t1": 32.504
+}
+],
+[
+{
+"text": "a",
+"hl": false,
+"t0": 32.516,
+"t1": 32.593
+},
+{
+"text": "través",
+"hl": false,
+"t0": 32.606,
+"t1": 32.98
+},
+{
+"text": "de",
+"hl": false,
+"t0": 32.993,
+"t1": 33.083
+},
+{
+"text": "su",
+"hl": false,
+"t0": 33.096,
+"t1": 33.199
+},
+{
+"text": "historia.",
+"hl": false,
+"t0": 33.212,
+"t1": 33.753
+}
+]
+]
+}
+]
+}

@@ -1,5 +1,5 @@
 """Archivos finales: maestro H.264, cinco episodios, narración y pistas de audio.
-python tools/entrega.py maestro | publicacion | episodio <1-5> | audio
+python tools/entrega.py maestro | publicacion | episodio <1-5> | audio | avance
 Necesita out/imagen.mp4, out/portadilla_<n>.mp4, out/salida.mp4 y public/audio/mezcla.wav"""
 import json, subprocess, sys
 from pathlib import Path
@@ -35,6 +35,10 @@ def audio():
     (A / "partitura").mkdir(exist_ok=True)
     for m in (R / "audio-src/musica").glob("*.mid"): (A / "partitura" / m.name).write_bytes(m.read_bytes())
     print("audio listo")
+def avance():
+    s = R / "entregables/avance"; s.mkdir(parents=True, exist_ok=True); v = s / "chronax-avance-mexico.mp4"
+    ff("-i", O / "avance.mp4", "-i", R / "public/audio/avance.wav", "-map", "0:v", "-map", "1:a", "-vf", COLOR, *CV, "-crf", 19, "-maxrate", "12000k", "-bufsize", "24000k", *CA, "-shortest", *meta("México: un viaje a través de su historia. Avance"), v)
+    ff("-i", v, "-frames:v", 1, "-q:v", 2, s / "portada-avance.jpg"); print(v, f"{v.stat().st_size / 1048576:.0f} MB")
 if __name__ == "__main__":
     m, *r = sys.argv[1:] or ["maestro"]
-    {"maestro": maestro, "publicacion": publicacion, "audio": audio, "episodio": lambda: [episodio(int(x)) for x in r or "12345"]}[m]()
+    {"maestro": maestro, "publicacion": publicacion, "audio": audio, "avance": avance, "episodio": lambda: [episodio(int(x)) for x in r or "12345"]}[m]()

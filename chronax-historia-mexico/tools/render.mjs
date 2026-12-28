@@ -2,7 +2,8 @@
  *  node tools/render.mjs tramos [desde] [hasta]     documental sin audio → out/trozos/*.mp4 y, cuando están todos, out/imagen.mp4
  *  node tools/render.mjs pieza <Composición> <salida.mp4> [props JSON]
  *  node tools/render.mjs cuadros <carpeta> <n,n,n…> [Composición] [escala]
- *  node tools/render.mjs portada <salida.png>
+ *  node tools/render.mjs portada <salida.png> | miniatura <salida.png>
+ *  node tools/render.mjs cortes                      cortes del avance → src/data/avance_cortes.json
  *  Para rehacer un tramo se borra su archivo. */
 import {execFileSync} from 'node:child_process';
 import fs from 'node:fs';
@@ -63,6 +64,9 @@ if (modo === 'tramos') {
 		}
 	}));
 	await nav.close({silent: true});
+} else if (modo === 'cortes') {
+	const c = await selectComposition({...comun, id: 'Avance'});
+	fs.writeFileSync('src/data/avance_cortes.json', JSON.stringify(c.defaultProps.cortes));
 } else if (modo === 'miniatura') {
 	const composition = await selectComposition({...comun, id: 'Miniatura'});
 	await renderStill({...comun, composition, imageFormat: 'png', scale: 1.5, output: a[0]});

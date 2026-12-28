@@ -44,4 +44,5 @@ async def main():
         speech = w[-1]["t"] + w[-1]["d"] - w[0]["t"]
         print(f"{i}: {len(w)} palabras, {speech:.2f} s de habla, {len(w) / speech * 60:.0f} ppm")
 
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())

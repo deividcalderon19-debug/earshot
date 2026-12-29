@@ -1,0 +1,89 @@
+{
+ "titulo": "La arqueología detrás del fútbol mexicano",
+ "voz": "es-MX-DaliaNeural",
+ "rate": "+15%",
+ "pitch": "-1Hz",
+ "pronunciacion": {},
+ "destacar": [
+  "arqueología",
+  "prehispánico",
+  "prehispánica",
+  "escudos",
+  "estadios",
+  "uniformes",
+  "mesoamericanas",
+  "mesoamericana",
+  "mesoamericanos",
+  "pelota",
+  "deportiva",
+  "piedra",
+  "sol",
+  "1998",
+  "2022",
+  "2026",
+  "quetzalcóatl",
+  "xolos",
+  "pumas",
+  "américa",
+  "alebrijes",
+  "mitla",
+  "grecas",
+  "mural",
+  "azteca",
+  "mexica",
+  "mexicas",
+  "rivera",
+  "serpiente",
+  "emplumada",
+  "maíz",
+  "1986",
+  "loxus",
+  "identidad",
+  "comercial",
+  "diversidad",
+  "patrimonio",
+  "fútbol"
+ ],
+ "escenas": [
+  {
+   "id": "s1",
+   "nombre": "Introducción",
+   "texto": "¿Sabías que la arqueología está presente en el fútbol mexicano? Desde los uniformes de la selección nacional hasta los estadios y escudos de nuestros equipos, el pasado prehispánico se encuentra en lugares que quizá nunca habías imaginado."
+  },
+  {
+   "id": "s2",
+   "nombre": "Los juegos de pelota mesoamericanos",
+   "texto": "Desde hace más de tres mil años, las sociedades mesoamericanas practicaban distintas modalidades del juego de pelota. Aunque estas prácticas no constituyen el origen directo del fútbol moderno, representan una importante tradición deportiva del territorio mexicano."
+  },
+  {
+   "id": "s3",
+   "nombre": "Los uniformes de la Selección Mexicana",
+   "texto": "Uno de los ejemplos más conocidos es el uniforme de México en Francia 1998, inspirado en la Piedra del Sol. Décadas después, los diseños de Qatar 2022 retomaron símbolos mesoamericanos, entre ellos la figura de Quetzalcóatl. Para el Mundial de 2026, la Piedra del Sol volvió a ocupar un lugar destacado en la identidad visual de la selección."
+  },
+  {
+   "id": "s4",
+   "nombre": "La arqueología en los clubes mexicanos",
+   "texto": "Los clubes mexicanos también han utilizado referencias arqueológicas. Los Xolos de Tijuana incorporan elementos de la mitología prehispánica; Pumas retomó la iconografía del mural de la Biblioteca Central; el América utilizó motivos mexicas en un uniforme de portero, mientras que Alebrijes de Oaxaca recuperó diseños semejantes a las grecas de Mitla."
+  },
+  {
+   "id": "s5",
+   "nombre": "Los estadios y la memoria prehispánica",
+   "texto": "La influencia prehispánica también está presente en los estadios. El nombre histórico del Estadio Azteca evoca el pasado mexica, mientras que el Estadio Olímpico Universitario conserva un mural de Diego Rivera que integra símbolos como la serpiente emplumada y el maíz, fundamentales en las culturas mesoamericanas."
+  },
+  {
+   "id": "s6",
+   "nombre": "Balones inspirados en la arqueología",
+   "texto": "Incluso los balones han incorporado referencias arqueológicas. El balón Azteca, utilizado en el Mundial de 1986, presentó grecas de inspiración mesoamericana, mientras que el balón Loxus de la liga mexicana retomó imágenes relacionadas con el juego de pelota prehispánico."
+  },
+  {
+   "id": "s7",
+   "nombre": "Arqueología, nacionalismo e identidad",
+   "texto": "Todo esto nos permite reflexionar sobre cómo el patrimonio arqueológico se convierte en un símbolo de identidad nacional y también en un recurso comercial. Sin embargo, en el fútbol mexicano predominan las referencias al pasado mexica, dejando frecuentemente en segundo plano la enorme diversidad cultural del México prehispánico."
+  },
+  {
+   "id": "s8",
+   "nombre": "Reflexión final",
+   "texto": "La arqueología no solamente nos ayuda a conocer el pasado, también nos permite comprender cómo lo utilizamos para construir nuestra identidad en el presente. Y en México, esa identidad también se juega dentro de una cancha de fútbol."
+  }
+ ]
+}

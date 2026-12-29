@@ -1,0 +1,148 @@
+{
+ "aire_grave": {
+  "diseño": "whoosh/deep"
+ },
+ "aire_largo": {
+  "diseño": "whoosh/long"
+ },
+ "aire_suave": {
+  "diseño": "whoosh/soft"
+ },
+ "aliento": {
+  "diseño": "rise/breath"
+ },
+ "amplio": {
+  "diseño": "boom/wide"
+ },
+ "aparece": {
+  "diseño": "thump/appear"
+ },
+ "aplauso": {
+  "diseño": "applause/audience"
+ },
+ "bandera": {
+  "diseño": "cloth/flag"
+ },
+ "bombo": {
+  "diseño": "boom/deep"
+ },
+ "bote": {
+  "diseño": "ball/bounce"
+ },
+ "caja": {
+  "diseño": "cash_register/open"
+ },
+ "calle": {
+  "diseño": "city/street"
+ },
+ "chispa": {
+  "diseño": "gem/sparkle"
+ },
+ "corte": {
+  "diseño": "whoosh_fast/tight"
+ },
+ "crotal_A6": {
+  "diseño": "note/crotales",
+  "nota": "A6"
+ },
+ "crotal_D6": {
+  "diseño": "note/crotales",
+  "nota": "D6"
+ },
+ "crotal_F6": {
+  "diseño": "note/crotales",
+  "nota": "F6"
+ },
+ "cuenco_A3": {
+  "diseño": "note/singing_bowl",
+  "nota": "A3"
+ },
+ "cuenco_D3": {
+  "diseño": "note/singing_bowl",
+  "nota": "D3"
+ },
+ "desliza": {
+  "diseño": "swipe/glide"
+ },
+ "destello": {
+  "diseño": "shine/sweep"
+ },
+ "golpe": {
+  "diseño": "impact/deep"
+ },
+ "gong": {
+  "diseño": "gong/hit"
+ },
+ "grada": {
+  "diseño": "crowd/cheer"
+ },
+ "grava": {
+  "diseño": "step/gravel"
+ },
+ "grillos": {
+  "diseño": "night/crickets"
+ },
+ "martillo": {
+  "diseño": "hammer/nail"
+ },
+ "metal": {
+  "diseño": "metal/drop"
+ },
+ "metalazo": {
+  "diseño": "braam/brass"
+ },
+ "monedas": {
+  "diseño": "coins/handful"
+ },
+ "obturador": {
+  "diseño": "camera/shutter"
+ },
+ "pagina": {
+  "diseño": "page/turn"
+ },
+ "pasa": {
+  "diseño": "pass/air"
+ },
+ "pasto": {
+  "diseño": "step/lawn"
+ },
+ "patada": {
+  "diseño": "ball/kick"
+ },
+ "piedra": {
+  "diseño": "break/rock"
+ },
+ "platillo": {
+  "diseño": "swell/cymbal"
+ },
+ "selva": {
+  "diseño": "jungle/night"
+ },
+ "silbato": {
+  "diseño": "whistle/referee"
+ },
+ "sub": {
+  "diseño": "sub_drop/long"
+ },
+ "sube": {
+  "diseño": "riser/swell"
+ },
+ "taladro": {
+  "diseño": "jackhammer/burst"
+ },
+ "tela": {
+  "diseño": "cloth/rustle"
+ },
+ "tension": {
+  "diseño": "rise/tension"
+ },
+ "tierra": {
+  "diseño": "drop/sack"
+ },
+ "viento": {
+  "diseño": "wind/open"
+ },
+ "yunque": {
+  "diseño": "anvil/strike"
+ }
+}

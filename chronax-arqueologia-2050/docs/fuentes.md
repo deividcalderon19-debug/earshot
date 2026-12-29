@@ -11,14 +11,16 @@ Qué afirma la narración, con qué se contrastó y qué se ajustó en pantalla.
 | ADN antiguo en Chichén Itzá | Barquera et al. 2024: 64 individuos, todos varones, con parientes cercanos y dos pares de gemelos idénticos | Los individuos se representan con marcas geométricas. No se muestran restos humanos |
 | Isótopos y caracterización química | Acosta Ochoa y García Gómez 2022: 142 obsidianas analizadas con pXRF | El espectro es ilustrativo; las energías de los picos (Rb, Sr, Y, Zr y Nb) son las reales |
 | Mesoamérica, Aridoamérica y Oasisamérica | Kirchhoff 1943 y 1954 | Límites aproximados. El rótulo aclara que la propuesta está en debate y que las tres categorías siguen en uso |
-| Modelos del INAH y la UNAM en Teotihuacan | Boletines 507 y 582 del INAH (2022) y portal de la FES Aragón | El modelo 3D del video es propio y se dice en pantalla |
+| Modelos del INAH y la UNAM en Teotihuacan | Boletines 507 y 582 del INAH (2022) y portal de la FES Aragón, leído en línea: convenio UNAM-INAH del 18 de octubre de 2007 para reconstruir zonas arqueológicas con modelos tridimensionales; Teotihuacan fue el primer caso | El modelo 3D del video es propio y se dice en pantalla |
 | Tingambato | INAH, Boletín 723 (2024) | Fotografía del sitio con licencia CC BY-SA |
 | Conservación con la comunidad en Ek Balam | Alonso Olvera 2018, Conservación y Restauración 13-14, pp. 307-321, leído completo: trabajo con pobladores mayas de las comunidades vecinas y talleres con niños | La foto del tequio es de San Juan Achiutla, Oaxaca, y muestra la reconstrucción de un aula; el rótulo lo dice |
-| Sierra de San Francisco | INAH, CNCPC; UNESCO, Patrimonio Mundial desde 1993 | Fotografías reales de la cueva El Ratón, con licencia CC BY-SA |
+| Sierra de San Francisco | INAH, CNCPC, página del proyecto leída en línea: atribuye el problema de conservación al impacto del cambio climático en la sierra y describe la temporada de 2019 en Cueva Pintada, con monitoreo ambiental y termografía. Patrimonio Mundial desde 1993 | Fotografías reales de la cueva El Ratón, con licencia CC BY-SA |
 
-## Fuentes no consultadas en línea
+## Cómo se consultó cada fuente obligatoria
 
-El entorno donde se produjo el video no tenía acceso a algunos dominios de la lista. En esos casos los datos se contrastaron con los boletines del INAH, los registros DOI y otras publicaciones que los citan.
+- Leídas en su página: 2, 3, 7, 8, 9 y 10.
+- Contrastadas por su resumen en repositorios académicos y por otras publicaciones, porque Nature, PubMed y ScienceDirect rechazan las consultas automáticas: 1, 4 y 5. No se leyó el texto completo desde la página de la revista.
+- Contrastada por su registro bibliográfico y su resumen: 6.
 
 ## Coordenadas
 

@@ -1,0 +1,14 @@
+node_modules/
+out/
+cache/
+public/clips/
+audio-src/lib/
+audio-src/musica/
+public/audio/
+__pycache__/
+*.pyc
+.DS_Store
+# el repositorio ignora los audiovisuales; aquí se guardan los entregables y la narración
+!entregables/**
+!audio-src/narracion.wav
+!public/img/**

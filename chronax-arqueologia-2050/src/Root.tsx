@@ -1,0 +1,2 @@
+import React from "react"; import { Composition, Still } from "remotion"; import { Documental } from "./Documental"; import { Portada } from "./Portada"; import { TL } from "./lib/tiempo"; import { AL, AN, FPS } from "./theme";
+export const Root: React.FC = () => <><Composition id="Reel" component={Documental} durationInFrames={TL.cuadros} fps={FPS} width={AN} height={AL} defaultProps={{ audio: true }} /><Still id="Portada" component={Portada} width={AN} height={AL} /></>;

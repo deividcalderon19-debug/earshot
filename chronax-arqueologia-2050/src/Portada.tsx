@@ -1,0 +1,8 @@
+import React from "react"; import { AbsoluteFill, Img, staticFile } from "remotion"; import { C, F, SOMBRA } from "./theme"; import { Emblema } from "./ui/Marca";
+/** Portada para TikTok e Instagram: el texto queda dentro del recorte 3:4 de la cuadrícula (y de 240 a 1680). */
+export const Portada: React.FC = () => <AbsoluteFill style={{ background: C.noche, fontFamily: F.sans, color: C.hueso }}><Img src={staticFile("img/portada-base.jpg")} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "cover" }} />
+  <AbsoluteFill style={{ background: "linear-gradient(to bottom, rgba(5,8,9,.86) 0%, rgba(5,8,9,.74) 26%, rgba(5,8,9,.10) 40%, rgba(5,8,9,0) 60%, rgba(5,8,9,.66) 76%, rgba(5,8,9,.88) 100%)" }} />
+  <div style={{ position: "absolute", left: 60, right: 20, top: 262, fontSize: 122, fontWeight: 790, fontStretch: "104%", lineHeight: 1.02, letterSpacing: "-0.034em", whiteSpace: "nowrap" }}>¿Cómo<br />investigaremos<br />el pasado en<br /><span style={{ color: C.azulClaro }}>2050</span>?</div>
+  <div style={{ position: "absolute", left: 60, top: 1300, fontSize: 32, fontWeight: 620, textShadow: SOMBRA }}>Fotografía actual</div><div style={{ position: "absolute", right: 60, top: 1300, fontSize: 32, fontWeight: 620, textShadow: SOMBRA }}>Reconstrucción hipotética</div>
+  <div style={{ position: "absolute", left: 60, right: 60, top: 1500, display: "flex", alignItems: "center", gap: 28 }}><Emblema lado={138} /><div><div style={{ fontFamily: F.marca, fontWeight: 600, fontSize: 104, lineHeight: 0.95, letterSpacing: "0.06em", color: C.oroClaro }}>CHRONAX</div><div style={{ fontSize: 40, fontWeight: 560, marginTop: 8 }}>La arqueología mexicana del futuro</div></div></div>
+</AbsoluteFill>;

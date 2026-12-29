@@ -1,0 +1,23 @@
+{
+  "name": "chronax-arqueologia-2050",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CHRONAX · La arqueología mexicana del futuro: ¿cómo investigaremos el pasado en 2050? Documental vertical en Remotion y Blender",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "comprueba": "tsc --noEmit -p .",
+    "audio": "python3 tools/mezcla.py",
+    "render": "node tools/render.mjs",
+    "portada": "remotion still src/index.ts Portada entregables/portada.png --image-format=png"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.549",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/fonts": "^4.0.549",
+    "@remotion/renderer": "^4.0.549",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": { "@types/react": "^19.1.8", "typescript": "^5.8.3" }
+}

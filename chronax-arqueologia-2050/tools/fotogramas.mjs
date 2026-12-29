@@ -1,0 +1,7 @@
+// Fotogramas de revisión:  node tools/fotogramas.mjs carpeta 12.5 30 …   (segundos)   ESCALA=0.5
+import { bundle } from "@remotion/bundler"; import { renderStill, selectComposition, openBrowser } from "@remotion/renderer"; import { existsSync, mkdirSync, rmSync } from "node:fs"; import path from "node:path";
+const R = path.resolve(import.meta.dirname, ".."), [dir, ...ts] = process.argv.slice(2), pk = path.join(R, "out/paquete-prueba"); mkdirSync(dir, { recursive: true }); rmSync(pk, { recursive: true, force: true });
+await bundle({ entryPoint: path.join(R, "src/index.ts"), outDir: pk, publicDir: path.join(R, "public"), symlinkPublicDir: true });
+const chrome = "/opt/pw-browsers/headless_shell_as_downloaded/chrome-headless-shell", o = { serveUrl: pk, browserExecutable: existsSync(chrome) ? chrome : null, inputProps: { audio: false }, timeoutInMilliseconds: 90000 }, b = await openBrowser("chrome", { browserExecutable: o.browserExecutable });
+const comp = await selectComposition({ ...o, puppeteerInstance: b, id: "Reel" }); let k = 0; const uno = async () => { while (k < ts.length) { const t = ts[k++]; await renderStill({ ...o, puppeteerInstance: b, composition: comp, frame: Math.min(comp.durationInFrames - 1, Math.round(Number(t) * 30)), output: path.join(dir, `${String(Math.round(Number(t) * 100)).padStart(5, "0")}.jpg`), imageFormat: "jpeg", jpegQuality: 88, scale: Number(process.env.ESCALA ?? 0.4) }); } };
+await Promise.all([uno(), uno()]); await b.close({ silent: false }); console.log("listo", ts.length);

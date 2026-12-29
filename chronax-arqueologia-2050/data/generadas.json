@@ -1,0 +1,91 @@
+{
+ "modelo": "FLUX.2 [klein] 4B (Black Forest Labs, Apache 2.0)",
+ "tomas": {
+  "arqueologa": {
+   "sem": [
+    11,
+    12
+   ],
+   "p": "Documentary photograph, medium shot. A Mexican woman archaeologist in her forties, brown skin, dark hair tied back with a few gray strands, wearing a plain olive field shirt, leans with both hands over a large flat black glass display table in a dim field laboratory. The empty dark table fills the lower half of the frame. Soft teal light from the table edge lights her face from below, warm lamp behind. Shelves with labelled archival boxes and rolled maps out of focus. 35mm lens, shallow depth of field, natural skin texture, calm concentration, muted colours, high realism."
+  },
+  "laboratorio": {
+   "sem": [
+    21,
+    22
+   ],
+   "p": "Documentary photograph of an ancient DNA clean room. A researcher in full white protective suit, hood, face mask, clear visor and blue nitrile gloves holds a pipette over a small rack of microtubes inside a glass laminar flow cabinet. Vertical composition, cool white and teal light, stainless steel surfaces, tidy bench, shallow depth of field, realistic, no text, no logos."
+  },
+  "equipo": {
+   "sem": [
+    32,
+    33
+   ],
+   "p": "Documentary photograph, vertical. Three Mexican scientists, an older woman archaeologist in a field vest, a man in his thirties in a white lab coat and a young woman in a white lab coat, stand around a laboratory bench looking at small trays with black obsidian flakes and ceramic sherds. A microscope and a monitor with soft blue graphs out of focus. Natural window light mixed with teal screen light, candid moment, realistic skin, muted colours, no text."
+  },
+  "estudiantes": {
+   "sem": [
+    41,
+    42
+   ],
+   "p": "Documentary photograph, vertical. Three Mexican secondary school students, two girls and a boy about fourteen, in ordinary school sweaters, wear slim lightweight mixed reality glasses inside a dark museum gallery. They look up with curiosity, one raises a hand as if touching something in the air. Soft teal glow on their faces, stone display cases out of focus behind, realistic, candid, no text."
+  },
+  "comunidad": {
+   "sem": [
+    53,
+    54
+   ],
+   "p": "Documentary photograph, vertical. A working meeting in a village in Yucatan: four women and two men of different ages from the community, in everyday contemporary clothes, jeans, shirts and blouses, stand around a wooden table under a tree together with a young woman archaeologist in a field vest, and discuss a large printed topographic map. A woman in her sixties with gray hair speaks and points at the map while the others listen to her. Late afternoon light, limestone wall and green vegetation behind, candid, realistic faces, natural hands, no text."
+  },
+  "topografa": {
+   "sem": [
+    61,
+    62
+   ],
+   "p": "Documentary photograph, vertical. A young Maya woman archaeologist in a long-sleeved field shirt, cap and work trousers looks through a surveying total station on a tripod at an excavation in Yucatan. A colleague in the distance holds the survey pole beside a low limestone wall. Tropical vegetation, bright soft daylight, realistic, candid, no text."
+  },
+  "campo": {
+   "sem": [
+    73,
+    74
+   ],
+   "p": "Documentary photograph, vertical, eye level, medium-full shot. A Mexican archaeologist, a woman in her fifties with short gray hair, wearing a long-sleeved field shirt, work trousers and leather boots, stands in the lower two thirds of the frame in dense tropical forest and holds a digital tablet computer with a glowing screen in both hands. In front of her a low overgrown mound of cut limestone blocks covered with roots and leaves, which she compares with the screen. Behind, a field assistant in boots holds a measuring pole. Tall trees and dark green canopy fill the upper third. Humid green light, realistic, natural hands, no text."
+  },
+  "taller": {
+   "sem": [
+    81,
+    82
+   ],
+   "p": "Documentary photograph, vertical. A heritage workshop in a small community museum in Mexico: a woman teacher in her sixties and four children in everyday clothes fit together the pieces of a plain clay pot replica on a wooden table. Warm window light, simple whitewashed room with shelves of pottery out of focus, hands in focus, candid, realistic, no text."
+  },
+  "tiestos": {
+   "sem": [
+    91,
+    92
+   ],
+   "p": "Close-up documentary photograph, vertical. Gloved hands place a broken orange and cream painted ceramic sherd on a black turntable under a digital camera mounted on a copy stand, with a ring light and a small scale bar. More sherds in numbered trays around it. Dark laboratory, precise light, shallow depth of field, realistic, no readable text."
+  },
+  "restauradora": {
+   "sem": [
+    105,
+    106
+   ],
+   "p": "Documentary photograph, vertical. A Mexican woman conservator with cap and field shirt works in a dry rock shelter. In front of her a camera on a tripod points at a weathered rock wall, a small colour calibration chart stands at the foot of the wall, and she checks a digital tablet computer with a glowing screen in her hands. The rock has natural cracks and flaking, with no paintings and no carvings. Desert canyon light enters from the left, dust in the air, realistic, no text."
+  },
+  "excavacion": {
+   "sem": [
+    111,
+    112
+   ],
+   "p": "Documentary photograph, vertical, near future. Three archaeologists excavate a neat square trench with visible soil layers in the Mexican highlands. A light aluminium gantry with a small scanner and LED bars stands over the trench, a small drone hovers in the background, dry grass and nopal around, overcast evening light with teal accents, plausible realistic equipment, no text.",
+   "nota": "Aparece en la toma `ahora`."
+  },
+  "atardecer": {
+   "sem": [
+    121,
+    122
+   ],
+   "p": "Cinematic documentary photograph, vertical. A Mexican woman archaeologist seen from behind, with hat, field shirt and small backpack, stands on a dry grassy hilltop at sunset and looks over a wide empty highland valley with distant volcanic hills in haze. Strong golden backlight, silhouette edges, long shadows, no buildings, no pyramids, realistic, no text.",
+   "nota": "El valle se generó vacío. La ciudad que aparece en la toma es el modelo propio de Teotihuacan, compuesto en tools/tomas_f.py."
+  }
+ }
+}

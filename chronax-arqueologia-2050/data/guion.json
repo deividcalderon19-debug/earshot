@@ -1,0 +1,123 @@
+{
+ "voz": "es-MX-DaliaNeural",
+ "rate": "+0%",
+ "pitch": "+0Hz",
+ "pronunciacion": {},
+ "escenas": [
+  {
+   "id": "s1",
+   "texto": "Imagina que estamos en México, en el año 2050. Una arqueóloga analiza ciudades ocultas bajo la selva, reconstruye edificios desaparecidos y estudia las relaciones entre sociedades que habitaron nuestro territorio hace miles de años. Aunque parezca ciencia ficción, algunas de estas posibilidades ya forman parte de la arqueología contemporánea.",
+   "nombre": "El futuro de nuestro pasado"
+  },
+  {
+   "id": "s2",
+   "texto": "La tecnología LiDAR ya está transformando nuestro conocimiento del México prehispánico. Mediante pulsos láser es posible generar modelos del terreno y reconocer vestigios ocultos por la vegetación. En Tabasco, estas investigaciones permitieron identificar Aguada Fénix, una plataforma monumental de aproximadamente 1.4 kilómetros de longitud. En Campeche, contribuyeron al reconocimiento de ciudades como Ocomtún y Valeriana. Hacia 2050, podríamos estudiar paisajes arqueológicos completos con una precisión cada vez mayor.",
+   "nombre": "Ciudades ocultas bajo nuestros pies"
+  },
+  {
+   "id": "s3",
+   "texto": "La inteligencia artificial también podría transformar el trabajo arqueológico. Actualmente, distintos investigadores desarrollan modelos de aprendizaje automático para reconocer posibles estructuras antiguas en registros LiDAR del área maya. En el futuro, estas herramientas podrían ayudar a clasificar cerámica, comparar imágenes, analizar grandes bases de datos y localizar patrones de asentamiento. Sin embargo, interpretar la evidencia y comprender su significado histórico seguirá requiriendo el conocimiento del arqueólogo.",
+   "nombre": "Inteligencia artificial y arqueología"
+  },
+  {
+   "id": "s4",
+   "texto": "El futuro de la arqueología también se encuentra en el laboratorio. En 2024, una investigación publicada en la revista Nature empleó ADN antiguo para estudiar relaciones de parentesco entre individuos enterrados en Chichén Itzá. Otras técnicas, como el análisis de isótopos y la caracterización química de materiales, permiten investigar la movilidad, la alimentación y el intercambio. Hacia 2050, estas herramientas podrían ofrecernos nuevas perspectivas sobre la historia de las poblaciones del México antiguo.",
+   "nombre": "La arqueología molecular"
+  },
+  {
+   "id": "s5",
+   "texto": "Pero la arqueología del futuro no solamente cambiará por la tecnología. También podría transformar nuestras categorías de interpretación. Conceptos como Mesoamérica, Aridoamérica y Oasisamérica podrían reconsiderarse a partir del estudio de la movilidad, las redes de intercambio y los paisajes culturales. Esto permitiría comprender de manera más dinámica las relaciones entre el centro, el Occidente y el Norte de México, regiones fundamentales para entender la diversidad del pasado prehispánico.",
+   "nombre": "Nuevas interpretaciones del México prehispánico"
+  },
+  {
+   "id": "s6",
+   "texto": "En México ya existen proyectos de reconstrucción digital del patrimonio. El INAH y la UNAM han desarrollado modelos tridimensionales de espacios de Teotihuacán, mientras que sitios como Tingambato incorporan experiencias virtuales a sus museos. En 2050, podríamos recorrer ciudades antiguas mediante realidad aumentada, explorar colecciones sin desplazarnos y utilizar videojuegos o entornos inmersivos para enseñar historia y arqueología.",
+   "nombre": "Museos y ciudades virtuales"
+  },
+  {
+   "id": "s7",
+   "texto": "El futuro también dependerá de la participación de las comunidades. Experiencias de conservación comunitaria en lugares como Ek Balam muestran la importancia de involucrar a las poblaciones locales en la protección del patrimonio. La arqueología mexicana podría avanzar hacia modelos más colaborativos, donde las comunidades locales participen en las decisiones, la investigación y la interpretación de su propia historia.",
+   "nombre": "Una arqueología más humana"
+  },
+  {
+   "id": "s8",
+   "texto": "Sin embargo, ninguna tecnología garantizará por sí sola la protección del pasado. El cambio climático, el crecimiento urbano, el saqueo y la falta de recursos representan desafíos importantes. En la Sierra de San Francisco, Baja California Sur, el INAH ya desarrolla investigaciones para conservar pinturas rupestres afectadas por cambios ambientales. La arqueología del futuro tendrá que ser también una disciplina comprometida con la preservación del patrimonio.",
+   "nombre": "Los desafíos del futuro"
+  },
+  {
+   "id": "s9",
+   "texto": "Quizá en 2050 dispongamos de tecnologías que hoy apenas imaginamos. Pero la esencia de la arqueología seguirá siendo la misma: comprender la experiencia humana a través del tiempo. Porque el futuro de la arqueología mexicana no consiste únicamente en descubrir el pasado, sino en construir nuevas formas de comprenderlo, preservarlo y compartirlo.",
+   "nombre": "Reflexión final"
+  }
+ ],
+ "destacar": [
+  "2050",
+  "lidar",
+  "selva",
+  "arqueóloga",
+  "láser",
+  "terreno",
+  "vestigios",
+  "tabasco",
+  "aguada",
+  "fénix",
+  "1.4",
+  "campeche",
+  "ocomtún",
+  "valeriana",
+  "inteligencia",
+  "artificial",
+  "automático",
+  "cerámica",
+  "datos",
+  "asentamiento",
+  "arqueólogo",
+  "laboratorio",
+  "2024",
+  "nature",
+  "adn",
+  "parentesco",
+  "chichén",
+  "itzá",
+  "isótopos",
+  "química",
+  "movilidad",
+  "intercambio",
+  "alimentación",
+  "mesoamérica",
+  "aridoamérica",
+  "oasisamérica",
+  "redes",
+  "centro",
+  "occidente",
+  "norte",
+  "diversidad",
+  "inah",
+  "unam",
+  "teotihuacán",
+  "tingambato",
+  "aumentada",
+  "videojuegos",
+  "colecciones",
+  "comunidades",
+  "ek",
+  "balam",
+  "decisiones",
+  "investigación",
+  "interpretación",
+  "climático",
+  "urbano",
+  "saqueo",
+  "sierra",
+  "san",
+  "francisco",
+  "rupestres",
+  "preservación",
+  "humana",
+  "tiempo",
+  "comprenderlo",
+  "preservarlo",
+  "compartirlo",
+  "contemporánea"
+ ]
+}

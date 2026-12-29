@@ -1,0 +1,496 @@
+1
+00:00:00,430 --> 00:00:04,455
+Imagina que estamos en México,
+en el año 2050.
+
+2
+00:00:04,555 --> 00:00:07,627
+Una arqueóloga analiza
+ciudades ocultas bajo la selva,
+
+3
+00:00:07,667 --> 00:00:09,590
+reconstruye edificios
+desaparecidos
+
+4
+00:00:09,630 --> 00:00:11,652
+y estudia las relaciones
+entre sociedades
+
+5
+00:00:11,692 --> 00:00:14,893
+que habitaron nuestro territorio
+hace miles de años.
+
+6
+00:00:14,992 --> 00:00:16,827
+Aunque parezca ciencia ficción,
+
+7
+00:00:16,867 --> 00:00:19,152
+algunas de estas posibilidades
+ya forman parte
+
+8
+00:00:19,192 --> 00:00:21,367
+de la arqueología
+contemporánea.
+
+9
+00:00:21,463 --> 00:00:23,486
+La tecnología LiDAR
+ya está transformando
+
+10
+00:00:23,526 --> 00:00:26,463
+nuestro conocimiento
+del México prehispánico.
+
+11
+00:00:26,563 --> 00:00:28,586
+Mediante pulsos láser
+es posible generar
+
+12
+00:00:28,626 --> 00:00:29,586
+modelos del terreno
+
+13
+00:00:29,626 --> 00:00:32,763
+y reconocer vestigios
+ocultos por la vegetación.
+
+14
+00:00:32,863 --> 00:00:34,948
+En Tabasco,
+estas investigaciones
+
+15
+00:00:34,988 --> 00:00:37,336
+permitieron identificar
+Aguada Fénix,
+
+16
+00:00:37,376 --> 00:00:38,648
+una plataforma monumental
+
+17
+00:00:38,688 --> 00:00:42,376
+de aproximadamente
+1.4 kilómetros de longitud.
+
+18
+00:00:42,476 --> 00:00:45,036
+En Campeche,
+contribuyeron al reconocimiento
+
+19
+00:00:45,076 --> 00:00:47,638
+de ciudades como
+Ocomtún y Valeriana.
+
+20
+00:00:47,738 --> 00:00:50,211
+Hacia 2050,
+podríamos estudiar
+
+21
+00:00:50,251 --> 00:00:51,986
+paisajes arqueológicos
+completos
+
+22
+00:00:52,026 --> 00:00:54,401
+con una precisión
+cada vez mayor.
+
+23
+00:00:54,497 --> 00:00:57,069
+La inteligencia artificial
+también podría transformar
+
+24
+00:00:57,109 --> 00:00:58,922
+el trabajo arqueológico.
+
+25
+00:00:59,022 --> 00:01:01,132
+Actualmente,
+distintos investigadores
+
+26
+00:01:01,172 --> 00:01:03,394
+desarrollan modelos
+de aprendizaje automático
+
+27
+00:01:03,434 --> 00:01:05,782
+para reconocer posibles
+estructuras antiguas
+
+28
+00:01:05,822 --> 00:01:08,234
+en registros LiDAR
+del área maya.
+
+29
+00:01:08,334 --> 00:01:10,969
+En el futuro, estas herramientas
+podrían ayudar
+
+30
+00:01:11,009 --> 00:01:13,757
+a clasificar cerámica,
+comparar imágenes,
+
+31
+00:01:13,797 --> 00:01:15,569
+analizar grandes
+bases de datos
+
+32
+00:01:15,609 --> 00:01:17,984
+y localizar patrones
+de asentamiento.
+
+33
+00:01:18,084 --> 00:01:20,094
+Sin embargo,
+interpretar la evidencia
+
+34
+00:01:20,134 --> 00:01:21,932
+y comprender
+su significado histórico
+
+35
+00:01:21,972 --> 00:01:25,072
+seguirá requiriendo
+el conocimiento del arqueólogo.
+
+36
+00:01:25,163 --> 00:01:27,548
+El futuro de la arqueología
+también se encuentra
+
+37
+00:01:27,588 --> 00:01:28,988
+en el laboratorio.
+
+38
+00:01:29,088 --> 00:01:32,723
+En 2024, una investigación
+publicada en la revista Nature
+
+39
+00:01:32,763 --> 00:01:35,761
+empleó ADN antiguo para estudiar
+relaciones de parentesco
+
+40
+00:01:35,801 --> 00:01:38,676
+entre individuos enterrados
+en Chichén Itzá.
+
+41
+00:01:38,776 --> 00:01:41,511
+Otras técnicas,
+como el análisis de isótopos
+
+42
+00:01:41,551 --> 00:01:44,036
+y la caracterización química
+de materiales,
+
+43
+00:01:44,076 --> 00:01:46,023
+permiten investigar
+la movilidad,
+
+44
+00:01:46,063 --> 00:01:48,251
+la alimentación
+y el intercambio.
+
+45
+00:01:48,351 --> 00:01:51,636
+Hacia 2050, estas herramientas
+podrían ofrecernos
+
+46
+00:01:51,676 --> 00:01:53,423
+nuevas perspectivas
+sobre la historia
+
+47
+00:01:53,463 --> 00:01:55,901
+de las poblaciones
+del México antiguo.
+
+48
+00:01:55,997 --> 00:01:58,594
+Pero la arqueología del futuro
+no solamente cambiará
+
+49
+00:01:58,634 --> 00:02:00,197
+por la tecnología.
+
+50
+00:02:00,297 --> 00:02:02,619
+También podría transformar
+nuestras categorías
+
+51
+00:02:02,659 --> 00:02:04,047
+de interpretación.
+
+52
+00:02:04,147 --> 00:02:05,832
+Conceptos como Mesoamérica,
+
+53
+00:02:05,872 --> 00:02:07,432
+Aridoamérica y Oasisamérica
+
+54
+00:02:07,472 --> 00:02:09,719
+podrían reconsiderarse
+a partir del estudio
+
+55
+00:02:09,759 --> 00:02:11,832
+de la movilidad,
+las redes de intercambio
+
+56
+00:02:11,872 --> 00:02:13,972
+y los paisajes culturales.
+
+57
+00:02:14,072 --> 00:02:16,632
+Esto permitiría comprender
+de manera más dinámica
+
+58
+00:02:16,672 --> 00:02:18,344
+las relaciones entre el centro,
+
+59
+00:02:18,384 --> 00:02:20,419
+el Occidente
+y el Norte de México,
+
+60
+00:02:20,459 --> 00:02:22,869
+regiones fundamentales
+para entender la diversidad
+
+61
+00:02:22,909 --> 00:02:24,797
+del pasado prehispánico.
+
+62
+00:02:24,863 --> 00:02:27,823
+En México ya existen proyectos
+de reconstrucción digital
+
+63
+00:02:27,863 --> 00:02:29,176
+del patrimonio.
+
+64
+00:02:29,276 --> 00:02:30,898
+El INAH y la UNAM
+han desarrollado
+
+65
+00:02:30,938 --> 00:02:33,823
+modelos tridimensionales
+de espacios de Teotihuacán,
+
+66
+00:02:33,863 --> 00:02:35,486
+mientras que sitios
+como Tingambato
+
+67
+00:02:35,526 --> 00:02:38,713
+incorporan experiencias
+virtuales a sus museos.
+
+68
+00:02:38,813 --> 00:02:41,998
+En 2050, podríamos recorrer
+ciudades antiguas
+
+69
+00:02:42,038 --> 00:02:43,661
+mediante realidad aumentada,
+
+70
+00:02:43,701 --> 00:02:45,623
+explorar colecciones
+sin desplazarnos
+
+71
+00:02:45,663 --> 00:02:48,011
+y utilizar videojuegos
+o entornos inmersivos
+
+72
+00:02:48,051 --> 00:02:50,476
+para enseñar
+historia y arqueología.
+
+73
+00:02:50,563 --> 00:02:52,961
+El futuro también dependerá
+de la participación
+
+74
+00:02:53,001 --> 00:02:54,613
+de las comunidades.
+
+75
+00:02:54,713 --> 00:02:56,636
+Experiencias de conservación
+comunitaria
+
+76
+00:02:56,676 --> 00:02:58,898
+en lugares como Ek Balam
+muestran la importancia
+
+77
+00:02:58,938 --> 00:03:00,861
+de involucrar
+a las poblaciones locales
+
+78
+00:03:00,901 --> 00:03:02,938
+en la protección
+del patrimonio.
+
+79
+00:03:03,038 --> 00:03:05,061
+La arqueología mexicana
+podría avanzar
+
+80
+00:03:05,101 --> 00:03:07,111
+hacia modelos
+más colaborativos,
+
+81
+00:03:07,151 --> 00:03:10,348
+donde las comunidades locales
+participen en las decisiones,
+
+82
+00:03:10,388 --> 00:03:12,123
+la investigación
+y la interpretación
+
+83
+00:03:12,163 --> 00:03:13,776
+de su propia historia.
+
+84
+00:03:13,863 --> 00:03:16,498
+Sin embargo,
+ninguna tecnología garantizará
+
+85
+00:03:16,538 --> 00:03:19,001
+por sí sola
+la protección del pasado.
+
+86
+00:03:19,101 --> 00:03:21,748
+El cambio climático,
+el crecimiento urbano,
+
+87
+00:03:21,788 --> 00:03:23,573
+el saqueo y la falta
+de recursos
+
+88
+00:03:23,613 --> 00:03:26,163
+representan
+desafíos importantes.
+
+89
+00:03:26,263 --> 00:03:29,261
+En la Sierra de San Francisco,
+Baja California Sur,
+
+90
+00:03:29,301 --> 00:03:31,086
+el INAH ya desarrolla
+investigaciones
+
+91
+00:03:31,126 --> 00:03:32,698
+para conservar
+pinturas rupestres
+
+92
+00:03:32,738 --> 00:03:35,263
+afectadas
+por cambios ambientales.
+
+93
+00:03:35,363 --> 00:03:37,636
+La arqueología del futuro
+tendrá que ser también
+
+94
+00:03:37,676 --> 00:03:39,111
+una disciplina comprometida
+
+95
+00:03:39,151 --> 00:03:41,376
+con la preservación
+del patrimonio.
+
+96
+00:03:41,463 --> 00:03:44,123
+Quizá en 2050
+dispongamos de tecnologías
+
+97
+00:03:44,163 --> 00:03:46,288
+que hoy apenas imaginamos.
+
+98
+00:03:46,388 --> 00:03:49,386
+Pero la esencia de la arqueología
+seguirá siendo la misma:
+
+99
+00:03:49,426 --> 00:03:52,626
+comprender la experiencia humana
+a través del tiempo.
+
+100
+00:03:52,726 --> 00:03:54,598
+Porque el futuro
+de la arqueología mexicana
+
+101
+00:03:54,638 --> 00:03:57,223
+no consiste únicamente
+en descubrir el pasado,
+
+102
+00:03:57,263 --> 00:03:58,848
+sino en construir
+nuevas formas
+
+103
+00:03:58,888 --> 00:04:01,838
+de comprenderlo,
+preservarlo y compartirlo.

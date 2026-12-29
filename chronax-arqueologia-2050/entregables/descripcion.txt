@@ -1,0 +1,31 @@
+¿Cómo investigaremos el pasado en 2050? Algunas herramientas ya están en uso: el LiDAR que reveló Aguada Fénix, las redes neuronales que proponen posibles estructuras y el ADN antiguo de Chichén Itzá. Otras son proyecciones, y en el video van señaladas como tales.
+
+¿Cómo imaginas la arqueología mexicana en 2050?
+
+#arqueología #México #historia #LiDAR #patrimonio #CHRONAX
+
+SOBRE LAS IMÁGENES
+La etiqueta superior distingue lo documentado, los esquemas, las reconstrucciones hipotéticas y las proyecciones a 2050. Las imágenes generadas con IA llevan aviso en pantalla. La narración usa una voz sintética.
+
+REFERENCIAS
+1. Inomata, T., Triadan, D., Vázquez López, V. A., Fernandez-Diaz, J. C., Omori, T., Méndez Bauer, M. B., García Hernández, M., Beach, T., Cagnato, C., Aoyama, K., y Nasu, H. (2020). Monumental architecture at Aguada Fénix and the rise of Maya civilization. Nature, 582, 530-533. https://doi.org/10.1038/s41586-020-2343-4
+2. Instituto Nacional de Antropología e Historia. (2023, 20 de junio). Descubren antigua ciudad maya en Campeche; la nombran Ocomtún, «columna de piedra» (Boletín 384). https://www.inah.gob.mx/boletines/descubren-antigua-ciudad-maya-campeche-la-nombran-ocomtun-columna-de-piedra
+3. Instituto Nacional de Antropología e Historia. (2024, 30 de octubre). Dan a conocer Valeriana, un nuevo sitio arqueológico descubierto en la selva de Campeche (Boletín 676). https://www.inah.gob.mx/boletines/dan-a-conocer-valeriana-un-nuevo-sitio-arqueologico-descubierto-en-la-selva-de-campeche
+4. Character, L., Beach, T., Inomata, T., Garrison, T. G., Luzzadder-Beach, S., Baldwin, J. D., y otros. (2024). Broadscale deep learning model for archaeological feature detection across the Maya area. Journal of Archaeological Science, 169, 106022. https://doi.org/10.1016/j.jas.2024.106022
+5. Barquera, R., Del Castillo-Chávez, O., Nägele, K., y otros. (2024). Ancient genomes reveal insights into ritual life at Chichén Itzá. Nature, 630, 912-919. https://doi.org/10.1038/s41586-024-07509-7
+6. Acosta Ochoa, G., y García Gómez, V. H. (2022). La importancia de la obsidiana de Otumba durante el período Arcaico en la Cuenca de México: un análisis mediante pXRF. Latin American Antiquity, 33(4), 773-790. https://doi.org/10.1017/laq.2022.17
+7. Instituto Nacional de Antropología e Historia y Universidad Nacional Autónoma de México, FES Aragón. (s. f.). Teotihuacan: reconstrucciones hipotéticas. https://www.aragon.unam.mx/teotihuacan/
+8. Instituto Nacional de Antropología e Historia. (2024, 28 de noviembre). Tingambato revela su antiguo esplendor con recreaciones 3D y acervo inédito, en su renovado Museo de Sitio (Boletín 723). https://www.inah.gob.mx/boletines/tingambato-revela-su-antiguo-esplendor-con-recreaciones-3d-y-acervo-inedito-en-su-renovado-museo-de-sitio
+9. Alonso Olvera, A. (2018). Experiencias de participación comunitaria para la difusión de la conservación del patrimonio arqueológico en la zona arqueológica de Ek Balam. Conservación y Restauración, (13-14), 307-321. https://www.revistas.inah.gob.mx/index.php/cr/article/view/12567
+10. Instituto Nacional de Antropología e Historia, Coordinación Nacional de Conservación del Patrimonio Cultural. (s. f.). Proyecto de Investigación Aplicada y Conservación de Sitios Arqueológicos con Patrimonio Gráfico-Rupestre en la Sierra de San Francisco. https://conservacion.inah.gob.mx/public/proyecto_interior.php?id=MjE0
+
+COMPLEMENTARIAS
+Auld-Thomas, L., Canuto, M. A., Velázquez Morlet, A., Estrada-Belli, F., Chatelain, D., Matadamas, D., Pigott, M., y Fernández Díaz, J. C. (2024). Running out of empty space: Environmental lidar and the crowded ancient landscape of Campeche, Mexico. Antiquity, 98(401), 1340-1358. https://doi.org/10.15184/aqy.2024.148
+Inomata, T., y otros. (2025). Landscape-wide cosmogram built by the early community of Aguada Fénix in southeastern Mesoamerica. Science Advances, 11(45), eaea2037. https://doi.org/10.1126/sciadv.aea2037
+Kirchhoff, P. (1943). Mesoamérica: sus límites geográficos, composición étnica y caracteres culturales. Acta Americana, 1(1), 92-107.
+Kirchhoff, P. (1954). Gatherers and farmers in the Greater Southwest: A problem in classification. American Anthropologist, 56(4), 529-550.
+
+FOTOGRAFÍAS
+Alejandro David Camargo González (CC BY-SA 3.0); NASA Johnson Space Center (dominio público); Bernard DUPONT (CC BY-SA 2.0); Takeshi Inomata (CC BY 4.0); Papo y nuno (CC BY-SA 3.0); Sharon Hahn Darlin (CC BY 2.0); Albaraca 1 (CC BY-SA 4.0); Levi bernardo (CC BY-SA 3.0); Bernardo Bolaños (CC BY-SA 3.0); Sigvald Linné (CC0); Mfuentes (CC BY-SA 3.0); Inomata et al. 2025, Science Advances. Datos LiDAR: NCALM e INEGI (CC BY 4.0); Berry, Kelley & Chadwick (Sin restricciones conocidas); Dronepicr (CC BY 3.0); Museo Archivo de la Fotografía, Ciudad de México (CC0); Burkhard Mücke (CC BY-SA 4.0); Eduardo Ruiz Mondragón (CC BY-SA 4.0); Tlatollotl (CC BY-SA 4.0); Auld-Thomas et al. 2024, Antiquity (CC BY 4.0).
+Piezas cerámicas: The Metropolitan Museum of Art (CC0). Modelos 3D: carrollths (CC BY 4.0); unhvrc (CC BY 4.0); Minneapolis Institute of Art (CC0); zlonka (CC BY 4.0); Bonn Center for Digital Humanities (CC BY 4.0); portunes (CC BY 4.0).
+Relieve: Terrain Tiles (INEGI, NOAA, USGS). Límites: Natural Earth.

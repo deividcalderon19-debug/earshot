@@ -1,0 +1,498 @@
+[
+ {
+  "id": "sol1906",
+  "escena": "s1",
+  "ini": 0.0,
+  "estado": "doc",
+  "fin": 2.3666666666666667,
+  "clip": 2.867
+ },
+ {
+  "id": "teo_vuelo",
+  "escena": "s1",
+  "ini": 2.3666666666666667,
+  "estado": "hip",
+  "fin": 4.366666666666666,
+  "clip": 2.5
+ },
+ {
+  "id": "arqueologa",
+  "escena": "s1",
+  "ini": 4.366666666666666,
+  "estado": "pro",
+  "fin": 6.133333333333334,
+  "clip": 2.267
+ },
+ {
+  "id": "holograma",
+  "escena": "s1",
+  "ini": 6.133333333333334,
+  "estado": "pro",
+  "fin": 7.533333333333333,
+  "clip": 1.9
+ },
+ {
+  "id": "teo_calzada",
+  "escena": "s1",
+  "ini": 7.533333333333333,
+  "estado": "hip",
+  "fin": 9.533333333333333,
+  "clip": 2.5
+ },
+ {
+  "id": "red1",
+  "escena": "s1",
+  "ini": 9.533333333333333,
+  "estado": "esq",
+  "fin": 14.9,
+  "clip": 5.867
+ },
+ {
+  "id": "excava",
+  "escena": "s1",
+  "ini": 14.9,
+  "estado": "doc",
+  "fin": 16.833333333333332,
+  "clip": 2.433
+ },
+ {
+  "id": "titulo",
+  "escena": "s1",
+  "ini": 16.833333333333332,
+  "estado": "hip",
+  "fin": 21.333333333333332,
+  "clip": 5.0
+ },
+ {
+  "id": "avion",
+  "escena": "s2",
+  "ini": 21.333333333333332,
+  "estado": "esq",
+  "fin": 26.4,
+  "clip": 5.567
+ },
+ {
+  "id": "pulsos",
+  "escena": "s2",
+  "ini": 26.4,
+  "estado": "esq",
+  "fin": 32.46666666666667,
+  "clip": 6.567
+ },
+ {
+  "id": "mapa_tab",
+  "escena": "s2",
+  "ini": 32.46666666666667,
+  "estado": "doc",
+  "fin": 36.03333333333333,
+  "clip": 4.067
+ },
+ {
+  "id": "aguada",
+  "escena": "s2",
+  "ini": 36.03333333333333,
+  "estado": "doc",
+  "fin": 42.06666666666667,
+  "clip": 6.533
+ },
+ {
+  "id": "mapa_cam",
+  "escena": "s2",
+  "ini": 42.06666666666667,
+  "estado": "doc",
+  "fin": 44.13333333333333,
+  "clip": 2.567
+ },
+ {
+  "id": "ocomtun",
+  "escena": "s2",
+  "ini": 44.13333333333333,
+  "estado": "esq",
+  "fin": 46.3,
+  "clip": 2.667
+ },
+ {
+  "id": "valeriana",
+  "escena": "s2",
+  "ini": 46.3,
+  "estado": "doc",
+  "fin": 47.9,
+  "clip": 2.1
+ },
+ {
+  "id": "paisaje",
+  "escena": "s2",
+  "ini": 47.9,
+  "estado": "pro",
+  "fin": 54.36666666666667,
+  "clip": 6.967
+ },
+ {
+  "id": "trazo",
+  "escena": "s3",
+  "ini": 54.36666666666667,
+  "estado": "esq",
+  "fin": 58.833333333333336,
+  "clip": 4.967
+ },
+ {
+  "id": "detecta",
+  "escena": "s3",
+  "ini": 58.833333333333336,
+  "estado": "esq",
+  "fin": 68.0,
+  "clip": 9.667
+ },
+ {
+  "id": "tiestos",
+  "escena": "s3",
+  "ini": 68.0,
+  "estado": "pro",
+  "fin": 72.13333333333334,
+  "clip": 4.633
+ },
+ {
+  "id": "ceramica",
+  "escena": "s3",
+  "ini": 72.13333333333334,
+  "estado": "pro",
+  "fin": 74.13333333333334,
+  "clip": 2.5
+ },
+ {
+  "id": "bases",
+  "escena": "s3",
+  "ini": 74.13333333333334,
+  "estado": "pro",
+  "fin": 77.83333333333333,
+  "clip": 4.2
+ },
+ {
+  "id": "campo",
+  "escena": "s3",
+  "ini": 77.83333333333333,
+  "estado": "pro",
+  "fin": 85.03333333333333,
+  "clip": 7.7
+ },
+ {
+  "id": "laboratorio",
+  "escena": "s4",
+  "ini": 85.03333333333333,
+  "estado": "doc",
+  "fin": 88.73333333333333,
+  "clip": 4.2
+ },
+ {
+  "id": "adn",
+  "escena": "s4",
+  "ini": 88.73333333333333,
+  "estado": "esq",
+  "fin": 96.5,
+  "clip": 8.267
+ },
+ {
+  "id": "chichen",
+  "escena": "s4",
+  "ini": 96.5,
+  "estado": "doc",
+  "fin": 98.76666666666667,
+  "clip": 2.767
+ },
+ {
+  "id": "isotopos",
+  "escena": "s4",
+  "ini": 98.76666666666667,
+  "estado": "esq",
+  "fin": 101.53333333333333,
+  "clip": 3.267
+ },
+ {
+  "id": "obsidiana",
+  "escena": "s4",
+  "ini": 101.53333333333333,
+  "estado": "esq",
+  "fin": 104.9,
+  "clip": 3.867
+ },
+ {
+  "id": "intercambio",
+  "escena": "s4",
+  "ini": 104.9,
+  "estado": "esq",
+  "fin": 108.16666666666667,
+  "clip": 3.767
+ },
+ {
+  "id": "equipo",
+  "escena": "s4",
+  "ini": 108.16666666666667,
+  "estado": "pro",
+  "fin": 112.7,
+  "clip": 5.033
+ },
+ {
+  "id": "adn2",
+  "escena": "s4",
+  "ini": 112.7,
+  "estado": "pro",
+  "fin": 115.86666666666666,
+  "clip": 3.667
+ },
+ {
+  "id": "quemada",
+  "escena": "s5",
+  "ini": 115.86666666666666,
+  "estado": "doc",
+  "fin": 120.0,
+  "clip": 4.633
+ },
+ {
+  "id": "areas",
+  "escena": "s5",
+  "ini": 120.0,
+  "estado": "esq",
+  "fin": 136.06666666666666,
+  "clip": 16.567
+ },
+ {
+  "id": "centro",
+  "escena": "s5",
+  "ini": 136.06666666666666,
+  "estado": "doc",
+  "fin": 138.13333333333333,
+  "clip": 2.567
+ },
+ {
+  "id": "occidente",
+  "escena": "s5",
+  "ini": 138.13333333333333,
+  "estado": "doc",
+  "fin": 139.33333333333334,
+  "clip": 1.7
+ },
+ {
+  "id": "norte",
+  "escena": "s5",
+  "ini": 139.33333333333334,
+  "estado": "doc",
+  "fin": 140.63333333333333,
+  "clip": 1.8
+ },
+ {
+  "id": "redes",
+  "escena": "s5",
+  "ini": 140.63333333333333,
+  "estado": "esq",
+  "fin": 144.73333333333332,
+  "clip": 4.6
+ },
+ {
+  "id": "digital",
+  "escena": "s6",
+  "ini": 144.73333333333332,
+  "estado": "esq",
+  "fin": 149.66666666666666,
+  "clip": 5.433
+ },
+ {
+  "id": "teo_aereo",
+  "escena": "s6",
+  "ini": 149.66666666666666,
+  "estado": "hip",
+  "fin": 154.66666666666666,
+  "clip": 5.5
+ },
+ {
+  "id": "tingambato",
+  "escena": "s6",
+  "ini": 154.66666666666666,
+  "estado": "doc",
+  "fin": 158.46666666666667,
+  "clip": 4.3
+ },
+ {
+  "id": "teo_ra",
+  "escena": "s6",
+  "ini": 158.46666666666667,
+  "estado": "pro",
+  "fin": 163.5,
+  "clip": 5.533
+ },
+ {
+  "id": "galeria",
+  "escena": "s6",
+  "ini": 163.5,
+  "estado": "pro",
+  "fin": 166.0,
+  "clip": 3.0
+ },
+ {
+  "id": "juego",
+  "escena": "s6",
+  "ini": 166.0,
+  "estado": "pro",
+  "fin": 167.9,
+  "clip": 2.4
+ },
+ {
+  "id": "estudiantes",
+  "escena": "s6",
+  "ini": 167.9,
+  "estado": "pro",
+  "fin": 170.43333333333334,
+  "clip": 3.033
+ },
+ {
+  "id": "barro",
+  "escena": "s7",
+  "ini": 170.43333333333334,
+  "estado": "doc",
+  "fin": 174.6,
+  "clip": 4.667
+ },
+ {
+  "id": "ekbalam",
+  "escena": "s7",
+  "ini": 174.6,
+  "estado": "doc",
+  "fin": 178.83333333333334,
+  "clip": 4.733
+ },
+ {
+  "id": "ekbalam2",
+  "escena": "s7",
+  "ini": 178.83333333333334,
+  "estado": "doc",
+  "fin": 182.83333333333334,
+  "clip": 4.5
+ },
+ {
+  "id": "comunidad",
+  "escena": "s7",
+  "ini": 182.83333333333334,
+  "estado": "pro",
+  "fin": 188.36666666666667,
+  "clip": 6.033
+ },
+ {
+  "id": "topografa",
+  "escena": "s7",
+  "ini": 188.36666666666667,
+  "estado": "pro",
+  "fin": 191.0,
+  "clip": 3.133
+ },
+ {
+  "id": "taller",
+  "escena": "s7",
+  "ini": 191.0,
+  "estado": "pro",
+  "fin": 193.73333333333332,
+  "clip": 3.233
+ },
+ {
+  "id": "erosion",
+  "escena": "s8",
+  "ini": 193.73333333333332,
+  "estado": "esq",
+  "fin": 199.46666666666667,
+  "clip": 6.233
+ },
+ {
+  "id": "ciudad",
+  "escena": "s8",
+  "ini": 199.46666666666667,
+  "estado": "doc",
+  "fin": 201.76666666666668,
+  "clip": 2.8
+ },
+ {
+  "id": "saqueo",
+  "escena": "s8",
+  "ini": 201.76666666666668,
+  "estado": "esq",
+  "fin": 205.96666666666667,
+  "clip": 4.7
+ },
+ {
+  "id": "sierra1",
+  "escena": "s8",
+  "ini": 205.96666666666667,
+  "estado": "doc",
+  "fin": 211.1,
+  "clip": 5.633
+ },
+ {
+  "id": "sierra2",
+  "escena": "s8",
+  "ini": 211.1,
+  "estado": "doc",
+  "fin": 215.2,
+  "clip": 4.6
+ },
+ {
+  "id": "restauradora",
+  "escena": "s8",
+  "ini": 215.2,
+  "estado": "pro",
+  "fin": 218.1,
+  "clip": 3.4
+ },
+ {
+  "id": "panel",
+  "escena": "s8",
+  "ini": 218.1,
+  "estado": "pro",
+  "fin": 221.33333333333334,
+  "clip": 3.733
+ },
+ {
+  "id": "atardecer",
+  "escena": "s9",
+  "ini": 221.33333333333334,
+  "estado": "pro",
+  "fin": 226.33333333333334,
+  "clip": 5.5
+ },
+ {
+  "id": "antes",
+  "escena": "s9",
+  "ini": 226.33333333333334,
+  "estado": "doc",
+  "fin": 229.23333333333332,
+  "clip": 3.4
+ },
+ {
+  "id": "ahora",
+  "escena": "s9",
+  "ini": 229.23333333333332,
+  "estado": "pro",
+  "fin": 233.03333333333333,
+  "clip": 4.3
+ },
+ {
+  "id": "aerea",
+  "escena": "s9",
+  "ini": 233.03333333333333,
+  "estado": "doc",
+  "fin": 237.33333333333334,
+  "clip": 4.8
+ },
+ {
+  "id": "teo_alta",
+  "escena": "s9",
+  "ini": 237.33333333333334,
+  "estado": "hip",
+  "fin": 241.6,
+  "clip": 4.767
+ },
+ {
+  "id": "cierre",
+  "escena": "cierre",
+  "ini": 241.6,
+  "estado": "hip",
+  "fin": 248.6,
+  "clip": 7.0
+ }
+]

@@ -17,5 +17,5 @@ else:
         d = D / o.name; d.mkdir(parents=True, exist_ok=True); [shutil.copy(f, d) for f in o.glob("*.json") if f.name != "cuadros.json"]; I = json.loads((o / "cuadros.json").read_text())
         if all((d / f"{i:04d}.png").exists() for i in I): continue
         if len(I) == 1: subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(o / "0000.jpg"), str(d / "0000.png")], check=True); continue
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(o / "toma.mp4"), "-vf", "scale=in_color_matrix=bt709:in_range=tv", "-fps_mode", "passthrough", str(d / "q%04d.png")], check=True)
+        subprocess.run(["ffmpeg", "-v", "fatal", "-y", "-i", str(o / "toma.mp4"), "-vf", "scale=in_color_matrix=bt709:in_range=tv,setpts=N/25/TB", "-fps_mode", "passthrough", str(d / "q%04d.png")], check=True)
         Q = sorted(d.glob("q*.png"))[:len(I)]; assert len(Q) == len(I), o.name; [q.rename(d / f"{i:04d}.png") for q, i in zip(Q, I)]; [q.unlink() for q in d.glob("q*.png")]; print(o.name, len(I))

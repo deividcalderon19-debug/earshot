@@ -142,16 +142,16 @@ def pasos():
 
 
 def s5(im, t, M):
-    G.ficha(im, t, 45.75, 52.75, "Reconstrucción digital 3D", "Altar central de La Iguana")
+    G.ficha(im, t, 45.75, 52.72, "Reconstrucción digital 3D", "Altar central de La Iguana")
     if t < 52.7:
         c = camara("ascenso", t); E = E3.escalones(); T = pasos()
         for k in range(17):
             o = visible(t, T[k], T[k] + .85, .09, .45)
             if o > 0: P = circulo(E[k][0] + .18, E[k][1] + E3.HE * E3.BORD, 1441, 20, 380); q, d = pinta(c, P); v = (d > .25) & ~corta_altar(c, P + np.array([0, 0, .16])); G.traza(im, q, AMBAR, 5.5, o, 1, v)
-        for i, j, b, tx in ((0, 13, 49.0, "escalones"), (13, 17, 51.4, "escalones más")):
+        for i, j, b, tx in ((0, 13, 48.92, "escalones"), (13, 17, 51.4, "escalones más")):
             n = sum(t >= x for x in T[i:j]); o = visible(t, T[i], b, .12, .15); w = 84 + G.ancho(str(j - i), "cg", 190)
             if o > 0 and n: G.escribe(im, str(n), w, 320, "cg", 190, CREMA, o, al="d", sombra=.9); G.escribe(im, tx.replace("escalones", "escalón") if n == 1 else tx, w + 20, 436, "i6", 42, CREMA, o, al="i", sombra=.9)
-        o = visible(t, 49.0, 49.74, .15, .12)
+        o = visible(t, 48.88, 49.76, .15, .12)
         if o > 0: G.escribe(im, "Descanso", 90, 350, "cg", 130, CREMA, o, al="i", sombra=.9); P = circulo(6.8, 7.70, 721, 20, 380); q, d = pinta(c, P); G.traza(im, q, AMBAR, 5.5, o, 1, (d > .25) & ~corta_altar(c, P + np.array([0, 0, .16])))
     G.ficha(im, t, 52.75, 59.1, "Esquema didáctico en 3D", "Corte del cuerpo superior del altar")
     if t > 53.3:

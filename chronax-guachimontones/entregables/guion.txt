@@ -1,5 +1,5 @@
 ¿HABÍA VOLADORES EN GUACHIMONTONES?
-CHRONAX · narración: es-MX-DaliaNeural · duración: 98.5 s
+CHRONAX · narración: es-MX-DaliaNeural (borrador con el lector de Edge, pendiente de Azure Speech) · duración: 98.5 s
 
 1 · Una figura en el aire | 0:00.0–0:07.1
 ¿Había voladores en Guachimontones? Una pista viene de Nayarit y mide apenas veintinueve centímetros.

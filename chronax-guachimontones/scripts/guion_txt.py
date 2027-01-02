@@ -11,6 +11,6 @@ V = {1: "Perfil de la figura de barro, con el punto de apoyo en sombra. Corte a 
      7: "El encuadre de apertura. Comparación en dos planos separados, con el mismo eje vertical. Regreso a la figura, la sombra se retira y aparece el punto de apoyo.",
      8: "Campos de cultivo junto al Círculo 2. Recorrido 3D por el patio a 1.60 m, trazo tenue del posible poste, fotografía actual y cierre con el perfil del primer segundo."}
 h = lambda s: f"{int(s // 60)}:{s % 60:04.1f}"
-L = ["¿HABÍA VOLADORES EN GUACHIMONTONES?", f"CHRONAX · narración: {G['voz']} · duración: {T['duracion']:.1f} s", ""]
+L = ["¿HABÍA VOLADORES EN GUACHIMONTONES?", f"CHRONAX · narración: {G['voz']}{'' if T['motor'] == 'azure' else ' (borrador con el lector de Edge, pendiente de Azure Speech)'} · duración: {T['duracion']:.1f} s", ""]
 for e, t in zip(G["escenas"], T["escenas"]): L += [f"{e['id']} · {e['titulo']} | {h(t['ini'])}–{h(t['fin'])}", " ".join(f[0] for f in e["frases"]), f"Imagen: {V[e['id']]}", ""]
 (R / "entregables" / "guion.txt").write_text("\n".join(L)); print("guion.txt")

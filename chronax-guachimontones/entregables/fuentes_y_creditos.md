@@ -22,13 +22,13 @@ La licencia CC BY-SA obliga a compartir igual las adaptaciones. El reel recorta 
 |---|---|---|---|---|---|
 | `guachimontones018_la_iguana*.jpg` | [Guachimontones018](https://commons.wikimedia.org/wiki/File:Guachimontones018.JPG), AlejandroLinaresGarcia | 2 abr 2015 | CC BY-SA 4.0 | Escena 3, enlace con el modelo | Recorte vertical, color |
 | `circulo2_desde_la_loma*.jpg` | [Los Guachis Circle 2 above](https://commons.wikimedia.org/wiki/File:Los_Guachis_Circle_2_above.jpg), Tlatollotl | 3 jul 2017 | CC BY-SA 4.0 | Escenas 1, 2 y 8, portada | Recorte vertical, acercamiento, color, rótulos |
-| `circulo2_panoramica*.jpg` | [Los Guachis Circle 2 panorama](https://commons.wikimedia.org/wiki/File:Los_Guachis_Circle_2_panorama.jpg), Tlatollotl | 4 jul 2019 | CC BY-SA 4.0 | Escenas 7 y 8 | Recorte, desplazamiento lateral, color; en la escena 8 se dibuja un trazo de «posible poste» |
+| `circulo2_panoramica*.jpg` | [Los Guachis Circle 2 panorama](https://commons.wikimedia.org/wiki/File:Los_Guachis_Circle_2_panorama.jpg), Tlatollotl | 4 jul 2019 | CC BY-SA 4.0 | Escenas 7 y 8 | Recorte, desplazamiento lateral corto, color; en la escena 8 se dibuja un trazo de «posible poste» |
 | `juego_de_pelota1_panoramica*.jpg` | [Los Guachis Ball Court 1 panorama](https://commons.wikimedia.org/wiki/File:Los_Guachis_Ball_Court_1_panorama.jpg), Tlatollotl | 4 jul 2019 | CC BY-SA 4.0 | Escena 4, franja horizontal | Recorte, desplazamiento lateral, color |
 | `yale_1959-55-18.jpg` | [Ceremonial Village Scene with a Flying Figure](https://artgallery.yale.edu/collection/search/type/objects?q=1959.55.18), Yale University Art Gallery | 100 a. C.–250 d. C. | «No Copyright – United States», política de acceso abierto de Yale | Escenas 1, 6, 7 y 8 | Fondo de estudio oscurecido y ampliado, recorte, penumbra bajo la figura en la apertura y el cierre. La pieza no se alteró |
 
 Las fichas completas de Commons están en `fotografias/commons_ficha.json`. Ninguna foto se deformó: solo hay recorte, escala, desplazamiento y color.
 
-@ORIGINALES@
+Wikimedia no entregó los archivos originales durante la producción: respondió con error 429 en todos los intentos del 2 de enero de 2027. Se usaron las versiones reducidas que ofrece Commons, de 3840 px de ancho en tres casos y de 1920 px en «Guachimontones018». Son las mismas fotografías con menos resolución. Para usar los originales basta con guardarlos en `fotografias/` con el nombre de la tabla, sin el sufijo del ancho, y volver a lanzar `python scripts/montaje.py`.
 
 ## Qué dice cada fuente y dónde se usó
 

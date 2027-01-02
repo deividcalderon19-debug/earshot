@@ -24,6 +24,8 @@ for i, a in enumerate(act): y += (float(a) - y) * (.08 if a else .018); k[i] = y
 duck = np.interp(np.arange(n), np.arange(len(k)) * b, k)[:, None]
 mus *= db(-22 - lufs(mus)[0]); efe *= db(-25.5 - lufs(efe)[0])
 mus = mus - duck * .35 * sosfiltfilt(butter(2, (900, 3800), "band", fs=SR, output="sos"), mus, axis=0)      # hueco para las consonantes
+# silencio tras la pregunta de la escena 5: el fondo se retira al acabar la frase y vuelve con la escena 6
+q0 = max(f["fin"] for f in TI["frases"] if f["esc"] == 5); q1 = min(f["ini"] for f in TI["frases"] if f["esc"] == 6); callar = np.interp(np.arange(n) / SR, [q0 - .20, q0 + .22, q1 - .42, q1 + .10], [1, .02, .02, 1])[:, None]; mus *= callar; efe *= callar
 m = v + mus * db(-9.0 * duck) + efe * db(-7.0 * duck)
 for _ in range(3): m *= db(-14.0 - lufs(m)[0]); pk = np.abs(m).max(1); tope = db(-1.6); red = np.minimum(1, tope / np.maximum(pk, 1e-9)); w = 240; mn = np.lib.stride_tricks.sliding_window_view(np.pad(red, (w, w), constant_values=1), 2 * w + 1).min(1); m *= np.convolve(np.pad(mn, (w // 2, w // 2), mode="edge"), np.hanning(w + 3)[1:-1] / np.hanning(w + 3)[1:-1].sum(), "valid")[:n, None]
 sf.write(P / "mezcla.wav", m, SR, subtype="PCM_24"); fon = mus * db(-9.0 * duck) + efe * db(-7.0 * duck); q = act.repeat(b)[:n]

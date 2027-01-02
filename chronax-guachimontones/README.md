@@ -2,7 +2,7 @@
 
 Reel documental vertical de CHRONAX: 1080 × 1920, 30 cuadros por segundo, H.264 y AAC a 48 kHz.
 
-El video incluido es un **borrador**. La voz es es-MX-DaliaNeural, obtenida del lector de Microsoft Edge porque no había clave de Azure. El nombre `guachimontones_chronax.mp4` queda reservado para la versión con Azure Speech.
+El video es un **borrador** y no se guarda en el repositorio, porque está pendiente de revisión privada. `python scripts/montaje.py` lo vuelve a generar. La voz es es-MX-DaliaNeural, obtenida del lector de Microsoft Edge porque no había clave de Azure. El nombre `guachimontones_chronax.mp4` queda reservado para la versión con Azure Speech.
 
 ## Terminar con la voz de Azure
 

@@ -4,6 +4,5 @@ audio/pistas/*
 __pycache__/
 *.blend1
 !tomas3d/**/*.mp4
-!entregables/*.mp4
 !entregables/*.wav
 !audio/voz/*.wav

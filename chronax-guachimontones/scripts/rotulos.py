@@ -59,7 +59,7 @@ def plataforma(im, M, t, k, op, color=AMBAR, relleno=.42, g=3.4):
 
 def titulo_sitio(im, t, a, b):
     o = visible(t, a, b, .3, .3)
-    if o > 0: G.escribe(im, "Círculo 2 · La Iguana", W / 2, 1268, "cg", 84, CREMA, o, sombra=1)
+    if o > 0: G.escribe(im, "Círculo 2 · La Iguana", W / 2, 1244, "cg", 84, CREMA, o, sombra=1)
 
 
 def s3(im, t, M):
@@ -76,11 +76,11 @@ def s3(im, t, M):
         if o > 0:
             plataforma(im, M, t, k, o, relleno=.52); c = np.array(E3.planta(k)).mean(0); c[2] = E3.P_ALTO; q, _ = _pin(M, t, [c]); G.escribe(im, str(k), q[0, 0], q[0, 1] - 30, "i7", 46, (20, 16, 10), o * suave((t - t0) / .12), sombra=0)
     o = visible(t, 24.1, 27.5, .25, .3)
-    if o > 0: n = min(10, 1 + int(max(t - 23.85, 0) / .30)); G.escribe(im, f"{n} plataformas" if n > 1 else "1 plataforma", W / 2, 330, "cg", 84, CREMA, o, sombra=.95)
+    if o > 0: n = min(10, 1 + int(max(t - 23.85, 0) / .30)); G.etiqueta(im, W / 2, 368, f"{n} plataformas" if n > 1 else "1 plataforma", o, 50)
     o = visible(t, 27.45, 32.7, .5, .4)
     if o > 0: realza(im, M, t, circulo(E3.R_TOTAL, .1, 241, 234, 594), o, CREMA, 3.6, suave((t - 27.45) / 1.0))
     o = visible(t, 28.45, 30.35, .35, .25)
-    if o > 0: G.escribe(im, "Guachimontón", W / 2, 1222, "cg", 88, CREMA, o, sombra=1); G.escribe(im, "altar, patio y plataformas", W / 2, 1324, "i5", 34, SUAVE, o, sombra=1)
+    if o > 0: G.escribe(im, "Guachimontón", W / 2, 1226, "cg", 84, CREMA, o, sombra=1); G.escribe(im, "altar, patio y plataformas", W / 2, 1322, "i5", 33, SUAVE, o, sombra=1)
     titulo_sitio(im, t, 30.5, 32.75)
 
 
@@ -106,7 +106,7 @@ def s4(im, t, M):
         u = suave((t - 36.15) / 2.55); az = 232 + 218 * u; P = circulo(E3.R_TOTAL, .1, max(3, int(3 + 180 * u)), 232, az); realza(im, M, t, P, o, AMBAR, 5); q, _ = _pin(M, t, [P[-1]]); G.punto(im, *q[0], 12, AMBAR, o, 24)
     for k, t0 in zip(E3.COMPARTIDAS, (39.20, 39.55, 39.90)): plataforma(im, M, t, k, visible(t, t0, 42.3, .2, .3), relleno=.62, g=4)
     o = visible(t, 40.35, 42.25, .3, .25)
-    if o > 0: G.etiqueta(im, cx, cy - 27 * z, "3 plataformas compartidas", o, 40)
+    if o > 0: G.etiqueta(im, cx, cy - 23.5 * z, "3 plataformas compartidas", o, 40)
     o = visible(t, 41.25, 42.35, .3, .3)
     if o > 0: q = _pin(M, t, [E3.uv(a, b) for a, b in ((-61.5, 47.2), (49.5, 47.2), (49.5, 72.8), (-61.5, 72.8), (-61.5, 47.2))])[0]; G.traza(im, q, CREMA, 3.4, o, suave((t - 41.25) / .6)); G.etiqueta(im, q[:4, 0].mean(), q[2, 1] - 46, "Juego de Pelota 1", o, 42)
     compara_medidas(im, t, M)

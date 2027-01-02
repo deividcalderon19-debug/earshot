@@ -82,7 +82,10 @@ def grada(im, k):
     l = luma(im)
     if k.startswith("mapa"): return np.clip((l + (im - l) * 1.08 - .42) * 1.10 + .43, 0, 1)
     c = np.clip((im[..., 0] - im[..., 2] - .02) * 7, 0, 1) * np.clip((l[..., 0] - .40) * 5, 0, 1); c = cv2.GaussianBlur(c, (0, 0), 3)[..., None]      # cielo: más limpio y profundo
-    im = im * (1 - c) + (l * .86 + (im - l) * 1.9) * np.float32([1.03, .99, .93]) * c; l = luma(im); return np.clip((l + (im - l) * 1.10 - .46) * 1.14 + .47, 0, 1) * np.float32([.965, 1.0, 1.03])
+    im = im * (1 - c) + (l * .86 + (im - l) * 1.9) * np.float32([1.03, .99, .93]) * c; 
+    q = np.clip((im[..., 2] - im[..., 1] * 1.22) * 6, 0, 1)[..., None]; l = luma(im); im = im * (1 - q) + (l + (im - l) * .62) * np.float32([1.06, .97, .97]) * q                       # tierra: de naranja a barro
+    v = np.clip((im[..., 1] - im[..., 0] * 1.25) * 5, 0, 1)[..., None] * (1 - q); im = im * (1 - v) + im * np.float32([1.22, 1.03, .90]) * v                                            # pasto: menos mostaza, más verde
+    l = luma(im); return np.clip((l + (im - l) * 1.10 - .46) * 1.14 + .47, 0, 1) * np.float32([.985, 1.0, 1.015])
 
 
 @lru_cache(1)
@@ -92,7 +95,7 @@ def _planta():
     return cv2.imread(str(f)).astype(np.float32) / 255
 def vista_planta(t):
     """Escala (px por metro) y posición del centro del altar en la vista cenital."""
-    u = suave((t - 32.55) / 2.7); z = mz(1080 / 124.2, 7.28, u) * (1 + .006 * np.sin(max(t - 27, 0) * .35)); return z, mz(540, 562, u), mz(860, 934, u)
+    a = suave((t - 26.75) / 1.5); u = suave((t - 32.55) / 2.7); z = mz(mz(1080 / 124.2, 7.9, a), 7.28, u) * (1 + .006 * np.sin(max(t - 27, 0) * .35)); return z, mz(540, 562, u), mz(mz(860, 772, a), 934, u)
 def p_planta(t):
     z, cx, cy = vista_planta(t); im = _planta(); s0 = 2160 / (E3.ALTO_CENIT * 20.25 / 24.0); e = s0 / z; M = np.float32([[e, 0, 1080 - cx * e], [0, e, 1920 - cy * e]]); o = cv2.warpAffine(cv2.GaussianBlur(im, (0, 0), .5) if e > 1.3 else im, M, (W, H), flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REFLECT)
     o = grada(o, "planta"); f = visible(t, 27.15, 33.4, .7, .9) * .62

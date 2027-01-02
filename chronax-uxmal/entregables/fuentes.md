@@ -4,9 +4,9 @@ Consulta: enero de 2027. Se separa lo que está documentado de lo que es interpr
 
 ## Puntos que conviene revisar antes de publicar
 
-**La cifra de 35 000 litros no tiene respaldo académico localizado.** El texto se conservó como venía en el guion, pero la única fuente encontrada con ese número exacto es una guía de viajes. Otros resúmenes dan capacidades muy distintas: de 1500 a 25 000 litros en Oxkintok, de 20 000 a 45 000 o de 30 000 a 100 000 en textos generales sobre Uxmal. El valor cabe en esos rangos, y la frase dice «algunas» y «hasta», pero falta una referencia citable. Los trabajos que pueden resolverlo son Zapata Peraza (1989), McAnany (1990) y el artículo «Weight of Water» de *Ancient Mesoamerica*; no se pudo leer su texto completo desde el entorno de producción.
+**Los 35 000 litros tienen respaldo para la región Puuc, no para un chultún concreto de Uxmal.** [González de la Mata (2003)](https://www.mesoweb.com/Simposio/pdf/16/Gonzalez.2003.pdf) recoge dos cálculos de otros autores: una capacidad media de 35 730 litros para los chultunes-cisterna de la región de Xculoc, Campeche (Ávila, 2000), y un promedio de 28 125 litros para los de Labná (Brainerd, 1958). La cifra del guion corresponde entonces a un promedio regional, no a un máximo: algunas cisternas del Puuc debieron superarla. La frase «algunas de estas cisternas podían almacenar hasta treinta y cinco mil litros» es compatible con esos datos. No se localizó una medida publicada para Uxmal. Las obras de Ávila y Brainerd no se consultaron directamente.
 
-**La identidad de los mascarones está en discusión.** Kowalski los relaciona con Chaac. Stuart identificó como *witz* (montaña animada) unos mascarones semejantes de Copán y Baudez extendió esa lectura a los del Puuc, según resume [un trabajo publicado en Mesoweb](https://www.mesoweb.com/features/boot/Masks.pdf). El [Metropolitan Museum of Art](https://www.metmuseum.org/perspectives/mountains-eyebrow) la aplica a un fragmento de la fachada del Palacio del Gobernador. Ninguna de estas obras se leyó completa. La narración dice «se han interpretado como rostros de Chaac», fórmula compatible con ese debate. La frase final («tallaron su rostro en lo alto») da por buena la primera lectura.
+**La identidad de los mascarones está en discusión.** Kowalski los relaciona con Chaac. Stuart identificó como *witz* (montaña animada) unos mascarones semejantes del Templo 22 de Copán. Baudez llamó «mascarones cauac» a los de Copán y a los del Puuc. [Erik Boot](https://www.mesoweb.com/features/boot/Masks.pdf) reúne ambas propuestas y lee los del Puuc como *witz*. El [Metropolitan Museum of Art](https://www.metmuseum.org/perspectives/mountains-eyebrow) aplica esa lectura a un fragmento de la fachada del Palacio del Gobernador. De estas obras se consultó la de Boot; las de Stuart, Baudez y Kowalski se citan a través de otras. La narración dice «se han interpretado como rostros de Chaac», fórmula compatible con ese debate. La frase final («tallaron su rostro en lo alto») da por buena la primera lectura.
 
 ## Afirmaciones de la narración
 
@@ -18,14 +18,16 @@ Consulta: enero de 2027. Se separa lo que está documentado de lo que es interpr
 | Cuatro edificios rodean un patio en las Monjas | Stephens (1843), con medidas de cada edificio | Documentado |
 | En la región Puuc escasea el agua superficial y se usaban chultunes y aguadas | [Ancient Mesoamerica, «Weight of Water»](https://www.cambridge.org/core/journals/ancient-mesoamerica/article/weight-of-water-a-new-look-at-prehispanic-puuc-maya-water-reservoirs/02FEF5BDD01D9F1DDCE372B277C57007) (resumen), [Chultun](https://en.wikipedia.org/wiki/Chultun) | Documentado |
 | La aguada que se muestra está al sur de Uxmal | Descripción del autor de la fotografía: «Aguada south of Uxmal, containing water in February near end of the dry season» | Según el fotógrafo |
-| Hasta 35 000 litros | Ver el apartado anterior | Sin confirmar |
+| Hasta 35 000 litros | Ávila (2000) y Brainerd (1958), citados en [González de la Mata (2003)](https://www.mesoweb.com/Simposio/pdf/16/Gonzalez.2003.pdf) | Respaldado para la región Puuc; sin medida publicada localizada para Uxmal |
 
 ## Obras consultadas para los modelos
 
 - Stephens, John L. (1843). *Incidents of Travel in Yucatan*, vol. I. Medidas de la «Casa del Enano» (Pirámide del Adivino) y de las Monjas. Digitalización en Internet Archive.
 - Holmes, William H. (1895). *Archaeological Studies among the Ancient Cities of Mexico*. Medidas del Palacio del Gobernador.
+- González de la Mata, Rocío (2003). «Los chultunes de Chichen Itza», en *XVI Simposio de Investigaciones Arqueológicas en Guatemala, 2002*, pp. 994-1008. Se usó por su resumen de las investigaciones sobre chultunes del Puuc y por las capacidades calculadas.
+- Boot, Erik. «“Ceramic” Support for the Identity of Classic Maya Architectural Long-Lipped (Corner) Masks as the Animated *Witz* “Hill, Mountain”». Mesoweb.
 
-Referencias mencionadas en otras fuentes y no consultadas directamente: Zapata Peraza, Renée L. (1989), sobre los chultunes de la península; McAnany, Patricia A. (1990), «Water Storage in the Puuc Region of the Northern Maya Lowlands»; Kowalski, Jeff K., sobre el Palacio del Gobernador.
+Referencias mencionadas en otras fuentes y no consultadas directamente: Ávila, Rodolfo (2000), «Los chultunes de la región de Xculoc»; Brainerd, George (1958), *The Archaeological Ceramics of Yucatan*; Zapata Peraza, Renée L. (1989), sobre los chultunes de la península; McAnany, Patricia A. (1990), «Water Storage in the Puuc Region of the Northern Maya Lowlands»; Kowalski, Jeff K., sobre el Palacio del Gobernador.
 
 ## Reconstrucciones 3D: qué es dato y qué es hipótesis
 

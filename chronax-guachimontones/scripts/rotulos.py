@@ -1,4 +1,5 @@
 """Rótulos, realces y medidas del reel, en tiempo de referencia. El ámbar solo señala; el resto de los textos va en crema."""
+from functools import lru_cache
 import numpy as np, cv2
 import grafica as G
 from grafica import AMBAR, CREMA, BARRO, W, H, suave, sale, visible
@@ -128,18 +129,30 @@ def compara_medidas(im, t, M):
     v = visible(t, 44.0, 47, .3, .1); xi = x0 + 10.5 * e; G.linea(im, (xi, y2 + 42), (xi + 90 * e, y2 + 42), CREMA, 2.6, v * .9); G.escribe(im, "espacio interior de juego: unos 90 m", xi + 4, y2 + 54, "i5", 30, SUAVE, v, al="i")
 
 
+@lru_cache(1)
+def pasos():
+    """Segundo en que se enciende cada escalón: los 13 primeros, un cuarto de segundo antes de que la cámara los alcance; los 4 últimos, con la voz."""
+    E = E3.escalones(); T = []
+    for k in range(13):
+        for t in np.arange(45.6, 48.7, 1 / 60):
+            c = camara("ascenso", t); az = np.degrees(np.arctan2(c[0][0], c[0][1])); q, d = pinta(c, circulo(E[k][0], E[k][1], 1, az, az))
+            if d[0] < .25 or not q[0, 1] < 1200: break
+        T.append(t - .25)
+    return [45.80, 46.12, 46.42, 46.66] + T[4:] + [49.74, 49.92, 50.10, 50.30]      # los cuatro primeros salen pronto de cuadro: se reparten a mano
+
+
 def s5(im, t, M):
     G.ficha(im, t, 45.75, 52.75, "Reconstrucción digital 3D", "Altar central de La Iguana")
     if t < 52.7:
-        c = camara("ascenso", t); E = E3.escalones()
+        c = camara("ascenso", t); E = E3.escalones(); T = pasos()
         for k in range(17):
-            t0 = 47.50 + k * .105 if k < 13 else 49.95 + (k - 13) * .19; o = visible(t, t0, t0 + .62, .08, .5)
-            if o > 0: P = circulo(E[k][0] + .18, E[k][1] + E3.HE * E3.BORD, 361, 20, 380); q, d = pinta(c, P); v = (d > .25) & ~corta_altar(c, P + np.array([0, 0, .16])); G.traza(im, q, AMBAR, 5, o * .9, 1, v)
-        for a, b, tx, n0, dt, n in ((47.45, 49.0, "escalones", 47.50, .105, 13), (49.9, 51.3, "escalones más", 49.95, .19, 4)):
-            o = visible(t, a, b, .15, .2)
-            if o > 0: k = min(n, 1 + int(max(t - n0, 0) / dt)); G.escribe(im, str(k), 84 + G.ancho(str(n), "cg", 190), 320, "cg", 190, CREMA, o, al="d", sombra=.9); G.escribe(im, tx, 104 + G.ancho(str(n), "cg", 190), 436, "i6", 42, CREMA, o, al="i", sombra=.9)
-        o = visible(t, 49.0, 49.95, .15, .15)
-        if o > 0: G.escribe(im, "Descanso", 90, 350, "cg", 130, CREMA, o, al="i", sombra=.9)
+            o = visible(t, T[k], T[k] + .85, .09, .45)
+            if o > 0: P = circulo(E[k][0] + .18, E[k][1] + E3.HE * E3.BORD, 1441, 20, 380); q, d = pinta(c, P); v = (d > .25) & ~corta_altar(c, P + np.array([0, 0, .16])); G.traza(im, q, AMBAR, 5.5, o, 1, v)
+        for i, j, b, tx in ((0, 13, 49.0, "escalones"), (13, 17, 51.4, "escalones más")):
+            n = sum(t >= x for x in T[i:j]); o = visible(t, T[i], b, .12, .15); w = 84 + G.ancho(str(j - i), "cg", 190)
+            if o > 0 and n: G.escribe(im, str(n), w, 320, "cg", 190, CREMA, o, al="d", sombra=.9); G.escribe(im, tx.replace("escalones", "escalón") if n == 1 else tx, w + 20, 436, "i6", 42, CREMA, o, al="i", sombra=.9)
+        o = visible(t, 49.0, 49.74, .15, .12)
+        if o > 0: G.escribe(im, "Descanso", 90, 350, "cg", 130, CREMA, o, al="i", sombra=.9); P = circulo(6.8, 7.70, 721, 20, 380); q, d = pinta(c, P); G.traza(im, q, AMBAR, 5.5, o, 1, (d > .25) & ~corta_altar(c, P + np.array([0, 0, .16])))
     G.ficha(im, t, 52.75, 59.1, "Esquema didáctico en 3D", "Corte del cuerpo superior del altar")
     if t > 53.3:
         c = camara("corte", t); h, p = pinta(c, [(0, 0, 9.72), (0, 0, 11.7)])[0]; G.llamada(im, *h, "Huella en la cima", -1, t, 53.55, 54.95, 40, -190, 42); o = visible(t, 55.15, 59.05, .25, .3)

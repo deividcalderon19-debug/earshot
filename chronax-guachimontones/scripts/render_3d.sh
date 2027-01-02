@@ -11,5 +11,5 @@ $PY blender/tomas.py --toma corte --cuadros 0:40:2 --escala 75 --muestras 12
 $PY blender/tomas.py --toma corte --cuadros 40:201:4 --escala 75 --muestras 12
 $PY blender/tomas.py --toma ascenso --cuadros 0:216:2 --escala 75 --muestras 8
 $PY blender/tomas.py --toma patio --cuadros 0:120:2 --escala 75 --muestras 8
-$PY blender/tomas.py --toma ascenso --cuadros 1:216:2 --escala 75 --muestras 8
-$PY blender/tomas.py --toma grua --cuadros 1:216:2 --escala 75 --muestras 10
+$PY blender/tomas.py --toma ascenso --cuadros 31:93:2 --escala 75 --muestras 8      # tramo rápido, completo
+$PY blender/tomas.py --toma ascenso --cuadros 127:157:2 --escala 75 --muestras 8

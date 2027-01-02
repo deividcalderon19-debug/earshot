@@ -82,9 +82,9 @@ def grada(im, k):
     l = luma(im)
     if k.startswith("mapa"): return np.clip((l + (im - l) * 1.08 - .42) * 1.10 + .43, 0, 1)
     c = np.clip((im[..., 0] - im[..., 2] - .02) * 7, 0, 1) * np.clip((l[..., 0] - .40) * 5, 0, 1); c = cv2.GaussianBlur(c, (0, 0), 3)[..., None]      # cielo: más limpio y profundo
-    im = im * (1 - c) + (l * .86 + (im - l) * 1.9) * np.float32([1.03, .99, .93]) * c
-    n = cv2.resize(cv2.GaussianBlur(cv2.resize(c, (W // 8, H // 8), interpolation=cv2.INTER_AREA), (0, 0), 9), (W, H)); n = (np.clip(n * 2.4 - .35, 0, 1) * (1 - c[..., 0]) * np.clip((luma(im)[..., 0] - .34) * 5, 0, 1))[..., None]      # nubes: neutras y claras
-    l = luma(im); im = im * (1 - n) + np.clip(l * 1.16 + .03 + (im - l) * .2, 0, 1) * n
+    im = im * (1 - c) + (l * .90 + (im - l) * 1.45) * np.float32([1.02, .99, .95]) * c
+    n = cv2.resize(cv2.GaussianBlur(cv2.resize(c, (W // 8, H // 8), interpolation=cv2.INTER_AREA), (0, 0), 9), (W, H)); n = (np.clip(n * 3 - .9, 0, 1) * (1 - c[..., 0]) * np.clip((luma(im)[..., 0] - .26) * 6, 0, 1))[..., None]      # nubes: neutras y claras
+    l = luma(im); im = im * (1 - n) + np.clip(l * 1.08 + .03 + (im - l) * .3, 0, 1) * n
     q = np.clip((im[..., 2] - im[..., 1] * 1.22) * 6, 0, 1)[..., None]; l = luma(im); im = im * (1 - q) + (l + (im - l) * .62) * np.float32([1.06, .97, .97]) * q                       # tierra: de naranja a barro
     v = np.clip((im[..., 1] - im[..., 0] * 1.25) * 5, 0, 1)[..., None] * (1 - q); im = im * (1 - v) + im * np.float32([1.22, 1.03, .90]) * v                                            # pasto: menos mostaza, más verde
     l = luma(im); return np.clip((l + (im - l) * 1.10 - .46) * 1.14 + .47, 0, 1) * np.float32([.985, 1.0, 1.015])

@@ -1,0 +1,9 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="es-MX">
+  <voice name="es-MX-DaliaNeural">
+    También se ha propuesto una ceremonia ligada a la cosecha del maíz.
+    <break time="450ms"/>
+    Ahora imagínate en el patio de La Iguana.
+    <break time="450ms"/>
+    ¿Qué crees que ocurría allá arriba?
+  </voice>
+</speak>

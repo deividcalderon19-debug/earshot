@@ -1,0 +1,7 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="es-MX">
+  <voice name="es-MX-DaliaNeural">
+    Estamos en Teuchitlán, Jalisco, cerca del volcán de Tequila.
+    <break time="300ms"/>
+    Hace unos dos mil años, las comunidades de estos valles construyeron aquí grandes plazas circulares.
+  </voice>
+</speak>

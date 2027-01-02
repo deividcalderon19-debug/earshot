@@ -1,0 +1,5 @@
+.venv/
+render/
+audio/pistas/*
+__pycache__/
+*.blend1

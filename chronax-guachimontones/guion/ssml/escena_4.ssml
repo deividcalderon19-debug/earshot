@@ -1,0 +1,9 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="es-MX">
+  <voice name="es-MX-DaliaNeural">
+    La Iguana mide ciento quince metros de lado a lado.
+    <break time="350ms"/>
+    Sigue con la mirada el borde del círculo.
+    <break time="500ms"/>
+    Tres de sus plataformas también forman parte del juego de pelota.
+  </voice>
+</speak>

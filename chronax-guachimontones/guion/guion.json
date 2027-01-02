@@ -1,0 +1,90 @@
+{
+ "titulo": "¿Había voladores en Guachimontones?",
+ "voz": "es-MX-DaliaNeural",
+ "escenas": [
+  {
+   "id": 1,
+   "titulo": "Una figura en el aire",
+   "antes": 0.25,
+   "frases": [
+    ["¿Había voladores en Guachimontones?", 350, 0.6],
+    ["Una pista viene de Nayarit y mide apenas veintinueve centímetros.", 0, 0.45]
+   ]
+  },
+  {
+   "id": 2,
+   "titulo": "Al pie del volcán",
+   "antes": 0.2,
+   "frases": [
+    ["Estamos en Teuchitlán, Jalisco, cerca del volcán de Tequila.", 300, 0.55],
+    ["Hace unos dos mil años, las comunidades de estos valles construyeron aquí grandes plazas circulares.", 0, 0.55]
+   ]
+  },
+  {
+   "id": 3,
+   "titulo": "La pirámide y lo que la rodea",
+   "antes": 0.2,
+   "frases": [
+    ["Mira esta pirámide.", 450, 0.65],
+    ["Ahora vamos a alejarnos un poco.", 500, 0.75],
+    ["¿Ves el patio y las diez plataformas rectangulares que lo rodean?", 700, 1.2],
+    ["Todo ese conjunto es un guachimontón.", 250, 0.5],
+    ["A este lo conocen como La Iguana.", 0, 0.65]
+   ]
+  },
+  {
+   "id": 4,
+   "titulo": "Tres plataformas compartidas",
+   "antes": 0.2,
+   "frases": [
+    ["La Iguana mide ciento quince metros de lado a lado.", 350, 0.6],
+    ["Sigue con la mirada el borde del círculo.", 500, 0.75],
+    ["Tres de sus plataformas también forman parte del juego de pelota.", 0, 2.9]
+   ]
+  },
+  {
+   "id": 5,
+   "titulo": "La huella en la cima",
+   "antes": 0.2,
+   "frases": [
+    ["Volvamos al centro.", 350, 0.55],
+    ["Trece escalones, un descanso y cuatro más.", 400, 0.7, "Trece | escalones, un descanso y cuatro más."],
+    ["En la cima, los arqueólogos encontraron una huella que pudo dejar un poste.", 400, 0.6],
+    ["¿Para qué lo habrían colocado ahí?", 0, 1.25]
+   ]
+  },
+  {
+   "id": 6,
+   "titulo": "Una escena de barro",
+   "antes": 0.1,
+   "frases": [
+    ["Aquí entra la pista de Nayarit.", 400, 0.65],
+    ["En esta maqueta de barro, dos casas se miran de frente.", 400, 0.6],
+    ["Entre ellas, un personaje empieza a trepar por un poste.", 350, 0.55],
+    ["Otro ya llegó a la punta.", 0, 0.6]
+   ]
+  },
+  {
+   "id": 7,
+   "titulo": "El detalle que cambia la interpretación",
+   "antes": 0.1,
+   "frases": [
+    ["De perfil, parece que vuela.", 350, 0.55],
+    ["Algunos investigadores han relacionado estas escenas con el ritual de los voladores.", 400, 0.55],
+    ["Pero mira de cerca.", 900, 2.0],
+    ["El personaje se sostiene en la punta.", 350, 0.55],
+    ["Nadie baja con cuerdas.", 0, 0.95]
+   ]
+  },
+  {
+   "id": 8,
+   "titulo": "Desde el patio",
+   "antes": 0.1,
+   "frases": [
+    ["También se ha propuesto una ceremonia ligada a la cosecha del maíz.", 450, 0.65],
+    ["Ahora imagínate en el patio de La Iguana.", 450, 0.7],
+    ["¿Qué crees que ocurría allá arriba?", 0, 2.4]
+   ]
+  }
+ ]
+}

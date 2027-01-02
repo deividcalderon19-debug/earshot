@@ -1,0 +1,7 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="es-MX">
+  <voice name="es-MX-DaliaNeural">
+    ¿Había voladores en Guachimontones?
+    <break time="350ms"/>
+    Una pista viene de Nayarit y mide apenas veintinueve centímetros.
+  </voice>
+</speak>

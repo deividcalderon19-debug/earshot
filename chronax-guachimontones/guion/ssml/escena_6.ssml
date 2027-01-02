@@ -1,0 +1,11 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="es-MX">
+  <voice name="es-MX-DaliaNeural">
+    Aquí entra la pista de Nayarit.
+    <break time="400ms"/>
+    En esta maqueta de barro, dos casas se miran de frente.
+    <break time="400ms"/>
+    Entre ellas, un personaje empieza a trepar por un poste.
+    <break time="350ms"/>
+    Otro ya llegó a la punta.
+  </voice>
+</speak>

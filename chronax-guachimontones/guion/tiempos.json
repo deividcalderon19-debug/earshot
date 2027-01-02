@@ -1,0 +1,2356 @@
+{
+ "motor": "edge",
+ "duracion": 98.53333333333333,
+ "cuadros": 2956,
+ "escenas": [
+  {
+   "id": 1,
+   "titulo": "Una figura en el aire",
+   "ini": 0.0,
+   "fin": 7.055
+  },
+  {
+   "id": 2,
+   "titulo": "Al pie del volcán",
+   "ini": 7.055,
+   "fin": 17.845
+  },
+  {
+   "id": 3,
+   "titulo": "La pirámide y lo que la rodea",
+   "ini": 17.845,
+   "fin": 32.59
+  },
+  {
+   "id": 4,
+   "titulo": "Tres plataformas compartidas",
+   "ini": 32.59,
+   "fin": 45.59
+  },
+  {
+   "id": 5,
+   "titulo": "La huella en la cima",
+   "ini": 45.59,
+   "fin": 58.96
+  },
+  {
+   "id": 6,
+   "titulo": "Una escena de barro",
+   "ini": 58.96,
+   "fin": 71.205
+  },
+  {
+   "id": 7,
+   "titulo": "El detalle que cambia la interpretación",
+   "ini": 71.205,
+   "fin": 86.83
+  },
+  {
+   "id": 8,
+   "titulo": "Desde el patio",
+   "ini": 86.83,
+   "fin": 98.53
+  }
+ ],
+ "frases": [
+  {
+   "esc": 1,
+   "fr": 0,
+   "txt": "¿Había voladores en Guachimontones?",
+   "ini": 0.25,
+   "fin": 2.28
+  },
+  {
+   "esc": 1,
+   "fr": 1,
+   "txt": "Una pista viene de Nayarit y mide apenas veintinueve centímetros.",
+   "ini": 2.88,
+   "fin": 6.605
+  },
+  {
+   "esc": 2,
+   "fr": 0,
+   "txt": "Estamos en Teuchitlán, Jalisco, cerca del volcán de Tequila.",
+   "ini": 7.255,
+   "fin": 11.07
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "txt": "Hace unos dos mil años, las comunidades de estos valles construyeron aquí grandes plazas circulares.",
+   "ini": 11.62,
+   "fin": 17.295
+  },
+  {
+   "esc": 3,
+   "fr": 0,
+   "txt": "Mira esta pirámide.",
+   "ini": 18.045,
+   "fin": 19.39
+  },
+  {
+   "esc": 3,
+   "fr": 1,
+   "txt": "Ahora vamos a alejarnos un poco.",
+   "ini": 20.04,
+   "fin": 22.05
+  },
+  {
+   "esc": 3,
+   "fr": 2,
+   "txt": "¿Ves el patio y las diez plataformas rectangulares que lo rodean?",
+   "ini": 22.8,
+   "fin": 26.24
+  },
+  {
+   "esc": 3,
+   "fr": 3,
+   "txt": "Todo ese conjunto es un guachimontón.",
+   "ini": 27.44,
+   "fin": 29.605
+  },
+  {
+   "esc": 3,
+   "fr": 4,
+   "txt": "A este lo conocen como La Iguana.",
+   "ini": 30.105,
+   "fin": 31.94
+  },
+  {
+   "esc": 4,
+   "fr": 0,
+   "txt": "La Iguana mide ciento quince metros de lado a lado.",
+   "ini": 32.79,
+   "fin": 35.635
+  },
+  {
+   "esc": 4,
+   "fr": 1,
+   "txt": "Sigue con la mirada el borde del círculo.",
+   "ini": 36.235,
+   "fin": 38.505
+  },
+  {
+   "esc": 4,
+   "fr": 2,
+   "txt": "Tres de sus plataformas también forman parte del juego de pelota.",
+   "ini": 39.255,
+   "fin": 42.69
+  },
+  {
+   "esc": 5,
+   "fr": 0,
+   "txt": "Volvamos al centro.",
+   "ini": 45.79,
+   "fin": 47.025
+  },
+  {
+   "esc": 5,
+   "fr": 1,
+   "txt": "Trece escalones, un descanso y cuatro más.",
+   "ini": 47.575,
+   "fin": 50.745
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "txt": "En la cima, los arqueólogos encontraron una huella que pudo dejar un poste.",
+   "ini": 51.445,
+   "fin": 55.505
+  },
+  {
+   "esc": 5,
+   "fr": 3,
+   "txt": "¿Para qué lo habrían colocado ahí?",
+   "ini": 56.105,
+   "fin": 57.71
+  },
+  {
+   "esc": 6,
+   "fr": 0,
+   "txt": "Aquí entra la pista de Nayarit.",
+   "ini": 59.06,
+   "fin": 60.865
+  },
+  {
+   "esc": 6,
+   "fr": 1,
+   "txt": "En esta maqueta de barro, dos casas se miran de frente.",
+   "ini": 61.515,
+   "fin": 64.645
+  },
+  {
+   "esc": 6,
+   "fr": 2,
+   "txt": "Entre ellas, un personaje empieza a trepar por un poste.",
+   "ini": 65.245,
+   "fin": 68.54
+  },
+  {
+   "esc": 6,
+   "fr": 3,
+   "txt": "Otro ya llegó a la punta.",
+   "ini": 69.09,
+   "fin": 70.605
+  },
+  {
+   "esc": 7,
+   "fr": 0,
+   "txt": "De perfil, parece que vuela.",
+   "ini": 71.305,
+   "fin": 73.085
+  },
+  {
+   "esc": 7,
+   "fr": 1,
+   "txt": "Algunos investigadores han relacionado estas escenas con el ritual de los voladores.",
+   "ini": 73.635,
+   "fin": 77.92
+  },
+  {
+   "esc": 7,
+   "fr": 2,
+   "txt": "Pero mira de cerca.",
+   "ini": 78.47,
+   "fin": 79.645
+  },
+  {
+   "esc": 7,
+   "fr": 3,
+   "txt": "El personaje se sostiene en la punta.",
+   "ini": 81.645,
+   "fin": 83.74
+  },
+  {
+   "esc": 7,
+   "fr": 4,
+   "txt": "Nadie baja con cuerdas.",
+   "ini": 84.29,
+   "fin": 85.88
+  },
+  {
+   "esc": 8,
+   "fr": 0,
+   "txt": "También se ha propuesto una ceremonia ligada a la cosecha del maíz.",
+   "ini": 86.93,
+   "fin": 90.565
+  },
+  {
+   "esc": 8,
+   "fr": 1,
+   "txt": "Ahora imagínate en el patio de La Iguana.",
+   "ini": 91.215,
+   "fin": 93.605
+  },
+  {
+   "esc": 8,
+   "fr": 2,
+   "txt": "¿Qué crees que ocurría allá arriba?",
+   "ini": 94.305,
+   "fin": 96.13
+  }
+ ],
+ "palabras": [
+  {
+   "esc": 1,
+   "fr": 0,
+   "p": "¿Había",
+   "ini": 0.19,
+   "fin": 0.515
+  },
+  {
+   "esc": 1,
+   "fr": 0,
+   "p": "voladores",
+   "ini": 0.528,
+   "fin": 1.09
+  },
+  {
+   "esc": 1,
+   "fr": 0,
+   "p": "en",
+   "ini": 1.102,
+   "fin": 1.215
+  },
+  {
+   "esc": 1,
+   "fr": 0,
+   "p": "Guachimontones?",
+   "ini": 1.228,
+   "fin": 2.202
+  },
+  {
+   "esc": 1,
+   "fr": 1,
+   "p": "Una",
+   "ini": 2.845,
+   "fin": 3.045
+  },
+  {
+   "esc": 1,
+   "fr": 1,
+   "p": "pista",
+   "ini": 3.058,
+   "fin": 3.37
+  },
+  {
+   "esc": 1,
+   "fr": 1,
+   "p": "viene",
+   "ini": 3.382,
+   "fin": 3.67
+  },
+  {
+   "esc": 1,
+   "fr": 1,
+   "p": "de",
+   "ini": 3.682,
+   "fin": 3.782
+  },
+  {
+   "esc": 1,
+   "fr": 1,
+   "p": "Nayarit",
+   "ini": 3.795,
+   "fin": 4.308
+  },
+  {
+   "esc": 1,
+   "fr": 1,
+   "p": "y",
+   "ini": 4.32,
+   "fin": 4.382
+  },
+  {
+   "esc": 1,
+   "fr": 1,
+   "p": "mide",
+   "ini": 4.395,
+   "fin": 4.682
+  },
+  {
+   "esc": 1,
+   "fr": 1,
+   "p": "apenas",
+   "ini": 4.695,
+   "fin": 5.12
+  },
+  {
+   "esc": 1,
+   "fr": 1,
+   "p": "veintinueve",
+   "ini": 5.133,
+   "fin": 5.708
+  },
+  {
+   "esc": 1,
+   "fr": 1,
+   "p": "centímetros.",
+   "ini": 5.72,
+   "fin": 6.545
+  },
+  {
+   "esc": 2,
+   "fr": 0,
+   "p": "Estamos",
+   "ini": 7.2,
+   "fin": 7.638
+  },
+  {
+   "esc": 2,
+   "fr": 0,
+   "p": "en",
+   "ini": 7.65,
+   "fin": 7.75
+  },
+  {
+   "esc": 2,
+   "fr": 0,
+   "p": "Teuchitlán,",
+   "ini": 7.762,
+   "fin": 8.362
+  },
+  {
+   "esc": 2,
+   "fr": 0,
+   "p": "Jalisco,",
+   "ini": 8.663,
+   "fin": 9.163
+  },
+  {
+   "esc": 2,
+   "fr": 0,
+   "p": "cerca",
+   "ini": 9.488,
+   "fin": 9.825
+  },
+  {
+   "esc": 2,
+   "fr": 0,
+   "p": "del",
+   "ini": 9.838,
+   "fin": 10.0
+  },
+  {
+   "esc": 2,
+   "fr": 0,
+   "p": "volcán",
+   "ini": 10.013,
+   "fin": 10.4
+  },
+  {
+   "esc": 2,
+   "fr": 0,
+   "p": "de",
+   "ini": 10.413,
+   "fin": 10.5
+  },
+  {
+   "esc": 2,
+   "fr": 0,
+   "p": "Tequila.",
+   "ini": 10.513,
+   "fin": 11.0
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "Hace",
+   "ini": 11.56,
+   "fin": 11.81
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "unos",
+   "ini": 11.823,
+   "fin": 12.06
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "dos",
+   "ini": 12.073,
+   "fin": 12.235
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "mil",
+   "ini": 12.248,
+   "fin": 12.423
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "años,",
+   "ini": 12.435,
+   "fin": 12.81
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "las",
+   "ini": 13.135,
+   "fin": 13.248
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "comunidades",
+   "ini": 13.26,
+   "fin": 13.91
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "de",
+   "ini": 13.923,
+   "fin": 14.06
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "estos",
+   "ini": 14.073,
+   "fin": 14.36
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "valles",
+   "ini": 14.372,
+   "fin": 14.71
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "construyeron",
+   "ini": 14.723,
+   "fin": 15.372
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "aquí",
+   "ini": 15.385,
+   "fin": 15.66
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "grandes",
+   "ini": 15.673,
+   "fin": 16.123
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "plazas",
+   "ini": 16.135,
+   "fin": 16.473
+  },
+  {
+   "esc": 2,
+   "fr": 1,
+   "p": "circulares.",
+   "ini": 16.485,
+   "fin": 17.248
+  },
+  {
+   "esc": 3,
+   "fr": 0,
+   "p": "Mira",
+   "ini": 18.025,
+   "fin": 18.438
+  },
+  {
+   "esc": 3,
+   "fr": 0,
+   "p": "esta",
+   "ini": 18.45,
+   "fin": 18.712
+  },
+  {
+   "esc": 3,
+   "fr": 0,
+   "p": "pirámide.",
+   "ini": 18.725,
+   "fin": 19.35
+  },
+  {
+   "esc": 3,
+   "fr": 1,
+   "p": "Ahora",
+   "ini": 19.98,
+   "fin": 20.355
+  },
+  {
+   "esc": 3,
+   "fr": 1,
+   "p": "vamos",
+   "ini": 20.368,
+   "fin": 20.705
+  },
+  {
+   "esc": 3,
+   "fr": 1,
+   "p": "a",
+   "ini": 20.718,
+   "fin": 20.83
+  },
+  {
+   "esc": 3,
+   "fr": 1,
+   "p": "alejarnos",
+   "ini": 20.843,
+   "fin": 21.443
+  },
+  {
+   "esc": 3,
+   "fr": 1,
+   "p": "un",
+   "ini": 21.455,
+   "fin": 21.58
+  },
+  {
+   "esc": 3,
+   "fr": 1,
+   "p": "poco.",
+   "ini": 21.593,
+   "fin": 21.98
+  },
+  {
+   "esc": 3,
+   "fr": 2,
+   "p": "¿Ves",
+   "ini": 22.75,
+   "fin": 22.962
+  },
+  {
+   "esc": 3,
+   "fr": 2,
+   "p": "el",
+   "ini": 22.975,
+   "fin": 23.1
+  },
+  {
+   "esc": 3,
+   "fr": 2,
+   "p": "patio",
+   "ini": 23.112,
+   "fin": 23.475
+  },
+  {
+   "esc": 3,
+   "fr": 2,
+   "p": "y",
+   "ini": 23.487,
+   "fin": 23.538
+  },
+  {
+   "esc": 3,
+   "fr": 2,
+   "p": "las",
+   "ini": 23.55,
+   "fin": 23.762
+  },
+  {
+   "esc": 3,
+   "fr": 2,
+   "p": "diez",
+   "ini": 23.775,
+   "fin": 24.012
+  },
+  {
+   "esc": 3,
+   "fr": 2,
+   "p": "plataformas",
+   "ini": 24.025,
+   "fin": 24.65
+  },
+  {
+   "esc": 3,
+   "fr": 2,
+   "p": "rectangulares",
+   "ini": 24.662,
+   "fin": 25.425
+  },
+  {
+   "esc": 3,
+   "fr": 2,
+   "p": "que",
+   "ini": 25.438,
+   "fin": 25.538
+  },
+  {
+   "esc": 3,
+   "fr": 2,
+   "p": "lo",
+   "ini": 25.55,
+   "fin": 25.662
+  },
+  {
+   "esc": 3,
+   "fr": 2,
+   "p": "rodean?",
+   "ini": 25.675,
+   "fin": 26.2
+  },
+  {
+   "esc": 3,
+   "fr": 3,
+   "p": "Todo",
+   "ini": 27.38,
+   "fin": 27.63
+  },
+  {
+   "esc": 3,
+   "fr": 3,
+   "p": "ese",
+   "ini": 27.642,
+   "fin": 27.855
+  },
+  {
+   "esc": 3,
+   "fr": 3,
+   "p": "conjunto",
+   "ini": 27.867,
+   "fin": 28.455
+  },
+  {
+   "esc": 3,
+   "fr": 3,
+   "p": "es",
+   "ini": 28.467,
+   "fin": 28.642
+  },
+  {
+   "esc": 3,
+   "fr": 3,
+   "p": "un",
+   "ini": 28.655,
+   "fin": 28.755
+  },
+  {
+   "esc": 3,
+   "fr": 3,
+   "p": "guachimontón.",
+   "ini": 28.768,
+   "fin": 29.542
+  },
+  {
+   "esc": 3,
+   "fr": 4,
+   "p": "A",
+   "ini": 30.05,
+   "fin": 30.212
+  },
+  {
+   "esc": 3,
+   "fr": 4,
+   "p": "este",
+   "ini": 30.225,
+   "fin": 30.487
+  },
+  {
+   "esc": 3,
+   "fr": 4,
+   "p": "lo",
+   "ini": 30.5,
+   "fin": 30.6
+  },
+  {
+   "esc": 3,
+   "fr": 4,
+   "p": "conocen",
+   "ini": 30.612,
+   "fin": 31.075
+  },
+  {
+   "esc": 3,
+   "fr": 4,
+   "p": "como",
+   "ini": 31.087,
+   "fin": 31.3
+  },
+  {
+   "esc": 3,
+   "fr": 4,
+   "p": "La",
+   "ini": 31.312,
+   "fin": 31.425
+  },
+  {
+   "esc": 3,
+   "fr": 4,
+   "p": "Iguana.",
+   "ini": 31.438,
+   "fin": 31.9
+  },
+  {
+   "esc": 4,
+   "fr": 0,
+   "p": "La",
+   "ini": 32.74,
+   "fin": 32.878
+  },
+  {
+   "esc": 4,
+   "fr": 0,
+   "p": "Iguana",
+   "ini": 32.89,
+   "fin": 33.265
+  },
+  {
+   "esc": 4,
+   "fr": 0,
+   "p": "mide",
+   "ini": 33.278,
+   "fin": 33.552
+  },
+  {
+   "esc": 4,
+   "fr": 0,
+   "p": "ciento",
+   "ini": 33.565,
+   "fin": 33.952
+  },
+  {
+   "esc": 4,
+   "fr": 0,
+   "p": "quince",
+   "ini": 33.965,
+   "fin": 34.302
+  },
+  {
+   "esc": 4,
+   "fr": 0,
+   "p": "metros",
+   "ini": 34.315,
+   "fin": 34.715
+  },
+  {
+   "esc": 4,
+   "fr": 0,
+   "p": "de",
+   "ini": 34.728,
+   "fin": 34.815
+  },
+  {
+   "esc": 4,
+   "fr": 0,
+   "p": "lado",
+   "ini": 34.828,
+   "fin": 35.152
+  },
+  {
+   "esc": 4,
+   "fr": 0,
+   "p": "a",
+   "ini": 35.165,
+   "fin": 35.215
+  },
+  {
+   "esc": 4,
+   "fr": 0,
+   "p": "lado.",
+   "ini": 35.228,
+   "fin": 35.578
+  },
+  {
+   "esc": 4,
+   "fr": 1,
+   "p": "Sigue",
+   "ini": 36.18,
+   "fin": 36.518
+  },
+  {
+   "esc": 4,
+   "fr": 1,
+   "p": "con",
+   "ini": 36.53,
+   "fin": 36.68
+  },
+  {
+   "esc": 4,
+   "fr": 1,
+   "p": "la",
+   "ini": 36.692,
+   "fin": 36.768
+  },
+  {
+   "esc": 4,
+   "fr": 1,
+   "p": "mirada",
+   "ini": 36.78,
+   "fin": 37.218
+  },
+  {
+   "esc": 4,
+   "fr": 1,
+   "p": "el",
+   "ini": 37.23,
+   "fin": 37.355
+  },
+  {
+   "esc": 4,
+   "fr": 1,
+   "p": "borde",
+   "ini": 37.368,
+   "fin": 37.692
+  },
+  {
+   "esc": 4,
+   "fr": 1,
+   "p": "del",
+   "ini": 37.705,
+   "fin": 37.892
+  },
+  {
+   "esc": 4,
+   "fr": 1,
+   "p": "círculo.",
+   "ini": 37.905,
+   "fin": 38.455
+  },
+  {
+   "esc": 4,
+   "fr": 2,
+   "p": "Tres",
+   "ini": 39.2,
+   "fin": 39.388
+  },
+  {
+   "esc": 4,
+   "fr": 2,
+   "p": "de",
+   "ini": 39.4,
+   "fin": 39.462
+  },
+  {
+   "esc": 4,
+   "fr": 2,
+   "p": "sus",
+   "ini": 39.475,
+   "fin": 39.662
+  },
+  {
+   "esc": 4,
+   "fr": 2,
+   "p": "plataformas",
+   "ini": 39.675,
+   "fin": 40.362
+  },
+  {
+   "esc": 4,
+   "fr": 2,
+   "p": "también",
+   "ini": 40.375,
+   "fin": 40.738
+  },
+  {
+   "esc": 4,
+   "fr": 2,
+   "p": "forman",
+   "ini": 40.75,
+   "fin": 41.112
+  },
+  {
+   "esc": 4,
+   "fr": 2,
+   "p": "parte",
+   "ini": 41.125,
+   "fin": 41.462
+  },
+  {
+   "esc": 4,
+   "fr": 2,
+   "p": "del",
+   "ini": 41.475,
+   "fin": 41.65
+  },
+  {
+   "esc": 4,
+   "fr": 2,
+   "p": "juego",
+   "ini": 41.662,
+   "fin": 42.0
+  },
+  {
+   "esc": 4,
+   "fr": 2,
+   "p": "de",
+   "ini": 42.012,
+   "fin": 42.125
+  },
+  {
+   "esc": 4,
+   "fr": 2,
+   "p": "pelota.",
+   "ini": 42.137,
+   "fin": 42.625
+  },
+  {
+   "esc": 5,
+   "fr": 0,
+   "p": "Volvamos",
+   "ini": 45.76,
+   "fin": 46.385
+  },
+  {
+   "esc": 5,
+   "fr": 0,
+   "p": "al",
+   "ini": 46.398,
+   "fin": 46.522
+  },
+  {
+   "esc": 5,
+   "fr": 0,
+   "p": "centro.",
+   "ini": 46.535,
+   "fin": 46.985
+  },
+  {
+   "esc": 5,
+   "fr": 1,
+   "p": "Trece",
+   "ini": 47.52,
+   "fin": 47.87
+  },
+  {
+   "esc": 5,
+   "fr": 1,
+   "p": "escalones,",
+   "ini": 48.033,
+   "fin": 48.733
+  },
+  {
+   "esc": 5,
+   "fr": 1,
+   "p": "un",
+   "ini": 49.045,
+   "fin": 49.132
+  },
+  {
+   "esc": 5,
+   "fr": 1,
+   "p": "descanso",
+   "ini": 49.145,
+   "fin": 49.77
+  },
+  {
+   "esc": 5,
+   "fr": 1,
+   "p": "y",
+   "ini": 49.783,
+   "fin": 49.92
+  },
+  {
+   "esc": 5,
+   "fr": 1,
+   "p": "cuatro",
+   "ini": 49.933,
+   "fin": 50.27
+  },
+  {
+   "esc": 5,
+   "fr": 1,
+   "p": "más.",
+   "ini": 50.283,
+   "fin": 50.695
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "p": "En",
+   "ini": 51.39,
+   "fin": 51.515
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "p": "la",
+   "ini": 51.528,
+   "fin": 51.603
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "p": "cima,",
+   "ini": 51.615,
+   "fin": 51.928
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "p": "los",
+   "ini": 52.278,
+   "fin": 52.402
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "p": "arqueólogos",
+   "ini": 52.415,
+   "fin": 52.978
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "p": "encontraron",
+   "ini": 52.99,
+   "fin": 53.553
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "p": "una",
+   "ini": 53.565,
+   "fin": 53.753
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "p": "huella",
+   "ini": 53.765,
+   "fin": 54.115
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "p": "que",
+   "ini": 54.128,
+   "fin": 54.265
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "p": "pudo",
+   "ini": 54.278,
+   "fin": 54.578
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "p": "dejar",
+   "ini": 54.59,
+   "fin": 54.902
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "p": "un",
+   "ini": 54.915,
+   "fin": 55.028
+  },
+  {
+   "esc": 5,
+   "fr": 2,
+   "p": "poste.",
+   "ini": 55.04,
+   "fin": 55.465
+  },
+  {
+   "esc": 5,
+   "fr": 3,
+   "p": "¿Para",
+   "ini": 56.045,
+   "fin": 56.233
+  },
+  {
+   "esc": 5,
+   "fr": 3,
+   "p": "qué",
+   "ini": 56.245,
+   "fin": 56.358
+  },
+  {
+   "esc": 5,
+   "fr": 3,
+   "p": "lo",
+   "ini": 56.37,
+   "fin": 56.458
+  },
+  {
+   "esc": 5,
+   "fr": 3,
+   "p": "habrían",
+   "ini": 56.47,
+   "fin": 56.82
+  },
+  {
+   "esc": 5,
+   "fr": 3,
+   "p": "colocado",
+   "ini": 56.833,
+   "fin": 57.345
+  },
+  {
+   "esc": 5,
+   "fr": 3,
+   "p": "ahí?",
+   "ini": 57.358,
+   "fin": 57.67
+  },
+  {
+   "esc": 6,
+   "fr": 0,
+   "p": "Aquí",
+   "ini": 59.005,
+   "fin": 59.343
+  },
+  {
+   "esc": 6,
+   "fr": 0,
+   "p": "entra",
+   "ini": 59.355,
+   "fin": 59.605
+  },
+  {
+   "esc": 6,
+   "fr": 0,
+   "p": "la",
+   "ini": 59.618,
+   "fin": 59.743
+  },
+  {
+   "esc": 6,
+   "fr": 0,
+   "p": "pista",
+   "ini": 59.755,
+   "fin": 60.13
+  },
+  {
+   "esc": 6,
+   "fr": 0,
+   "p": "de",
+   "ini": 60.143,
+   "fin": 60.243
+  },
+  {
+   "esc": 6,
+   "fr": 0,
+   "p": "Nayarit.",
+   "ini": 60.255,
+   "fin": 60.78
+  },
+  {
+   "esc": 6,
+   "fr": 1,
+   "p": "En",
+   "ini": 61.46,
+   "fin": 61.61
+  },
+  {
+   "esc": 6,
+   "fr": 1,
+   "p": "esta",
+   "ini": 61.623,
+   "fin": 61.835
+  },
+  {
+   "esc": 6,
+   "fr": 1,
+   "p": "maqueta",
+   "ini": 61.848,
+   "fin": 62.235
+  },
+  {
+   "esc": 6,
+   "fr": 1,
+   "p": "de",
+   "ini": 62.248,
+   "fin": 62.348
+  },
+  {
+   "esc": 6,
+   "fr": 1,
+   "p": "barro,",
+   "ini": 62.36,
+   "fin": 62.698
+  },
+  {
+   "esc": 6,
+   "fr": 1,
+   "p": "dos",
+   "ini": 63.048,
+   "fin": 63.272
+  },
+  {
+   "esc": 6,
+   "fr": 1,
+   "p": "casas",
+   "ini": 63.285,
+   "fin": 63.623
+  },
+  {
+   "esc": 6,
+   "fr": 1,
+   "p": "se",
+   "ini": 63.635,
+   "fin": 63.735
+  },
+  {
+   "esc": 6,
+   "fr": 1,
+   "p": "miran",
+   "ini": 63.748,
+   "fin": 64.073
+  },
+  {
+   "esc": 6,
+   "fr": 1,
+   "p": "de",
+   "ini": 64.085,
+   "fin": 64.148
+  },
+  {
+   "esc": 6,
+   "fr": 1,
+   "p": "frente.",
+   "ini": 64.16,
+   "fin": 64.61
+  },
+  {
+   "esc": 6,
+   "fr": 2,
+   "p": "Entre",
+   "ini": 65.19,
+   "fin": 65.578
+  },
+  {
+   "esc": 6,
+   "fr": 2,
+   "p": "ellas,",
+   "ini": 65.59,
+   "fin": 65.915
+  },
+  {
+   "esc": 6,
+   "fr": 2,
+   "p": "un",
+   "ini": 66.215,
+   "fin": 66.29
+  },
+  {
+   "esc": 6,
+   "fr": 2,
+   "p": "personaje",
+   "ini": 66.303,
+   "fin": 66.84
+  },
+  {
+   "esc": 6,
+   "fr": 2,
+   "p": "empieza",
+   "ini": 66.852,
+   "fin": 67.315
+  },
+  {
+   "esc": 6,
+   "fr": 2,
+   "p": "a",
+   "ini": 67.328,
+   "fin": 67.378
+  },
+  {
+   "esc": 6,
+   "fr": 2,
+   "p": "trepar",
+   "ini": 67.39,
+   "fin": 67.778
+  },
+  {
+   "esc": 6,
+   "fr": 2,
+   "p": "por",
+   "ini": 67.79,
+   "fin": 67.928
+  },
+  {
+   "esc": 6,
+   "fr": 2,
+   "p": "un",
+   "ini": 67.94,
+   "fin": 68.065
+  },
+  {
+   "esc": 6,
+   "fr": 2,
+   "p": "poste.",
+   "ini": 68.078,
+   "fin": 68.503
+  },
+  {
+   "esc": 6,
+   "fr": 3,
+   "p": "Otro",
+   "ini": 69.03,
+   "fin": 69.392
+  },
+  {
+   "esc": 6,
+   "fr": 3,
+   "p": "ya",
+   "ini": 69.405,
+   "fin": 69.605
+  },
+  {
+   "esc": 6,
+   "fr": 3,
+   "p": "llegó",
+   "ini": 69.618,
+   "fin": 69.93
+  },
+  {
+   "esc": 6,
+   "fr": 3,
+   "p": "a",
+   "ini": 69.942,
+   "fin": 69.992
+  },
+  {
+   "esc": 6,
+   "fr": 3,
+   "p": "la",
+   "ini": 70.005,
+   "fin": 70.13
+  },
+  {
+   "esc": 6,
+   "fr": 3,
+   "p": "punta.",
+   "ini": 70.142,
+   "fin": 70.542
+  },
+  {
+   "esc": 7,
+   "fr": 0,
+   "p": "De",
+   "ini": 71.25,
+   "fin": 71.4
+  },
+  {
+   "esc": 7,
+   "fr": 0,
+   "p": "perfil,",
+   "ini": 71.412,
+   "fin": 71.862
+  },
+  {
+   "esc": 7,
+   "fr": 0,
+   "p": "parece",
+   "ini": 72.125,
+   "fin": 72.512
+  },
+  {
+   "esc": 7,
+   "fr": 0,
+   "p": "que",
+   "ini": 72.525,
+   "fin": 72.637
+  },
+  {
+   "esc": 7,
+   "fr": 0,
+   "p": "vuela.",
+   "ini": 72.65,
+   "fin": 73.025
+  },
+  {
+   "esc": 7,
+   "fr": 1,
+   "p": "Algunos",
+   "ini": 73.58,
+   "fin": 73.992
+  },
+  {
+   "esc": 7,
+   "fr": 1,
+   "p": "investigadores",
+   "ini": 74.005,
+   "fin": 74.73
+  },
+  {
+   "esc": 7,
+   "fr": 1,
+   "p": "han",
+   "ini": 74.742,
+   "fin": 74.83
+  },
+  {
+   "esc": 7,
+   "fr": 1,
+   "p": "relacionado",
+   "ini": 74.842,
+   "fin": 75.43
+  },
+  {
+   "esc": 7,
+   "fr": 1,
+   "p": "estas",
+   "ini": 75.442,
+   "fin": 75.73
+  },
+  {
+   "esc": 7,
+   "fr": 1,
+   "p": "escenas",
+   "ini": 75.742,
+   "fin": 76.167
+  },
+  {
+   "esc": 7,
+   "fr": 1,
+   "p": "con",
+   "ini": 76.18,
+   "fin": 76.33
+  },
+  {
+   "esc": 7,
+   "fr": 1,
+   "p": "el",
+   "ini": 76.342,
+   "fin": 76.467
+  },
+  {
+   "esc": 7,
+   "fr": 1,
+   "p": "ritual",
+   "ini": 76.48,
+   "fin": 76.855
+  },
+  {
+   "esc": 7,
+   "fr": 1,
+   "p": "de",
+   "ini": 76.867,
+   "fin": 76.942
+  },
+  {
+   "esc": 7,
+   "fr": 1,
+   "p": "los",
+   "ini": 76.955,
+   "fin": 77.117
+  },
+  {
+   "esc": 7,
+   "fr": 1,
+   "p": "voladores.",
+   "ini": 77.13,
+   "fin": 77.867
+  },
+  {
+   "esc": 7,
+   "fr": 2,
+   "p": "Pero",
+   "ini": 78.41,
+   "fin": 78.61
+  },
+  {
+   "esc": 7,
+   "fr": 2,
+   "p": "mira",
+   "ini": 78.622,
+   "fin": 78.947
+  },
+  {
+   "esc": 7,
+   "fr": 2,
+   "p": "de",
+   "ini": 78.96,
+   "fin": 79.085
+  },
+  {
+   "esc": 7,
+   "fr": 2,
+   "p": "cerca.",
+   "ini": 79.097,
+   "fin": 79.585
+  },
+  {
+   "esc": 7,
+   "fr": 3,
+   "p": "El",
+   "ini": 81.59,
+   "fin": 81.727
+  },
+  {
+   "esc": 7,
+   "fr": 3,
+   "p": "personaje",
+   "ini": 81.74,
+   "fin": 82.34
+  },
+  {
+   "esc": 7,
+   "fr": 3,
+   "p": "se",
+   "ini": 82.352,
+   "fin": 82.477
+  },
+  {
+   "esc": 7,
+   "fr": 3,
+   "p": "sostiene",
+   "ini": 82.49,
+   "fin": 83.065
+  },
+  {
+   "esc": 7,
+   "fr": 3,
+   "p": "en",
+   "ini": 83.077,
+   "fin": 83.152
+  },
+  {
+   "esc": 7,
+   "fr": 3,
+   "p": "la",
+   "ini": 83.165,
+   "fin": 83.265
+  },
+  {
+   "esc": 7,
+   "fr": 3,
+   "p": "punta.",
+   "ini": 83.277,
+   "fin": 83.678
+  },
+  {
+   "esc": 7,
+   "fr": 4,
+   "p": "Nadie",
+   "ini": 84.25,
+   "fin": 84.65
+  },
+  {
+   "esc": 7,
+   "fr": 4,
+   "p": "baja",
+   "ini": 84.662,
+   "fin": 84.987
+  },
+  {
+   "esc": 7,
+   "fr": 4,
+   "p": "con",
+   "ini": 85.0,
+   "fin": 85.187
+  },
+  {
+   "esc": 7,
+   "fr": 4,
+   "p": "cuerdas.",
+   "ini": 85.2,
+   "fin": 85.825
+  },
+  {
+   "esc": 8,
+   "fr": 0,
+   "p": "También",
+   "ini": 86.875,
+   "fin": 87.187
+  },
+  {
+   "esc": 8,
+   "fr": 0,
+   "p": "se",
+   "ini": 87.2,
+   "fin": 87.287
+  },
+  {
+   "esc": 8,
+   "fr": 0,
+   "p": "ha",
+   "ini": 87.3,
+   "fin": 87.362
+  },
+  {
+   "esc": 8,
+   "fr": 0,
+   "p": "propuesto",
+   "ini": 87.375,
+   "fin": 87.85
+  },
+  {
+   "esc": 8,
+   "fr": 0,
+   "p": "una",
+   "ini": 87.862,
+   "fin": 88.062
+  },
+  {
+   "esc": 8,
+   "fr": 0,
+   "p": "ceremonia",
+   "ini": 88.075,
+   "fin": 88.612
+  },
+  {
+   "esc": 8,
+   "fr": 0,
+   "p": "ligada",
+   "ini": 88.625,
+   "fin": 89.15
+  },
+  {
+   "esc": 8,
+   "fr": 0,
+   "p": "a",
+   "ini": 89.162,
+   "fin": 89.187
+  },
+  {
+   "esc": 8,
+   "fr": 0,
+   "p": "la",
+   "ini": 89.2,
+   "fin": 89.325
+  },
+  {
+   "esc": 8,
+   "fr": 0,
+   "p": "cosecha",
+   "ini": 89.337,
+   "fin": 89.812
+  },
+  {
+   "esc": 8,
+   "fr": 0,
+   "p": "del",
+   "ini": 89.825,
+   "fin": 89.987
+  },
+  {
+   "esc": 8,
+   "fr": 0,
+   "p": "maíz.",
+   "ini": 90.0,
+   "fin": 90.512
+  },
+  {
+   "esc": 8,
+   "fr": 1,
+   "p": "Ahora",
+   "ini": 91.155,
+   "fin": 91.505
+  },
+  {
+   "esc": 8,
+   "fr": 1,
+   "p": "imagínate",
+   "ini": 91.517,
+   "fin": 92.255
+  },
+  {
+   "esc": 8,
+   "fr": 1,
+   "p": "en",
+   "ini": 92.267,
+   "fin": 92.38
+  },
+  {
+   "esc": 8,
+   "fr": 1,
+   "p": "el",
+   "ini": 92.392,
+   "fin": 92.542
+  },
+  {
+   "esc": 8,
+   "fr": 1,
+   "p": "patio",
+   "ini": 92.555,
+   "fin": 92.867
+  },
+  {
+   "esc": 8,
+   "fr": 1,
+   "p": "de",
+   "ini": 92.88,
+   "fin": 92.968
+  },
+  {
+   "esc": 8,
+   "fr": 1,
+   "p": "La",
+   "ini": 92.98,
+   "fin": 93.08
+  },
+  {
+   "esc": 8,
+   "fr": 1,
+   "p": "Iguana.",
+   "ini": 93.092,
+   "fin": 93.555
+  },
+  {
+   "esc": 8,
+   "fr": 2,
+   "p": "¿Qué",
+   "ini": 94.225,
+   "fin": 94.387
+  },
+  {
+   "esc": 8,
+   "fr": 2,
+   "p": "crees",
+   "ini": 94.4,
+   "fin": 94.675
+  },
+  {
+   "esc": 8,
+   "fr": 2,
+   "p": "que",
+   "ini": 94.688,
+   "fin": 94.762
+  },
+  {
+   "esc": 8,
+   "fr": 2,
+   "p": "ocurría",
+   "ini": 94.775,
+   "fin": 95.288
+  },
+  {
+   "esc": 8,
+   "fr": 2,
+   "p": "allá",
+   "ini": 95.3,
+   "fin": 95.625
+  },
+  {
+   "esc": 8,
+   "fr": 2,
+   "p": "arriba?",
+   "ini": 95.637,
+   "fin": 96.075
+  }
+ ],
+ "subs": [
+  {
+   "ini": 0.19,
+   "fin": 2.652,
+   "lineas": [
+    "¿Había voladores",
+    "en Guachimontones?"
+   ],
+   "pal": [
+    0,
+    4
+   ],
+   "esc": 1
+  },
+  {
+   "ini": 2.845,
+   "fin": 4.31,
+   "lineas": [
+    "Una pista viene",
+    "de Nayarit"
+   ],
+   "pal": [
+    4,
+    9
+   ],
+   "esc": 1
+  },
+  {
+   "ini": 4.32,
+   "fin": 6.995,
+   "lineas": [
+    "y mide apenas",
+    "veintinueve centímetros."
+   ],
+   "pal": [
+    9,
+    14
+   ],
+   "esc": 1
+  },
+  {
+   "ini": 7.2,
+   "fin": 9.448,
+   "lineas": [
+    "Estamos en Teuchitlán, Jalisco,"
+   ],
+   "pal": [
+    14,
+    18
+   ],
+   "esc": 2
+  },
+  {
+   "ini": 9.488,
+   "fin": 11.45,
+   "lineas": [
+    "cerca del volcán",
+    "de Tequila."
+   ],
+   "pal": [
+    18,
+    23
+   ],
+   "esc": 2
+  },
+  {
+   "ini": 11.56,
+   "fin": 13.095,
+   "lineas": [
+    "Hace unos dos mil años,"
+   ],
+   "pal": [
+    23,
+    28
+   ],
+   "esc": 2
+  },
+  {
+   "ini": 13.135,
+   "fin": 14.713,
+   "lineas": [
+    "las comunidades",
+    "de estos valles"
+   ],
+   "pal": [
+    28,
+    33
+   ],
+   "esc": 2
+  },
+  {
+   "ini": 14.723,
+   "fin": 17.698,
+   "lineas": [
+    "construyeron aquí",
+    "grandes plazas circulares."
+   ],
+   "pal": [
+    33,
+    38
+   ],
+   "esc": 2
+  },
+  {
+   "ini": 18.025,
+   "fin": 19.8,
+   "lineas": [
+    "Mira esta pirámide."
+   ],
+   "pal": [
+    38,
+    41
+   ],
+   "esc": 3
+  },
+  {
+   "ini": 19.98,
+   "fin": 22.43,
+   "lineas": [
+    "Ahora vamos a",
+    "alejarnos un poco."
+   ],
+   "pal": [
+    41,
+    47
+   ],
+   "esc": 3
+  },
+  {
+   "ini": 22.75,
+   "fin": 23.477,
+   "lineas": [
+    "¿Ves el patio"
+   ],
+   "pal": [
+    47,
+    50
+   ],
+   "esc": 3
+  },
+  {
+   "ini": 23.487,
+   "fin": 25.428,
+   "lineas": [
+    "y las diez plataformas",
+    "rectangulares"
+   ],
+   "pal": [
+    50,
+    55
+   ],
+   "esc": 3
+  },
+  {
+   "ini": 25.438,
+   "fin": 26.65,
+   "lineas": [
+    "que lo rodean?"
+   ],
+   "pal": [
+    55,
+    58
+   ],
+   "esc": 3
+  },
+  {
+   "ini": 27.38,
+   "fin": 29.992,
+   "lineas": [
+    "Todo ese conjunto",
+    "es un guachimontón."
+   ],
+   "pal": [
+    58,
+    64
+   ],
+   "esc": 3
+  },
+  {
+   "ini": 30.05,
+   "fin": 32.35,
+   "lineas": [
+    "A este lo conocen",
+    "como La Iguana."
+   ],
+   "pal": [
+    64,
+    71
+   ],
+   "esc": 3
+  },
+  {
+   "ini": 32.74,
+   "fin": 34.718,
+   "lineas": [
+    "La Iguana mide",
+    "ciento quince metros"
+   ],
+   "pal": [
+    71,
+    77
+   ],
+   "esc": 4
+  },
+  {
+   "ini": 34.728,
+   "fin": 36.028,
+   "lineas": [
+    "de lado a lado."
+   ],
+   "pal": [
+    77,
+    81
+   ],
+   "esc": 4
+  },
+  {
+   "ini": 36.18,
+   "fin": 38.905,
+   "lineas": [
+    "Sigue con la mirada",
+    "el borde del círculo."
+   ],
+   "pal": [
+    81,
+    89
+   ],
+   "esc": 4
+  },
+  {
+   "ini": 39.2,
+   "fin": 40.365,
+   "lineas": [
+    "Tres de sus plataformas"
+   ],
+   "pal": [
+    89,
+    93
+   ],
+   "esc": 4
+  },
+  {
+   "ini": 40.375,
+   "fin": 43.075,
+   "lineas": [
+    "también forman parte",
+    "del juego de pelota."
+   ],
+   "pal": [
+    93,
+    100
+   ],
+   "esc": 4
+  },
+  {
+   "ini": 45.76,
+   "fin": 47.435,
+   "lineas": [
+    "Volvamos al centro."
+   ],
+   "pal": [
+    100,
+    103
+   ],
+   "esc": 5
+  },
+  {
+   "ini": 47.52,
+   "fin": 49.005,
+   "lineas": [
+    "Trece escalones,"
+   ],
+   "pal": [
+    103,
+    105
+   ],
+   "esc": 5
+  },
+  {
+   "ini": 49.045,
+   "fin": 51.145,
+   "lineas": [
+    "un descanso",
+    "y cuatro más."
+   ],
+   "pal": [
+    105,
+    110
+   ],
+   "esc": 5
+  },
+  {
+   "ini": 51.39,
+   "fin": 52.98,
+   "lineas": [
+    "En la cima,",
+    "los arqueólogos"
+   ],
+   "pal": [
+    110,
+    115
+   ],
+   "esc": 5
+  },
+  {
+   "ini": 52.99,
+   "fin": 54.118,
+   "lineas": [
+    "encontraron una huella"
+   ],
+   "pal": [
+    115,
+    118
+   ],
+   "esc": 5
+  },
+  {
+   "ini": 54.128,
+   "fin": 55.915,
+   "lineas": [
+    "que pudo dejar",
+    "un poste."
+   ],
+   "pal": [
+    118,
+    123
+   ],
+   "esc": 5
+  },
+  {
+   "ini": 56.045,
+   "fin": 58.12,
+   "lineas": [
+    "¿Para qué lo habrían",
+    "colocado ahí?"
+   ],
+   "pal": [
+    123,
+    129
+   ],
+   "esc": 5
+  },
+  {
+   "ini": 59.005,
+   "fin": 61.23,
+   "lineas": [
+    "Aquí entra la pista",
+    "de Nayarit."
+   ],
+   "pal": [
+    129,
+    135
+   ],
+   "esc": 6
+  },
+  {
+   "ini": 61.46,
+   "fin": 63.008,
+   "lineas": [
+    "En esta maqueta",
+    "de barro,"
+   ],
+   "pal": [
+    135,
+    140
+   ],
+   "esc": 6
+  },
+  {
+   "ini": 63.048,
+   "fin": 65.06,
+   "lineas": [
+    "dos casas se miran",
+    "de frente."
+   ],
+   "pal": [
+    140,
+    146
+   ],
+   "esc": 6
+  },
+  {
+   "ini": 65.19,
+   "fin": 66.842,
+   "lineas": [
+    "Entre ellas, un personaje"
+   ],
+   "pal": [
+    146,
+    150
+   ],
+   "esc": 6
+  },
+  {
+   "ini": 66.852,
+   "fin": 68.953,
+   "lineas": [
+    "empieza a trepar",
+    "por un poste."
+   ],
+   "pal": [
+    150,
+    156
+   ],
+   "esc": 6
+  },
+  {
+   "ini": 69.03,
+   "fin": 70.992,
+   "lineas": [
+    "Otro ya llegó",
+    "a la punta."
+   ],
+   "pal": [
+    156,
+    162
+   ],
+   "esc": 6
+  },
+  {
+   "ini": 71.25,
+   "fin": 73.475,
+   "lineas": [
+    "De perfil,",
+    "parece que vuela."
+   ],
+   "pal": [
+    162,
+    167
+   ],
+   "esc": 7
+  },
+  {
+   "ini": 73.58,
+   "fin": 74.732,
+   "lineas": [
+    "Algunos investigadores"
+   ],
+   "pal": [
+    167,
+    169
+   ],
+   "esc": 7
+  },
+  {
+   "ini": 74.742,
+   "fin": 76.17,
+   "lineas": [
+    "han relacionado",
+    "estas escenas"
+   ],
+   "pal": [
+    169,
+    173
+   ],
+   "esc": 7
+  },
+  {
+   "ini": 76.18,
+   "fin": 78.317,
+   "lineas": [
+    "con el ritual",
+    "de los voladores."
+   ],
+   "pal": [
+    173,
+    179
+   ],
+   "esc": 7
+  },
+  {
+   "ini": 78.41,
+   "fin": 80.035,
+   "lineas": [
+    "Pero mira de cerca."
+   ],
+   "pal": [
+    179,
+    183
+   ],
+   "esc": 7
+  },
+  {
+   "ini": 81.59,
+   "fin": 84.128,
+   "lineas": [
+    "El personaje se sostiene",
+    "en la punta."
+   ],
+   "pal": [
+    183,
+    190
+   ],
+   "esc": 7
+  },
+  {
+   "ini": 84.25,
+   "fin": 86.275,
+   "lineas": [
+    "Nadie baja",
+    "con cuerdas."
+   ],
+   "pal": [
+    190,
+    194
+   ],
+   "esc": 7
+  },
+  {
+   "ini": 86.875,
+   "fin": 88.615,
+   "lineas": [
+    "También se ha propuesto",
+    "una ceremonia"
+   ],
+   "pal": [
+    194,
+    200
+   ],
+   "esc": 8
+  },
+  {
+   "ini": 88.625,
+   "fin": 90.962,
+   "lineas": [
+    "ligada a la cosecha",
+    "del maíz."
+   ],
+   "pal": [
+    200,
+    206
+   ],
+   "esc": 8
+  },
+  {
+   "ini": 91.155,
+   "fin": 94.005,
+   "lineas": [
+    "Ahora imagínate",
+    "en el patio de La Iguana."
+   ],
+   "pal": [
+    206,
+    214
+   ],
+   "esc": 8
+  },
+  {
+   "ini": 94.225,
+   "fin": 96.675,
+   "lineas": [
+    "¿Qué crees que ocurría",
+    "allá arriba?"
+   ],
+   "pal": [
+    214,
+    220
+   ],
+   "esc": 8
+  }
+ ]
+}

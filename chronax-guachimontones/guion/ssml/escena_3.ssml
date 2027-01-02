@@ -1,0 +1,13 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="es-MX">
+  <voice name="es-MX-DaliaNeural">
+    Mira esta pirámide.
+    <break time="450ms"/>
+    Ahora vamos a alejarnos un poco.
+    <break time="500ms"/>
+    ¿Ves el patio y las diez plataformas rectangulares que lo rodean?
+    <break time="700ms"/>
+    Todo ese conjunto es un guachimontón.
+    <break time="250ms"/>
+    A este lo conocen como La Iguana.
+  </voice>
+</speak>

@@ -1,0 +1,13 @@
+bpy==5.2.6
+numpy
+scipy
+opencv-python-headless
+Pillow
+soundfile
+shapely
+rasterio
+pyproj
+requests
+certifi
+edge-tts==7.4.3
+azure-cognitiveservices-speech==1.53.2

@@ -1,0 +1,13 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="es-MX">
+  <voice name="es-MX-DaliaNeural">
+    De perfil, parece que vuela.
+    <break time="350ms"/>
+    Algunos investigadores han relacionado estas escenas con el ritual de los voladores.
+    <break time="400ms"/>
+    Pero mira de cerca.
+    <break time="900ms"/>
+    El personaje se sostiene en la punta.
+    <break time="350ms"/>
+    Nadie baja con cuerdas.
+  </voice>
+</speak>

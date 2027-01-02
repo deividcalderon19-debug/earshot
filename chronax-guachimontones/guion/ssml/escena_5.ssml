@@ -1,0 +1,11 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="es-MX">
+  <voice name="es-MX-DaliaNeural">
+    Volvamos al centro.
+    <break time="350ms"/>
+    Trece <break time="100ms"/> escalones, un descanso y cuatro más.
+    <break time="400ms"/>
+    En la cima, los arqueólogos encontraron una huella que pudo dejar un poste.
+    <break time="400ms"/>
+    ¿Para qué lo habrían colocado ahí?
+  </voice>
+</speak>

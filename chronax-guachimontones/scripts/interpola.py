@@ -31,7 +31,7 @@ def cuadro(toma, p, real=False):
     if not I: return np.full((H, W, 3), .12, np.float32)
     p = min(max(p, I[0]), I[-1]); a = max(i for i in I if i <= p); b = min(i for i in I if i >= p)
     if real and b - a == 1: o = _lee(toma, a)
-    elif b == a or b - a > 3: o = _lee(toma, a if p - a <= b - p else b)
+    elif b == a or b - a > 4: o = _lee(toma, a if p - a <= b - p else b)
     elif p - a < .02: o = _lee(toma, a)
     else:
         u = (p - a) / (b - a); A, B = _lee(toma, a), _lee(toma, b); F, G = _flujo(toma, a, b); h, w = A.shape[:2]; x, y = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))

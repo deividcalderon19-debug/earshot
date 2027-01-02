@@ -3,7 +3,6 @@ import numpy as np, cv2
 import grafica as G
 from grafica import AMBAR, CREMA, BARRO, W, H, suave, sale, visible
 from proyeccion import camara, pinta, corta_altar, circulo, puntos
-from plan import TOMAS
 import geometria as E3
 
 SUAVE = (226, 216, 196)
@@ -30,6 +29,7 @@ def s1(im, t, M):
 
 def s2(im, t, M):
     if t < 9.75:
+        G.ficha(im, t, 7.25, 9.55, "Occidente de México", "Relieve real, altura multiplicada por 9")
         c = camara("mapa_a", t); p = {k: pinta(c, v)[0][0] for k, v in puntos("mapa_a").items()}; o = visible(t, 7.1, 9.55, .35, .25)
         G.escribe(im, "JALISCO", *p["Jalisco"], "i6", 46, CREMA, o, 10); G.escribe(im, "NAYARIT", *p["Nayarit"], "i6", 34, SUAVE, o * .9, 7); G.escribe(im, "Océano Pacífico", *p["Pacifico"], "ci", 44, (176, 206, 206), o * .85); G.llamada(im, *p["Teuchitlán"], "Teuchitlán", 1, t, 7.75, 9.6, 30, -230, 40)
     if 9.4 < t < 13.1:

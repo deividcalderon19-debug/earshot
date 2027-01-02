@@ -2,7 +2,7 @@
 import json
 from functools import lru_cache
 import numpy as np
-from plan import R, TOMAS, FPS
+from plan import R, posicion
 import geometria as E3
 
 W, H = 1080, 1920
@@ -16,7 +16,7 @@ def puntos(toma): return json.loads((R / "render" / toma / "puntos.json").read_t
 
 def camara(toma, t):
     """Cámara interpolada en el segundo de referencia t: posición, matriz (filas: derecha, arriba, atrás), focal en px y desplazamiento en px."""
-    M = _cam(toma); p = min(max((t - TOMAS[toma]["ini"]) * FPS, 0), len(M) - 1); a = int(p); b = min(a + 1, len(M) - 1); A, B = M[a], M[b].copy()
+    M = _cam(toma); p = min(posicion(toma, t), len(M) - 1); a = int(p); b = min(a + 1, len(M) - 1); A, B = M[a], M[b].copy()
     if A[3:7] @ B[3:7] < 0: B[3:7] *= -1
     c = A + (B - A) * (p - a); w, x, y, z = c[3:7] / np.linalg.norm(c[3:7]); m = np.array([[1 - 2 * (y * y + z * z), 2 * (x * y + z * w), 2 * (x * z - y * w)], [2 * (x * y - z * w), 1 - 2 * (x * x + z * z), 2 * (y * z + x * w)], [2 * (x * z + y * w), 2 * (y * z - x * w), 1 - 2 * (x * x + y * y)]])
     return c[:3], m, c[7] / 36 * H, c[8] * H, c[9] * H

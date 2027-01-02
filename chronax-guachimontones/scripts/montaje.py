@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import grafica as G
 from grafica import AMBAR, CREMA, BARRO, VERDE, W, H, suave, sale, visible
 from interpola import cuadro
-from plan import TOMAS, FPS, FIN, N, TI, R, a_ref
+from plan import FPS, FIN, N, TI, R, a_ref, posicion
 import geometria as E3
 
 cv2.setNumThreads(1); PAL, SUBS = TI["palabras"], TI["subs"]
@@ -76,7 +76,7 @@ def p_loma(t): c = va(12.7, 18.0, (.520, .33, 1.22), (.497, .44, 1.00), t); retu
 def p_iguana(t):
     cx = 359 / 1920; e = mz(1.045, 1.0, suave((t - 17.8) / 1.5)); return foto("iguana", cx - (e - 1) * .03, .5, e)
 def p_3d(k):
-    def f(t): return grada(cuadro(k, (t - TOMAS[k]["ini"]) * FPS, True).copy(), k)
+    def f(t): return grada(cuadro(k, posicion(k, t), True).copy(), k)
     return f
 def grada(im, k):
     l = luma(im)

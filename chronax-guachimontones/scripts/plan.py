@@ -26,3 +26,9 @@ a_ref = lambda t: float(np.interp(t, _n, _r)); a_reel = lambda t: float(np.inter
 # tomas 3D: inicio en tiempo de referencia, cuadros a 30 por segundo, fundido de entrada
 TOMAS = dict(mapa_a=dict(ini=6.95, n=90, fund=.35), mapa_b=dict(ini=9.35, n=120, fund=.45), grua=dict(ini=19.50, n=216, fund=.42), planta=dict(ini=26.60, n=1, fund=.15, fin=45.70),
              ascenso=dict(ini=45.55, n=216, fund=.40), corte=dict(ini=52.60, n=201, fund=.45), patio=dict(ini=90.70, n=120, fund=.50))
+_igual = len(_n) == len(_r) and np.allclose(_n, _r, atol=1e-3)
+
+
+def posicion(toma, t):
+    """Cuadro de la toma 3D en el segundo t. Con la voz de referencia cae siempre en un cuadro entero; con otra voz admite fracciones."""
+    p = min(max((t - TOMAS[toma]["ini"]) * FPS, 0), TOMAS[toma]["n"] - 1); return float(int(p + 1e-4)) if _igual else p

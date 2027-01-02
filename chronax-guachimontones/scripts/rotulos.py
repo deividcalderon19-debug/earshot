@@ -185,7 +185,7 @@ def s8(im, t, M):
     if o > 0: G.escribe(im, "Otra hipótesis", W / 2, 330, "cg", 92, CREMA, o, sombra=.95); G.escribe(im, "Ceremonia de la cosecha del maíz", W / 2, 438, "ci", 62, CREMA, o * suave((t - 87.8) / .4), sombra=.95)
     G.ficha(im, t, 90.95, 94.45, "Reconstrucción digital 3D", "Vista desde el patio, a 1.60 m del suelo"); o = visible(t, 92.7, 95.9, .7, .7) * .62
     if o > 0:
-        if t < 94.45: c = camara("patio", t); p, q = pinta(c, [(0, 0, 10.0), (0, 0, 14.0)])[0]
+        if t < 94.45: c = camara("patio", t); z0 = next((z for z in np.arange(9.9, 12, .05) if not corta_altar(c, [(0, 0, z)])[0]), 12); p, q = pinta(c, [(0, 0, z0), (0, 0, z0 + 4)])[0]      # solo lo que asoma sobre la cima
         else: p, q = np.array([W / 2 + (M.PANO_CX - M.va(94.1, 96.5, (M.PANO_CX - .016,), (M.PANO_CX,), t)[0]) * M.carga("pano").shape[1] * H / M.carga("pano").shape[0], M.PANO_CY * H]), None; q = p - (0, 330)
         for k in range(14): u = k / 14; G.linea(im, p + (q - p) * u, p + (q - p) * (u + .042), CREMA, 5, o * (1 - u) ** 1.1)
         G.escribe(im, "Posible poste", p[0] + 26, p[1] - 120, "i5", 30, CREMA, o * 1.2, al="i", sombra=.9)

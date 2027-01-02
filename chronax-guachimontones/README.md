@@ -49,7 +49,7 @@ python scripts/musica.py && python scripts/efectos.py && python scripts/mezcla.p
 python scripts/montaje.py
 ```
 
-En cuatro núcleos sin tarjeta gráfica, el 3D tarda unas tres horas.
+En cuatro núcleos sin tarjeta gráfica, el 3D tarda alrededor de dos horas.
 
 Para revisar sin codificar todo:
 

@@ -36,7 +36,7 @@ MOJADAS = {(0, "mascaron_torre"): lambda t: 1.0, (90.0, "mascaron_esquina"): lam
 def plano(p, t):
     """Imagen de un plano con los efectos que le pertenecen (lluvia, realces)."""
     if p[3] == "3d":
-        k = p[4]; im = cuadro(k, p3d(k, t)).copy()
+        k = p[4]; im = cuadro(k, p3d(k, t), TOMAS[k]["vel"] == 1).copy()
         if k in ("chultun_a", "chultun_b", "chultun_c", "chultun_f"): lluvia_chultun(im, k, t)
         if k[:3] in ("mon", "adi"): l = (im @ np.float32([.114, .587, .299]))[..., None]; im = np.clip((l + (im - l) * 1.14 - .5) * 1.10 + .515, 0, 1)
         if k == "gota": im = im ** 1.05 * np.float32([.98, .95, .93])                     # misma luz nublada que el mascarón
@@ -72,12 +72,13 @@ def imagen(t):
     if not act: act = [min(PL, key=lambda p: abs(p[1] - t))]
     act = act[-2:]; b = act[-1]; im = plano(b, t)
     if len(act) == 2 and b[2] and t < b[0] + b[2]:
-        a = act[0]; u = (t - b[0]) / b[2]; ia = plano(a, t); ka = "foto" if a[3] == "foto" else "3d"; kb = b[4] if b[3] == "3d" else FOTOS[b[4]][0]; tr = TRANS.get((ka, kb))
+        # el fundido termina antes que el plano saliente
+        a = act[0]; dur = min(b[2], a[1] - b[0]); u = min(1.0, (t - b[0]) / dur); ia = plano(a, t); ka = "foto" if a[3] == "foto" else "3d"; kb = b[4] if b[3] == "3d" else FOTOS[b[4]][0]; tr = TRANS.get((ka, kb))
         if tr == "barrido":                                                # del presente a la reconstrucción: una línea dorada recorre la imagen
             v = suave(u); x = (v * 1.16 - .08) * W; xx = np.arange(W, dtype=np.float32); m = np.clip((x - xx) / 26 + .5, 0, 1)[None, :, None]; im = ia * (1 - m) + im * m; im += np.exp(-((xx - x) / 7) ** 2)[None, :, None] * np.float32([.42, .72, .88]) * .9 + np.exp(-((xx - x) / 60) ** 2)[None, :, None] * np.float32([.10, .18, .24])
         elif tr == "baja":                                                 # la cámara desciende del friso al subsuelo
             d = int(round(suave(u) * H)); q = np.empty_like(im); q[:H - d] = ia[d:]; q[H - d:] = im[:d]; im = q
-            vel = int(abs(6 * u * (1 - u)) * H / (b[2] * FPS) * .5); im = cv2.blur(im, (1, max(1, vel | 1))) if vel > 2 else im
+            vel = int(abs(6 * u * (1 - u)) * H / (dur * FPS) * .5); im = cv2.blur(im, (1, max(1, vel | 1))) if vel > 2 else im
         else: u = suave(u); im = ia * (1 - u) + im * u
     return im
 
@@ -121,7 +122,7 @@ def rotulos(im, t):
         o = visible(t, 9.55, 11.5); G.revela(im, "REGIÓN PUUC", W / 2, 400, "cg", 92, (t - 9.55) / .8, HUESO, 12, o) if o > 0 else None
         for k, a, b in (("Muna", 9.4, 11.2), ("Ticul", 9.5, 11.0), ("Santa Elena", 9.6, 11.2), ("Kabah", 9.7, 11.2)):
             q = m3d("mapa_b", t, k); o = visible(t, a, b)
-            if q and o > 0 and 30 < q[0] < W - 30: G.punto(im, *q[:2], 5, HUESO, o * .9); r = q[0] > W * .72; G.escribe(im, k, q[0] + (-14 if r else 14), q[1] - 20, "i5", 27, (236, 230, 214), o * .95, al="d" if r else "i", sombra=.95)
+            if q and o > 0 and 30 < q[0] < W - 30 and q[1] < 1390: G.punto(im, *q[:2], 5, HUESO, o * .9); r = q[0] > W * .72; G.escribe(im, k, q[0] + (-14 if r else 14), q[1] - 20, "i5", 27, (236, 230, 214), o * .95, al="d" if r else "i", sombra=.95)
         q = m3d("mapa_b", t, "sierrita"); o = visible(t, 9.9, 11.3)
         if q and o > 0 and q[0] < W - 120: G.escribe(im, "Sierrita de Ticul", min(q[0] + 60, W - 190), q[1] + 6, "ci", 40, (240, 206, 170), o, sombra=1.0)
         q = m3d("mapa_b", t, "Uxmal"); o = visible(t, 9.3, 12.95)
@@ -174,7 +175,7 @@ def rotulos(im, t):
     for tx, su, yf, t0, t1 in (("Muro liso", "abajo", .492, dice("muro", "s6") - .1, 76.80), ("Friso labrado", "arriba", .268, 76.85, 77.85)):
         o = visible(t, t0, t1, .3, .2)
         if o > 0: _, y = xy_foto(f, t, .5, yf); G.escribe(im, tx, W / 2, y - 10, "cg", 78, HUESO, o, 3, sombra=1.0)
-    G.ficha(im, t, TOMAS["monjas_b"]["ini"] + .3, 84.2, "Reconstrucción 3D del friso", "Esquema de grecas, celosías y mascarones del Puuc")
+    G.ficha(im, t, TOMAS["monjas_b"]["ini"] + .3, dice("celosías", "s6") - .1, "Reconstrucción 3D del friso", "Esquema de grecas, celosías y mascarones del Puuc")
     for k, tx, t0, t1 in (("greca", "Greca", dice("grecas", "s6") - .1, 82.0), ("celosia", "Celosía", dice("celosías", "s6") - .1, 82.3), ("columnillas", "Columnillas", dice("celosías", "s6") + .45, 83.7), ("mascaron", "Mascarón", dice("mascarones", "s6") - .05, 84.2)):
         o = visible(t, t0, t1, .25, .25); q = m3d("monjas_b", t, k) if o > 0 else None
         if q and -60 < q[0] < W + 60: x = min(max(q[0], 150), W - 150); dy = 190 if k != "columnillas" else 110; G.linea(im, (q[0], q[1] - 6), (x, q[1] - dy + 62), ORO, 2.4, o, suave((t - t0) / .35)); G.punto(im, q[0], q[1], 7, ORO, o); G.escribe(im, tx, x, q[1] - dy, "cg", 62 if k != "columnillas" else 52, HUESO, o, 2, sombra=1.0)
@@ -213,7 +214,15 @@ def main():
     F = [d / f"{x:05d}.mp4" for x in range(0, N, paso)]
     if not all(f.exists() for f in F): print("faltan tramos; no se une"); return
     (d / "lista.txt").write_text("".join(f"file '{f.name}'\n" for f in F)); E = R / "entregables"; E.mkdir(exist_ok=True)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(d / "lista.txt"), "-i", str(R / "audio" / "pistas" / "mezcla.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-profile:v", "high", "-level", "4.2", "-preset", "slow", "-crf", "18", "-maxrate", "12M", "-bufsize", "20M", "-g", "60", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", "-t", str(FIN), "-metadata", "title=Uxmal. La ciudad que guardaba la lluvia", "-metadata", "artist=CHRONAX", "-metadata:s:a:0", "language=spa", str(E / "uxmal_chronax.mp4")], check=True); print("listo")
+    une(d, E / "uxmal_chronax.mp4")
+
+
+def une(d, sal, tasa="6500k"):
+    """Une los tramos con la mezcla en dos pasadas; con 6,5 Mb/s el archivo queda por debajo de 100 MB."""
+    col = ["-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]; v = ["-c:v", "libx264", "-profile:v", "high", "-level", "4.2", "-preset", "slow", "-b:v", tasa, "-maxrate", "12M", "-bufsize", "20M", "-g", "60", "-passlogfile", str(d / "pasada"), *col]
+    ent = ["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(d / "lista.txt")]
+    subprocess.run([*ent, "-map", "0:v", *v, "-pass", "1", "-an", "-f", "null", os.devnull], check=True)
+    subprocess.run([*ent, "-i", str(R / "audio" / "pistas" / "mezcla.wav"), "-map", "0:v", "-map", "1:a", *v, "-pass", "2", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", "-t", str(FIN), "-metadata", "title=Uxmal. La ciudad que guardaba la lluvia", "-metadata", "artist=CHRONAX", "-metadata:s:a:0", "language=spa", str(sal)], check=True); print("listo")
 
 
 if __name__ == "__main__": main()

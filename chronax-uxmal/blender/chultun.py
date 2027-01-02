@@ -226,11 +226,12 @@ PUNTOS = dict(captacion=(2.5, 0, .1), boca=(0, 0, .24), cuello=(P.CUELLO, 0, -.7
 def toma(que):
     s, Rj, tap, corta, osc, foco = escena(); cam = camara(35); esc, cho, dep = Escorrentia(corta, Rj), Chorro(), Deposito(); tap.hide_render = que != "b"; est = {}
     def marcas(i, t): return {k: proyecta(cam, v) for k, v in PUNTOS.items()} | dict(agua=proyecta(cam, (0, 0, est["z"])), nivel=est["z"], litros=round(est.get("v", 0) * 1000))
+    cf = bpy.data.objects["Cuello frontal"]                 # se oculta al abrirse el corte, para que no parezca un tubo suelto
     if que == "a":                                         # t = segundos desde el inicio de la escena 3
         n = 350
         def cuadro(i, t):
             P_ = trayecto([(0, (2.9, -6.6, 5.0)), (2.6, (1.9, -4.9, 2.9)), (5.0, (.7, -2.5, 1.55)), (6.2, (.25, -3.3, .85)), (8.2, (0, -9.4, -2.75)), (11.7, (0, -9.9, -3.0))], t); Q = trayecto([(0, (-.2, .9, 0)), (2.6, (0, .5, .0)), (5.0, (0, .08, .05)), (6.2, (0, .1, -.35)), (8.2, (0, 0, -2.95)), (11.7, (0, 0, -3.15))], t); mira(cam, P_, Q)
-            Rj.pon(yc=trayecto([(0, -60), (5.3, -6), (6.5, -.003), (20, -.003)], t) if t > 5.3 else -60, estuco=-9, t=t * .8, flujo=t); osc.hide_render = t > 5.9; foco.hide_render = t < 5.9; esc.pon_coronas(t, 0.0 if t > 5.9 else -9); esc.pon(i); k = round((t - 3.4) * 30); z = P.FONDO + .30 + .16 * np.clip((t - 4.4) / 7.3, 0, 1); cho.pon(k if k >= 0 else None, z + .03 if t > 4.4 else None); dep.pon(z if t > 4.4 else -9, t); est["z"] = z
+            cf.hide_render = t > 5.55; Rj.pon(yc=trayecto([(0, -60), (5.3, -6), (6.5, -.003), (20, -.003)], t) if t > 5.3 else -60, estuco=-9, t=t * .8, flujo=t); osc.hide_render = t > 5.9; foco.hide_render = t < 5.9; esc.pon_coronas(t, 0.0 if t > 5.9 else -9); esc.pon(i); k = round((t - 3.4) * 30); z = P.FONDO + .30 + .16 * np.clip((t - 4.4) / 7.3, 0, 1); cho.pon(k if k >= 0 else None, z + .03 if t > 4.4 else None); dep.pon(z if t > 4.4 else -9, t); est["z"] = z
     elif que == "b":
         n = 208; esc.o.hide_render = esc.oc.hide_render = osc.hide_render = True; cho.pon(None); dep.pon(-9, 0)
         def cuadro(i, t):
@@ -244,7 +245,7 @@ def toma(que):
     else:
         n = 110; z = P.nivel(P.LLENO)
         def cuadro(i, t):
-            est.update(z=z, v=P.LLENO); Rj.pon(yc=trayecto([(0, -4), (.8, -.003), (9, -.003)], t), estuco=-9, nivel=z, t=t * .7, flujo=t); osc.hide_render = True; esc.pon_coronas(t, 0 if t > .5 else -9); esc.pon(i + 200); cho.pon(110 + i, z + .03); dep.pon(z, t, .8)
+            cf.hide_render = t > .15; est.update(z=z, v=P.LLENO); Rj.pon(yc=trayecto([(0, -4), (.8, -.003), (9, -.003)], t), estuco=-9, nivel=z, t=t * .7, flujo=t); osc.hide_render = True; esc.pon_coronas(t, 0 if t > .5 else -9); esc.pon(i + 200); cho.pon(110 + i, z + .03); dep.pon(z, t, .8)
             mira(cam, trayecto([(0, (.5, -3.0, 2.3)), (1.0, (.3, -4.2, .8)), (2.6, (0, -9.4, -2.75)), (3.7, (0, -9.7, -2.85))], t), trayecto([(0, (0, .3, .1)), (1.0, (0, .1, -.5)), (2.6, (0, 0, -2.9)), (3.7, (0, 0, -3.0))], t))
     return "chultun_" + que, n, cuadro, marcas
 

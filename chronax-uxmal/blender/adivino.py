@@ -45,7 +45,8 @@ def escalera(B, x_pie, z_pie, x_alto, z_alto, y0, y1, n):
     dx, dz = (x_alto - x_pie) / n, (z_alto - z_pie) / n
     for i in range(n):
         xa, xb = x_pie + i * dx, x_alto + (.02 if dx > 0 else -.02)
-        xa, xb = (xa, x_pie + (i + 2.6) * dx); B.caja(min(xa, xb), max(xa, xb), y0, y1, z_pie + i * dz - .6, z_pie + (i + 1) * dz, .02)
+        xa, xb = (xa, x_pie + (i + 2.6) * dx); e = .006 * (i % 4)      # retranqueo: dos caras en el mismo plano se sombrean entre sí
+        B.caja(min(xa, xb), max(xa, xb), y0 + e, y1 - e, z_pie + i * dz - .6, z_pie + (i + 1) * dz, .02)
     B.prisma([(x_pie, z_pie), (x_alto, z_pie), (x_alto, z_alto - dz)], y0 + .05, y1 - .05)
 
 
@@ -96,10 +97,10 @@ def piramide(cols):
     lofteado("Cuerpo superior", [(19.3, -9.0, 9.2, 16.4), (23.4, -7.2, 7.6, 14.5)], cols["pir"])
     lofteado("Borde superior", [(23.1, -7.6, 8.0, 14.9), (23.75, -7.5, 7.9, 14.8)], cols["pir"])
     B = {k: Bloques() for k in ("sillar", "talla", "esc")}; N_ = Bloques()
-    B["sillar"].caja(-5.6, 5.6, -13.4, 13.4, 23.4, 25.2)
+    B["sillar"].caja(-5.6, 5.6, -13.4, 13.4, 23.4, 25.18)
     escalera(B["esc"], 25.0, 0, 3.6, 25.2, -8.8, 8.8, 90)                      # oriente
     escalera(B["esc"], px(53, 0)[0], 0, px(505, 0)[0], 18.0, -5.2, 5.2, 62)       # poniente
-    B["sillar"].caja(px(505, 0)[0], -5, -5.2, 5.2, 12, 18.0)
+    B["sillar"].caja(px(505, 0)[0], -5, -5.15, 5.15, 12, 17.98)
     for s in (-1, 1):                                                            # escaleras angostas junto al Templo IV
         y0, y1 = sorted((s * 3.8, s * 6.3)); escalera(B["esc"], -13.0, 17.6, -5.6, 25.2, y0, y1, 26)
         for k in range(8):                                                       # mascarones en las alfardas del poniente
@@ -201,12 +202,12 @@ def toma_b(a):
     for o in G["V"]:
         if o.name.startswith("Cuerpo V"): o.location.y = .35
     for j, k in enumerate(G):
-        for o in G[k]: o.location.y += -.24 + .06 * j
+        for o in G[k]: o.location.y += -.24 + .06 * j - (.022 if o.name.endswith("vanos") else 0)
     ini = {"I": -1, "II": .75, "III": 1.35, "IV": 1.95, "V": 2.55}
     def cuadro(i, t):
         for k, obs in G.items():
             u = suave((t - ini[k]) / .55)
-            for o in obs: o.hide_render = u < .02; o.scale.z = max(u, .02)
+            for o in obs: o.hide_render = u < (.82 if o.name.endswith("vanos") else .02); o.scale.z = max(u, .02)
         P = trayecto([(0, (-20, -92, 20)), (3.4, (-7, -96, 22)), (5, (-3, -96, 23))], t); mira(cam, P, trayecto([(0, (-3, 0, 14)), (5, (-.6, 0, 15))], t))
     cen = {"I": px(505, 930), "II": px(1021, 440), "III": px(824, 415), "IV": px(712, 380), "V": px(974, 130)}
     marcas = lambda i, t: {k: proyecta(cam, (v[0], -.1, v[1])) for k, v in cen.items()} | {"base_o": proyecta(cam, (-26, 0, 0)), "base_e": proyecta(cam, (25, 0, 0))}

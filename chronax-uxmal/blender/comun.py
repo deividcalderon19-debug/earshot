@@ -391,13 +391,31 @@ def rinde(toma, n, cuadro, a, marcas=None):
         os.replace(str(f) + ".tmp.png", f); print(f"CUADRO {toma} {i}/{n} {time.time() - t0:.1f}s", flush=True)
 
 
+def _para_glb():
+    """glTF no admite proyección de caja ni relieve por altura: se generan coordenadas UV en metros y se simplifican los materiales."""
+    for m in bpy.data.materials:
+        if not m.use_nodes: continue
+        t = m.node_tree; p = next((n for n in t.nodes if n.type == "BSDF_PRINCIPLED"), None); s = next((n for n in t.nodes if n.type == "OUTPUT_MATERIAL"), None); mar = m.name.split(".")[0]
+        if mar in ("Gota", "Gotas", "Escorrentía", "Corona", "Superficie", "Agua en corte", "Agua del chorro") or p is None:
+            t.nodes.clear(); p = t.nodes.new("ShaderNodeBsdfPrincipled"); s = t.nodes.new("ShaderNodeOutputMaterial"); t.links.new(p.outputs[0], s.inputs[0])
+            p.inputs["Base Color"].default_value = (.24, .56, .58, 1); p.inputs["Alpha"].default_value = .62; p.inputs["Roughness"].default_value = .08; continue
+        for l in list(p.inputs["Normal"].links): t.links.remove(l)
+        t.links.new(p.outputs[0], s.inputs["Surface"])          # sin la bruma ni los recortes del render
+    for me in bpy.data.meshes:
+        if me.uv_layers or not len(me.polygons): continue
+        co = np.empty(len(me.vertices) * 3, np.float32); me.vertices.foreach_get("co", co); co = co.reshape(-1, 3); iv = np.empty(len(me.loops), np.int32); me.loops.foreach_get("vertex_index", iv)
+        n = np.empty(len(me.polygons) * 3, np.float32); me.polygons.foreach_get("normal", n); k = np.empty(len(me.polygons), np.int32); me.polygons.foreach_get("loop_total", k); e = np.repeat(np.abs(n.reshape(-1, 3)).argmax(1), k); q = co[iv]
+        uv = np.where((e == 0)[:, None], q[:, [1, 2]], np.where((e == 1)[:, None], q[:, [0, 2]], q[:, [0, 1]])); me.uv_layers.new(name="UV").data.foreach_set("uv", uv.astype(np.float32).ravel())
+
+
 def guarda(nombre):
     """Escribe el .blend (con texturas en modelos/texturas) y un .glb sin vegetación, para abrirlo en visores y navegadores."""
     d = RAIZ / "modelos"; d.mkdir(exist_ok=True); bpy.context.preferences.filepaths.save_version = 0
     bpy.ops.file.make_paths_absolute()
     bpy.ops.wm.save_as_mainfile(filepath=str(d / f"{nombre}.blend"), compress=True, relative_remap=True)
     bpy.ops.file.make_paths_relative(); bpy.ops.wm.save_mainfile(compress=True)
-    fuera = {o.name for c_ in bpy.data.collections if c_.name.startswith("Selva") for o in c_.all_objects}
+    fuera = {o.name for c_ in bpy.data.collections if c_.name.startswith("Selva") for o in c_.all_objects} | {o.name for o in bpy.data.objects if o.type == "MESH" and any(x and x.name.split(".")[0] in ("h0", "h1", "h2") for x in o.data.materials) or nombre == "chultun" and o.name.startswith(("Terreno", "Cuello frontal"))}
     for o in bpy.context.view_layer.objects: o.select_set(o.type == "MESH" and not o.hide_render and o.name not in fuera and max(o.dimensions) < 260)
-    try: bpy.ops.export_scene.gltf(filepath=str(d / f"{nombre}.glb"), use_selection=True, export_apply=True, export_image_format="JPEG", export_jpeg_quality=70, export_draco_mesh_compression_enable=False, export_animations=False)
+    if not nombre.startswith(("mapa", "relieve")): _para_glb()
+    try: bpy.ops.export_scene.gltf(filepath=str(d / f"{nombre}.glb"), use_selection=True, export_apply=True, export_image_format="JPEG", export_jpeg_quality=70, export_draco_mesh_compression_enable=nombre in ("mapa_mexico", "relieve_puuc"), export_animations=False)
     except Exception as e: print("GLB no exportado:", e)

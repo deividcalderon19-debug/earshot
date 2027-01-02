@@ -25,12 +25,13 @@ def _flujo(toma, a, b):
     return [cv2.resize(d.calc(g[x], g[1 - x], None), (w, h), interpolation=cv2.INTER_LINEAR) * f for x in (0, 1)]
 
 
-def cuadro(toma, p):
-    """Imagen de la toma en la posición p (cuadros a 30 fps, admite fracciones), a 1080 x 1920."""
+def cuadro(toma, p, real=False):
+    """Imagen de la toma en la posición p (cuadros a 30 fps, admite fracciones), a 1080 x 1920. Con real, usa el cuadro calculado cuando no falta ninguno."""
     I = indice(toma)
     if not I: return np.full((H, W, 3), .12, np.float32)
     p = min(max(p, I[0]), I[-1]); a = max(i for i in I if i <= p); b = min(i for i in I if i >= p)
-    if b == a or b - a > 3: o = _lee(toma, a if p - a <= b - p else b)
+    if real and b - a == 1: o = _lee(toma, a)
+    elif b == a or b - a > 3: o = _lee(toma, a if p - a <= b - p else b)
     elif p - a < .02: o = _lee(toma, a)
     else:
         u = (p - a) / (b - a); A, B = _lee(toma, a), _lee(toma, b); F, G = _flujo(toma, a, b); h, w = A.shape[:2]; x, y = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))

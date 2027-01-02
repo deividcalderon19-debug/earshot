@@ -12,7 +12,7 @@ Código y materiales del reel documental de CHRONAX sobre Uxmal: 1080 x 1920, 30
 | `entregables/guion.txt` | Guion por escenas |
 | `entregables/fuentes.md` | Fuentes, licencias y qué es hipótesis en cada modelo |
 | `entregables/creditos_para_publicar.txt` | Texto para TikTok e Instagram |
-| `modelos/` | Escenas de Blender y versiones GLB |
+| `modelos/` | Escenas de Blender (`.blend`, con sus texturas en `modelos/texturas`) y versiones `.glb` para visores web. Los GLB llevan materiales simplificados y no incluyen la vegetación; los dos mapas usan compresión Draco |
 | `fotografias/` | Fotografías de Wikimedia Commons usadas y de referencia |
 
 ## Renderizar de nuevo
@@ -38,7 +38,7 @@ python scripts/profundidad.py          # mapas de profundidad de las fotos
 python scripts/montaje.py              # entregables/uxmal_chronax.mp4
 ```
 
-En una máquina de cuatro núcleos, el 3D tarda entre dos y tres horas y el montaje, unos veinte minutos.
+En una máquina de cuatro núcleos, el 3D tarda unas tres horas y el montaje, unos quince minutos.
 
 Para revisar sin codificar todo el video:
 
@@ -67,7 +67,7 @@ python scripts/mezcla.py && python scripts/montaje.py
 ## Cómo está hecho
 
 - **Agua.** La lámina que corre por la captación se resuelve con ecuaciones de aguas someras; el chorro, con partículas MLS-MPM (Taichi), y su superficie, con splashsurf. El nivel de la cisterna sale del volumen real de la cámara modelada, y las ondas del depósito siguen la relación de dispersión de ondas de gravedad.
-- **Cámara lenta.** Las tomas 3D se calculan a 15 cuadros por segundo y `interpola.py` obtiene los intermedios por flujo óptico. La gota se calcula a 30.
+- **Cámara lenta.** Las tomas 3D se calculan a 15 cuadros por segundo y `interpola.py` obtiene los intermedios por flujo óptico. La gota y los tramos con movimiento rápido se calculan a 30.
 - **Fotografías.** Se mueven en 2,5D con un mapa de profundidad estimado. No se agregan ni se quitan elementos, salvo la lluvia indicada en `fuentes.md`.
 - **Rótulos.** Blender exporta a `render/<toma>/marcas.json` la posición de cada elemento y el montaje ancla ahí las etiquetas.
 - **Sonido.** Música y efectos se sintetizan con NumPy. La mezcla baja el fondo mientras habla Dalia y queda en -14 LUFS.

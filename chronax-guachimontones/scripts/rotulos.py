@@ -142,7 +142,9 @@ def s5(im, t, M):
         if o > 0: G.escribe(im, "Descanso", 90, 350, "cg", 130, CREMA, o, al="i", sombra=.9)
     G.ficha(im, t, 52.75, 59.1, "Esquema didáctico en 3D", "Corte del cuerpo superior del altar")
     if t > 53.3:
-        c = camara("corte", t); h, p = pinta(c, [(0, 0, 9.72), (.15, 0, 11.7)])[0]; G.llamada(im, *h, "Huella en la cima", -1, t, 53.55, 54.95, 40, -190, 42); G.llamada(im, *p, "Hipótesis · Posible poste", -1, t, 55.15, 59.05, 30, -150, 42, sub="Silueta sin medidas comprobadas")
+        c = camara("corte", t); h, p = pinta(c, [(0, 0, 9.72), (0, 0, 11.7)])[0]; G.llamada(im, *h, "Huella en la cima", -1, t, 53.55, 54.95, 40, -190, 42); o = visible(t, 55.15, 59.05, .25, .3)
+        if o > 0:
+            v = suave((t - 55.3) / .3) * o; G.linea(im, (p[0], p[1] - 110), (p[0], 452), AMBAR, 2.6, o, suave((t - 55.15) / .35)); G.punto(im, p[0], p[1] - 110, 7, AMBAR, o, 15); G.pega(im, G._pastilla(570, 124, 18), W / 2 - 285, 330, v * .78); G.escribe(im, "Hipótesis · Posible poste", W / 2, 345, "i6", 42, CREMA, v, sombra=0); G.escribe(im, "Silueta sin medidas comprobadas", W / 2, 403, "i5", 29, SUAVE, v, sombra=0)
 
 
 NAY = ("Nayarit · Yale University Art Gallery · 1959.55.18", "Estilo Ixtlán del Río, 100 a. C.–250 d. C. · Fotografía: Yale")

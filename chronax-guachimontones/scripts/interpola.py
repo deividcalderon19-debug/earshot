@@ -35,7 +35,10 @@ def cuadro(toma, p, real=False):
     elif p - a < .02: o = _lee(toma, a)
     else:
         u = (p - a) / (b - a); A, B = _lee(toma, a), _lee(toma, b); F, G = _flujo(toma, a, b); h, w = A.shape[:2]; x, y = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))
-        ia = cv2.remap(A, x - F[..., 0] * u, y - F[..., 1] * u, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE); ib = cv2.remap(B, x - G[..., 0] * (1 - u), y - G[..., 1] * (1 - u), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE); o = ia * (1 - u) + ib * u
+        P = ((A, x - F[..., 0] * u, y - F[..., 1] * u, 1 - u), (B, x - G[..., 0] * (1 - u), y - G[..., 1] * (1 - u), u)); o = 0; s = 0
+        for im, mx, my, k in P:                                              # donde un cuadro se sale del borde, manda el otro
+            v = np.clip(np.minimum(np.minimum(mx, w - 1 - mx), np.minimum(my, h - 1 - my)) * .25 + 1, 1e-3, 1)[..., None] * k; o = o + cv2.remap(im, mx, my, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE) * v; s = s + v
+        o = o / s
     if o.shape[1] != W: o = cv2.resize(o, (W, H), interpolation=cv2.INTER_LANCZOS4); q = cv2.GaussianBlur(o, (0, 0), 1.4); o = o + (o - q) * .55
     return np.clip(o, 0, 1)
 

@@ -66,7 +66,7 @@ python scripts/mezcla.py && python scripts/montaje.py
 
 ## Cómo está hecho
 
-- **Agua.** La lámina que corre por la captación se resuelve con ecuaciones de aguas someras; el chorro, con partículas MLS-MPM (Taichi), y su superficie, con splashsurf. El nivel de la cisterna sale del volumen real de la cámara modelada.
+- **Agua.** La lámina que corre por la captación se resuelve con ecuaciones de aguas someras; el chorro, con partículas MLS-MPM (Taichi), y su superficie, con splashsurf. El nivel de la cisterna sale del volumen real de la cámara modelada, y las ondas del depósito siguen la relación de dispersión de ondas de gravedad.
 - **Cámara lenta.** Las tomas 3D se calculan a 15 cuadros por segundo y `interpola.py` obtiene los intermedios por flujo óptico. La gota se calcula a 30.
 - **Fotografías.** Se mueven en 2,5D con un mapa de profundidad estimado. No se agregan ni se quitan elementos, salvo la lluvia indicada en `fuentes.md`.
 - **Rótulos.** Blender exporta a `render/<toma>/marcas.json` la posición de cada elemento y el montaje ancla ahí las etiquetas.

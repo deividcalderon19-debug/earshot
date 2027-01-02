@@ -38,6 +38,7 @@ def plano(p, t):
     if p[3] == "3d":
         k = p[4]; im = cuadro(k, p3d(k, t)).copy()
         if k in ("chultun_a", "chultun_b", "chultun_c", "chultun_f"): lluvia_chultun(im, k, t)
+        if k[:3] in ("mon", "adi"): l = (im @ np.float32([.114, .587, .299]))[..., None]; im = np.clip((l + (im - l) * 1.14 - .5) * 1.10 + .515, 0, 1)
         if k == "gota": im = im ** 1.05 * np.float32([.98, .95, .93])                     # misma luz nublada que el mascarón
         return im
     f = FOTOS[p[4]]; im = foto(f[0], *enc(f, t)).copy(); w = MOJADAS.get((f[1], f[0]))
@@ -98,7 +99,8 @@ def credito(k): d = DATOS[k]; return f"Foto: {d['autor'].replace(' from United K
 def titulo_lateral(im, t, t0, t1, arriba, abajo, y=330, tam=84, tr=8):
     o = visible(t, t0, t1, .3, .35)
     if o <= 0: return
-    yy = np.arange(H, dtype=np.float32); im *= (1 - .36 * o * np.exp(-((yy - y - tam * 1.15) / (tam * 1.25)) ** 4))[:, None, None]; u = (t - t0) / 1.1; G.revela(im, arriba, W / 2, y, "cg", tam, u, HUESO, tr, o, .85); v = suave((t - t0 - .45) / .5) * o; G.linea(im, (W / 2 - 60, y + tam * 1.32), (W / 2 + 60, y + tam * 1.32), ORO, 2.4, v, 1); G.escribe(im, abajo, W / 2, y + tam * 1.45, "ci", 54, HUESO, v, sombra=1.0)
+    yy = np.arange(H, dtype=np.float32); k = np.clip((y + tam * 4.6 - yy) / (tam * 3.6), 0, 1) if y < 700 else np.clip((yy - y + tam * 1.9) / (tam * 2.6), 0, 1); im *= (1 - .30 * o * k * k * (3 - 2 * k))[:, None, None]
+    u = (t - t0) / 1.1; G.revela(im, arriba, W / 2, y, "cg", tam, u, HUESO, tr, o, .85); v = suave((t - t0 - .45) / .5) * o; G.linea(im, (W / 2 - 60, y + tam * 1.32), (W / 2 + 60, y + tam * 1.32), ORO, 2.4, v, 1); G.escribe(im, abajo, W / 2, y + tam * 1.45, "ci", 54, HUESO, v, sombra=1.0)
 
 
 def rotulos(im, t):
@@ -134,20 +136,22 @@ def rotulos(im, t):
         if q: G.llamada(im, q[0], q[1], tx, lado, t, t0, t1, **kw)
     for k, t0, t1, ce, al, (x, y), (an, alt) in TARJETAS: tarjeta(im, t, k, t0, t1, ce, al, x, y, an, alt)
     bo = m3d("chultun_a", t, "boca") if a <= t < b else None
-    if bo: G.llamada(im, bo[0] + 250, bo[1] + 215, "Superficie de captación", -1, t, dice("superficie", "s3") - .1, 24.7, dy=150, largo=30)
-    ll("chultun_a", "boca", "Boca", -1, dice("entra", "s3"), 27.0, dy=-150, largo=70)
+    if bo: G.llamada(im, bo[0] + 250, bo[1] - 215, "Superficie de captación", -1, t, dice("superficie", "s3") - .1, 24.7, dy=-225, largo=30)
+    ll("chultun_a", "boca", "Boca", -1, dice("entra", "s3"), 25.8, dy=-150, largo=70)
     ll("chultun_a", "cuello", "Cuello", 1, dice("estrecha", "s3") + .15, 30.3, dy=-60, largo=110)
     ll("chultun_a", "camara", "Cámara subterránea", 1, dice("cisterna", "s3"), 30.3, dy=-110, largo=40)
-    ll("chultun_b", "pared", "Roca caliza", -1, dice("roca", "s3") - .5, 33.4, dy=-150, largo=30)
-    ll("chultun_b", "pared_d", "Estuco", 1, dice("estuco", "s3") - .15, 36.9, dy=-150, largo=60)
+    ll("chultun_b", "pared", "Roca caliza", -1, dice("roca", "s3") - .5, 33.4, dy=-470, largo=0, codo=-60)
+    ll("chultun_b", "pared_d", "Recubrimiento de estuco", -1, dice("estuco", "s3") - .15, 36.9, dy=-130, largo=40)
     if c + .3 <= t < c + 4.6:
         q = m3d("chultun_c", t, "litros"); ag = m3d("chultun_c", t, "agua"); o = visible(t, c + .35, c + 4.2)
         if q is not None and ag: q = min(q, 35000); tx = f"{int(round(q / 100) * 100):,}".replace(",", " ") + " L"; G.escribe(im, tx, W / 2, min(max(ag[1] - 110, 420), 1250), "i7", 54, HUESO, o * (1 - suave((t - 40.0) / .3)), sombra=1.0)
     o = visible(t, dice("hasta", "s3") + .1, 42.55, .25, .35)
-    if o > 0: u = (t - dice("hasta", "s3") - .1) / .8; G.escribe(im, "HASTA", W / 2, 318, "i6", 38, ORO, o * suave(u * 2), 12); G.revela(im, "35 000", W / 2, 352, "cg", 190, u, HUESO, 6, o, .9); G.escribe(im, "LITROS DE AGUA", W / 2, 574, "i6", 44, ORO, o * suave(u * 2 - .6), 9)
+    if o > 0:
+        u = (t - dice("hasta", "s3") - .1) / .8; yy = np.arange(H, dtype=np.float32); im *= (1 - .34 * o * np.exp(-((yy - 1040) / 250) ** 4))[:, None, None]
+        G.escribe(im, "HASTA", W / 2, 870, "i7", 40, HUESO, o * suave(u * 2), 14); G.revela(im, "35 000", W / 2, 905, "i7", 168, u, HUESO, -2, o, .9); G.escribe(im, "LITROS DE AGUA", W / 2, 1122, "i7", 46, HUESO, o * suave(u * 2 - .6), 9)
     # escena 4: aguadas
     o = visible(t, dice("aguadas", "s4") - .1, 48.7, .3, .3)
-    if o > 0: G.revela(im, "Aguadas", W / 2, 1180, "ci", 132, (t - dice("aguadas", "s4") + .1) / .7, HUESO, 1.5, o, .95)
+    if o > 0: G.revela(im, "Aguadas", W / 2, 770, "ci", 140, (t - dice("aguadas", "s4") + .1) / .7, HUESO, 1.5, o, .95)
     # escena 5: Pirámide del Adivino
     titulo_lateral(im, t, dice("siglos", "s5") - .2, 57.6, "SIGLOS VIII–X", "construcción de los grandes edificios", 1150, 88, 10)
     a5, b5 = TOMAS["adivino_a"]["ini"], TOMAS["adivino_b"]["ini"]; G.ficha(im, t, a5 + .3, b5 + .05, "Reconstrucción 3D hipotética", "A partir de planos y fotografías de la pirámide"); G.ficha(im, t, b5 + .05, 67.55, "Reconstrucción 3D hipotética", "Según la sección documentada por HJPD · CC BY-SA 3.0")
@@ -162,16 +166,16 @@ def rotulos(im, t):
         if q: e = 1 + .5 * (1 - G.sale((t - t0) / .35)); G.punto(im, q[0], q[1], 34 * e, (28, 26, 24), o * .80, 37 * e); w = G.ancho(k, "cg", 44); G.escribe(im, k, q[0], q[1] - 29, "cg", 44, ORO, o, sombra=0)
     # escena 6: Monjas
     a6 = TOMAS["monjas_a"]["ini"]; G.ficha(im, t, a6 + .3, 74.2, "Reconstrucción 3D hipotética", "Cuadrángulo de las Monjas · planta y medidas publicadas")
-    titulo_lateral(im, t, dice("cuadrángulo", "s6") - .1, 70.5, "CUADRÁNGULO", "de las Monjas", 330, 92, 9)
+    titulo_lateral(im, t, dice("cuadrángulo", "s6") - .1, 69.9, "CUADRÁNGULO", "de las Monjas", 330, 92, 9)
     for j, (k, tx) in enumerate((("norte", "Norte"), ("este", "Este"), ("sur", "Sur"), ("oeste", "Oeste"))):
-        t0 = dice("cuatro", "s6") - .05 + j * .22; o = visible(t, t0, 71.9, .25, .3); q = m3d("monjas_a", t, k) if o > 0 else None
-        if q and q[2] > 0 and 40 < q[0] < W - 40 and 300 < q[1] < 1400: G.punto(im, q[0], q[1], 8, ORO, o, 17); G.escribe(im, tx, q[0], q[1] - 66, "i6", 36, HUESO, o, sombra=1.0)
+        t0 = dice("cuatro", "s6") - .05 + j * .22; o = visible(t, t0, 71.0, .25, .3); q = m3d("monjas_a", t, k) if o > 0 else None
+        if q and q[2] > 0 and 60 < q[0] < W - 60 and 300 < q[1] < 1400: G.punto(im, q[0], q[1], 8, ORO, o, 17); G.escribe(im, tx, q[0], q[1] - 66, "i6", 36, HUESO, o, sombra=1.0)
     f = next(x for x in FOTOS if x[0] == "monjas_oeste")
-    for tx, su, yf, t0, t1 in (("Muro liso", "abajo", .742, dice("muro", "s6") - .1, 77.5), ("Friso labrado", "arriba", .268, 76.85, 77.85)):
+    for tx, su, yf, t0, t1 in (("Muro liso", "abajo", .492, dice("muro", "s6") - .1, 76.80), ("Friso labrado", "arriba", .268, 76.85, 77.85)):
         o = visible(t, t0, t1, .3, .2)
         if o > 0: _, y = xy_foto(f, t, .5, yf); G.escribe(im, tx, W / 2, y - 10, "cg", 78, HUESO, o, 3, sombra=1.0)
     G.ficha(im, t, TOMAS["monjas_b"]["ini"] + .3, 84.2, "Reconstrucción 3D del friso", "Esquema de grecas, celosías y mascarones del Puuc")
-    for k, tx, t0, t1 in (("greca", "Greca", dice("grecas", "s6") - .1, 82.0), ("celosia", "Celosía", dice("celosías", "s6") - .1, 83.3), ("columnillas", "Columnillas", dice("celosías", "s6") + .45, 83.7), ("mascaron", "Mascarón", dice("mascarones", "s6") - .05, 84.2)):
+    for k, tx, t0, t1 in (("greca", "Greca", dice("grecas", "s6") - .1, 82.0), ("celosia", "Celosía", dice("celosías", "s6") - .1, 82.3), ("columnillas", "Columnillas", dice("celosías", "s6") + .45, 83.7), ("mascaron", "Mascarón", dice("mascarones", "s6") - .05, 84.2)):
         o = visible(t, t0, t1, .25, .25); q = m3d("monjas_b", t, k) if o > 0 else None
         if q and -60 < q[0] < W + 60: x = min(max(q[0], 150), W - 150); dy = 190 if k != "columnillas" else 110; G.linea(im, (q[0], q[1] - 6), (x, q[1] - dy + 62), ORO, 2.4, o, suave((t - t0) / .35)); G.punto(im, q[0], q[1], 7, ORO, o); G.escribe(im, tx, x, q[1] - dy, "cg", 62 if k != "columnillas" else 52, HUESO, o, 2, sombra=1.0)
     titulo_lateral(im, t, dice("reconocer", "s6") - .2, 86.95, "ESTILO PUUC", "mosaico de piedra sobre muro liso", 1150, 96, 12)

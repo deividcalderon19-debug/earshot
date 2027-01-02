@@ -186,7 +186,8 @@ class Chorro:
         if self.o: me = self.o.data; bpy.data.objects.remove(self.o); bpy.data.meshes.remove(me); self.o = None
         if i is None or not (CACHE / f"malla_{i:04d}.npz").exists(): return
         d = np.load(CACHE / f"malla_{i:04d}.npz"); v, t = d["v"], d["t"]
-        if sobre is not None: t = t[(v[t][:, :, 2] > sobre).all(1)]
+        if sobre is not None:                                  # del depósito simulado se conserva solo el chorro y su salpicadura
+            q = v[t]; t = t[((q[:, :, 2] > sobre) & (np.hypot(q[:, :, 0], q[:, :, 1]) < .30 + .9 * np.clip(q[:, :, 2] - sobre, 0, .5))).all(1)]
         if not len(t): return
         u, inv = np.unique(t, return_inverse=True); v, t = v[u], inv.reshape(-1, 3); me = bpy.data.meshes.new("Agua"); me.vertices.add(len(v)); me.vertices.foreach_set("co", v.ravel()); me.loops.add(len(t) * 3); me.loops.foreach_set("vertex_index", t.ravel().astype(np.int32)); me.polygons.add(len(t)); me.polygons.foreach_set("loop_start", np.arange(0, len(t) * 3, 3, dtype=np.int32)); me.polygons.foreach_set("use_smooth", np.ones(len(t), bool)); me.update(calc_edges=True); me.materials.append(self.m)
         self.o = bpy.data.objects.new("Agua", me); self.o.visible_shadow = False; bpy.context.scene.collection.objects.link(self.o)
@@ -229,7 +230,7 @@ def toma(que):
         n = 350
         def cuadro(i, t):
             P_ = trayecto([(0, (2.9, -6.6, 5.0)), (2.6, (1.9, -4.9, 2.9)), (5.0, (.7, -2.5, 1.55)), (6.2, (.25, -3.3, .85)), (8.2, (0, -9.4, -2.75)), (11.7, (0, -9.9, -3.0))], t); Q = trayecto([(0, (-.2, .9, 0)), (2.6, (0, .5, .0)), (5.0, (0, .08, .05)), (6.2, (0, .1, -.35)), (8.2, (0, 0, -2.95)), (11.7, (0, 0, -3.15))], t); mira(cam, P_, Q)
-            Rj.pon(yc=trayecto([(0, -60), (5.3, -6), (6.5, -.003), (20, -.003)], t) if t > 5.3 else -60, estuco=-9, t=t * .8, flujo=t); osc.hide_render = t > 5.9; foco.hide_render = t < 5.9; esc.pon_coronas(t, 0.0 if t > 5.9 else -9); esc.pon(i); k = round((t - 3.4) * 30); cho.pon(k if k >= 0 else None); dep.pon(-9, t); est["z"] = P.FONDO + .24
+            Rj.pon(yc=trayecto([(0, -60), (5.3, -6), (6.5, -.003), (20, -.003)], t) if t > 5.3 else -60, estuco=-9, t=t * .8, flujo=t); osc.hide_render = t > 5.9; foco.hide_render = t < 5.9; esc.pon_coronas(t, 0.0 if t > 5.9 else -9); esc.pon(i); k = round((t - 3.4) * 30); z = P.FONDO + .30 + .16 * np.clip((t - 4.4) / 7.3, 0, 1); cho.pon(k if k >= 0 else None, z + .03 if t > 4.4 else None); dep.pon(z if t > 4.4 else -9, t); est["z"] = z
     elif que == "b":
         n = 208; esc.o.hide_render = esc.oc.hide_render = osc.hide_render = True; cho.pon(None); dep.pon(-9, 0)
         def cuadro(i, t):
@@ -238,7 +239,7 @@ def toma(que):
     elif que == "c":
         n = 168
         def cuadro(i, t):
-            v = P.LLENO * suave(.02 + .98 * (t - .35) / 3.75) if t > .35 else 0.0; z = P.nivel(v); est.update(z=z, v=v); Rj.pon(yc=-.003, estuco=-9, nivel=z, t=t * 1.1, flujo=t); osc.hide_render = True; esc.pon_coronas(t, 0); esc.pon(i + 120); cho.pon(70 + i, z + .03 if v > .6 else None); dep.pon(z if v > .6 else -9, t)
+            v0 = float(P.volumen(P.FONDO + .30)); v = v0 + (P.LLENO - v0) * suave((t - .25) / 3.85); z = P.nivel(v); est.update(z=z, v=v); Rj.pon(yc=-.003, estuco=-9, nivel=z, t=t * 1.1, flujo=t); osc.hide_render = True; esc.pon_coronas(t, 0); esc.pon(i + 120); cho.pon(70 + i, z + .03); dep.pon(z, t)
             mira(cam, trayecto([(0, (.85, -5.5, -3.55)), (1.5, (.1, -9.4, -3.0)), (4.2, (0, -9.7, -2.9)), (5.6, (0, -2.6, -3.4))], t), trayecto([(0, (.85, 0, -3.8)), (1.5, (.05, 0, -3.15)), (4.2, (0, 0, -3.05)), (5.6, (0, 0, -3.5))], t))
     else:
         n = 110; z = P.nivel(P.LLENO)

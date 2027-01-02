@@ -75,21 +75,30 @@ def punto(im, x, y, r=7, color=ORO, op=1.0, aro=0.0):
     a = cv2.resize(m, (2 * R_, 2 * R_), interpolation=cv2.INTER_AREA).astype(np.float32) / 255; pega(im, (a[..., None] * np.float32(color[::-1]) / 255, a), x - R_, y - R_, op)
 
 
-def llamada(im, x, y, txt, lado, t, t0, t1, largo=120, dy=-70, sub=None, tam=38, color=HUESO):
-    """Rótulo con punto de anclaje y línea quebrada. lado: -1 izquierda, 1 derecha."""
+@lru_cache(64)
+def _pastilla(w, h):
+    k = 4; m = Image.new("L", (w * k, h * k), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, w * k - 1, h * k - 1], radius=int(h * k * .28), fill=255); a = np.asarray(m.resize((w, h), Image.LANCZOS), np.float32) / 255; return np.float32(NEGRO[::-1]) / 255 * a[..., None], a
+
+
+def llamada(im, x, y, txt, lado, t, t0, t1, largo=120, dy=-70, tam=38, color=HUESO, codo=None):
+    """Rótulo sobre pastilla oscura, con punto de anclaje y línea quebrada. lado: -1 izquierda, 1 derecha."""
     o = visible(t, t0, t1, .25, .25)
     if o <= 0: return
-    u = suave((t - t0) / .45); punto(im, x, y, 7, ORO, o, 15 + 7 * (.5 + .5 * np.sin((t - t0) * 5)) if t - t0 > .3 else 0); cx, cy = x + lado * abs(dy) * .55, y + dy; w = ancho(txt, "i6", tam); fx = cx + lado * largo
-    linea(im, (x + lado * 6, y + np.sign(dy) * 6), (cx, cy), ORO, 2.4, o, min(1, u * 2)); linea(im, (cx, cy), (fx, cy), ORO, 2.4, o, max(0, u * 2 - 1)); v = suave((t - t0 - .22) / .3) * o
-    tx = fx + lado * 14 if lado > 0 else fx - 14 - w; tx = min(max(tx, 56), W - 56 - w); escribe(im, txt, tx, cy - tam * .66, "i6", tam, color, v, al="i")
-    if sub: escribe(im, sub, tx, cy + tam * .62, "i5", int(tam * .68), (222, 214, 196), v * .95, al="i")
+    u = suave((t - t0) / .45); cx, cy = x + lado * (abs(dy) * .55 if codo is None else codo), y + dy; w = int(ancho(txt, "i6", tam)) + 36; h = int(tam * 1.62); fx = cx + lado * largo; bx = fx if lado > 0 else fx - w; bx = min(max(bx, 48), W - 48 - w); fx = bx if lado > 0 else bx + w
+    linea(im, (x, y), (cx, cy), ORO, 2.6, o, min(1, u * 2)); linea(im, (cx, cy), (fx, cy), ORO, 2.6, o, max(0, u * 2 - 1)) if (fx - cx) * lado > 4 else None
+    punto(im, x, y, 7, ORO, o, 15 + 7 * (.5 + .5 * np.sin((t - t0) * 5)) if t - t0 > .3 else 0); v = suave((t - t0 - .18) / .3) * o; pega(im, _pastilla(w, h), bx, cy - h / 2, v * .74); escribe(im, txt, bx + 18, cy - tam * .62, "i6", tam, color, v, al="i", sombra=0)
+
+
+@lru_cache(64)
+def _velo(w):
+    a = np.zeros((190, w + 120), np.float32); a[52:138, 44:w + 62] = 1; return cv2.GaussianBlur(a, (0, 0), 20)
 
 
 def ficha(im, t, t0, t1, titulo, pie):
     """Identificación de la imagen: qué es y de quién es."""
     o = visible(t, t0 + .25, t1 - .1, .35, .25)
     if o <= 0: return
-    x = 62 - (1 - sale((t - t0 - .25) / .5)) * 18; y = 232; h = 64 if pie else 34; im[y:y + h, int(x):int(x) + 4] = im[y:y + h, int(x):int(x) + 4] * (1 - o) + np.float32(ORO[::-1]) / 255 * o
+    x = 62 - (1 - sale((t - t0 - .25) / .5)) * 18; y = 232; h = 64 if pie else 34; v = _velo(int(max(ancho(titulo, "i6", 27), ancho(pie or "", "i5", 21)))); q = im[y - 62:y - 62 + v.shape[0], :min(v.shape[1], W)]; q *= 1 - v[:, :q.shape[1], None] * .46 * o; im[y:y + h, int(x):int(x) + 4] = im[y:y + h, int(x):int(x) + 4] * (1 - o) + np.float32(ORO[::-1]) / 255 * o
     escribe(im, titulo, x + 20, y - 4, "i6", 27, HUESO, o, al="i", sombra=.85)
     if pie: escribe(im, pie, x + 20, y + 34, "i5", 21, (226, 218, 200), o * .95, al="i", sombra=.85)
 
@@ -106,7 +115,7 @@ def subtitulo(im, t, subs, palabras, y=1452):
         for b in cortes:
             x = (W - sum(an[a:b]) - sp * (b - a - 1)) / 2
             for i in range(a, b):
-                w = tx[i].strip("¿?.,:").lower(); v = .64 + .36 * suave((t - P[i]["ini"] + .05) / .12); c, _, _, m = texto(tx[i], "i6", T, ORO if w in CLAVE else HUESO, 0, .95, 9); pega(im, c, x - m, yy - m, o * v); x += an[i] + sp
+                w = tx[i].strip("¿?.,:").lower(); v = .74 + .26 * suave((t - P[i]["ini"] + .05) / .12); c, _, _, m = texto(tx[i], "i6", T, ORO if w in CLAVE else HUESO, 0, .95, 9); pega(im, c, x - m, yy - m, o * v); x += an[i] + sp
             a = b; yy += 66
         return
 

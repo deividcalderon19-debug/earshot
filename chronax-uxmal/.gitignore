@@ -1,0 +1,7 @@
+render/
+audio/pistas/*
+__pycache__/
+*.blend1
+!entregables/*.mp4
+!entregables/*.wav
+!audio/narracion/*.mp3

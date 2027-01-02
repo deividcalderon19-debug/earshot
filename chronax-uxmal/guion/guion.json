@@ -1,0 +1,32 @@
+{
+  "voz": "es-MX-DaliaNeural",
+  "ritmo": "-4%",
+  "tono": "+0Hz",
+  "lectura": {
+    "Uxmal": "Ushmal",
+    "Puuc": "Puuk",
+    "Chaac": "Cháak"
+  },
+  "ipa": {
+    "Uxmal": "uʃˈmal",
+    "Puuc": "ˈpuːk",
+    "Chaac": "ˈt͡ʃaːk",
+    "chultún": "t͡ʃulˈtun"
+  },
+  "escenas": [
+    {"id": "s1", "titulo": "Introducción",
+     "texto": "¿Dónde guardaban la lluvia los mayas de Uxmal? Para descubrirlo, mira hacia el suelo."},
+    {"id": "s2", "titulo": "Ubicación geográfica",
+     "texto": "Al sur de Yucatán, entre las colinas de la región Puuc, creció una de las grandes ciudades mayas. Aquí escasea el agua en la superficie. ¿Cómo se abastecía tanta gente?"},
+    {"id": "s3", "titulo": "Los chultunes",
+     "texto": "Mira cómo funciona un chultún. La lluvia corre por una superficie inclinada y entra por una boca estrecha. Debajo, la cisterna se ensancha como una botella. Los mayas la excavaban en la roca caliza y recubrían el interior con estuco para evitar filtraciones. Algunas de estas cisternas podían almacenar hasta treinta y cinco mil litros de agua."},
+    {"id": "s4", "titulo": "Las aguadas",
+     "texto": "También almacenaban agua de lluvia al aire libre, en depósitos llamados aguadas. Esta es una de ellas, al sur de Uxmal."},
+    {"id": "s5", "titulo": "La Pirámide del Adivino",
+     "texto": "Ahora levanta la vista. Entre los siglos ocho y diez, los mayas construyeron buena parte de los grandes edificios de Uxmal. La Pirámide del Adivino, con su base ovalada, tomó forma en cinco etapas."},
+    {"id": "s6", "titulo": "La arquitectura Puuc",
+     "texto": "En el Cuadrángulo de las Monjas, cuatro edificios rodean un patio. Fíjate en la fachada. Abajo, el muro es liso. Arriba, las piedras talladas encajan para formar grecas, celosías y mascarones. Así puedes reconocer el estilo Puuc."},
+    {"id": "s7", "titulo": "El Palacio del Gobernador y Chaac",
+     "texto": "En el Palacio del Gobernador, algunos mascarones se han interpretado como rostros de Chaac, el dios maya de la lluvia. En Uxmal, los mayas tallaron su rostro en lo alto y guardaron el agua bajo sus pies."}
+  ]
+}

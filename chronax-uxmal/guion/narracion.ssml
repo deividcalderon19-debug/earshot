@@ -1,0 +1,20 @@
+<!-- s1: Introducción -->
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="es-MX"><voice name="es-MX-DaliaNeural"><prosody rate="-4%" pitch="+0Hz">¿Dónde guardaban la lluvia los mayas de <phoneme alphabet="ipa" ph="uʃˈmal">Uxmal</phoneme>?<break time="680ms"/> Para descubrirlo,<break time="120ms"/> mira hacia el suelo.</prosody></voice></speak>
+
+<!-- s2: Ubicación geográfica -->
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="es-MX"><voice name="es-MX-DaliaNeural"><prosody rate="-4%" pitch="+0Hz">Al sur de Yucatán,<break time="120ms"/> entre las colinas de la región <phoneme alphabet="ipa" ph="ˈpuːk">Puuc</phoneme>,<break time="120ms"/> creció una de las grandes ciudades mayas.<break time="620ms"/> Aquí escasea el agua en la superficie.<break time="620ms"/> ¿Cómo se abastecía tanta gente?</prosody></voice></speak>
+
+<!-- s3: Los chultunes -->
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="es-MX"><voice name="es-MX-DaliaNeural"><prosody rate="-4%" pitch="+0Hz">Mira cómo funciona un <phoneme alphabet="ipa" ph="t͡ʃulˈtun">chultún</phoneme>.<break time="620ms"/> La lluvia corre por una superficie inclinada y entra por una boca estrecha.<break time="620ms"/> Debajo,<break time="120ms"/> la cisterna se ensancha como una botella.<break time="620ms"/> Los mayas la excavaban en la roca caliza y recubrían el interior con estuco para evitar filtraciones.<break time="620ms"/> Algunas de estas cisternas podían almacenar hasta treinta y cinco mil litros de agua.</prosody></voice></speak>
+
+<!-- s4: Las aguadas -->
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="es-MX"><voice name="es-MX-DaliaNeural"><prosody rate="-4%" pitch="+0Hz">También almacenaban agua de lluvia al aire libre,<break time="120ms"/> en depósitos llamados aguadas.<break time="620ms"/> Esta es una de ellas,<break time="120ms"/> al sur de <phoneme alphabet="ipa" ph="uʃˈmal">Uxmal</phoneme>.</prosody></voice></speak>
+
+<!-- s5: La Pirámide del Adivino -->
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="es-MX"><voice name="es-MX-DaliaNeural"><prosody rate="-4%" pitch="+0Hz">Ahora levanta la vista.<break time="620ms"/> Entre los siglos ocho y diez,<break time="120ms"/> los mayas construyeron buena parte de los grandes edificios de <phoneme alphabet="ipa" ph="uʃˈmal">Uxmal</phoneme>.<break time="620ms"/> La Pirámide del Adivino,<break time="120ms"/> con su base ovalada,<break time="120ms"/> tomó forma en cinco etapas.</prosody></voice></speak>
+
+<!-- s6: La arquitectura Puuc -->
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="es-MX"><voice name="es-MX-DaliaNeural"><prosody rate="-4%" pitch="+0Hz">En el Cuadrángulo de las Monjas,<break time="120ms"/> cuatro edificios rodean un patio.<break time="620ms"/> Fíjate en la fachada.<break time="620ms"/> Abajo,<break time="120ms"/> el muro es liso.<break time="620ms"/> Arriba,<break time="120ms"/> las piedras talladas encajan para formar grecas,<break time="120ms"/> celosías y mascarones.<break time="620ms"/> Así puedes reconocer el estilo <phoneme alphabet="ipa" ph="ˈpuːk">Puuc</phoneme>.</prosody></voice></speak>
+
+<!-- s7: El Palacio del Gobernador y Chaac -->
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="es-MX"><voice name="es-MX-DaliaNeural"><prosody rate="-4%" pitch="+0Hz">En el Palacio del Gobernador,<break time="120ms"/> algunos mascarones se han interpretado como rostros de <phoneme alphabet="ipa" ph="ˈt͡ʃaːk">Chaac</phoneme>,<break time="120ms"/> el dios maya de la lluvia.<break time="620ms"/> En <phoneme alphabet="ipa" ph="uʃˈmal">Uxmal</phoneme>,<break time="120ms"/> los mayas tallaron su rostro en lo alto y guardaron el agua bajo sus pies.</prosody></voice></speak>

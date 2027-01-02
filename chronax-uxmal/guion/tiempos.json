@@ -1,0 +1,1631 @@
+{
+"fin": 105.0,
+"escenas": {
+"s1": 0.0,
+"s2": 6.6,
+"s3": 19.1,
+"s4": 42.6,
+"s5": 51.9,
+"s6": 67.4,
+"s7": 86.7
+},
+"palabras": [
+{
+"p": "¿Dónde",
+"ini": 0.452,
+"fin": 0.739,
+"esc": "s1"
+},
+{
+"p": "guardaban",
+"ini": 0.752,
+"fin": 1.246,
+"esc": "s1"
+},
+{
+"p": "la",
+"ini": 1.259,
+"fin": 1.364,
+"esc": "s1"
+},
+{
+"p": "lluvia",
+"ini": 1.377,
+"fin": 1.754,
+"esc": "s1"
+},
+{
+"p": "los",
+"ini": 1.767,
+"fin": 1.976,
+"esc": "s1"
+},
+{
+"p": "mayas",
+"ini": 1.989,
+"fin": 2.353,
+"esc": "s1"
+},
+{
+"p": "de",
+"ini": 2.366,
+"fin": 2.431,
+"esc": "s1"
+},
+{
+"p": "Uxmal?",
+"ini": 2.444,
+"fin": 2.9,
+"esc": "s1"
+},
+{
+"p": "Para",
+"ini": 3.801,
+"fin": 3.944,
+"esc": "s1"
+},
+{
+"p": "descubrirlo,",
+"ini": 3.957,
+"fin": 4.699,
+"esc": "s1"
+},
+{
+"p": "mira",
+"ini": 4.998,
+"fin": 5.402,
+"esc": "s1"
+},
+{
+"p": "hacia",
+"ini": 5.415,
+"fin": 5.637,
+"esc": "s1"
+},
+{
+"p": "el",
+"ini": 5.65,
+"fin": 5.741,
+"esc": "s1"
+},
+{
+"p": "suelo.",
+"ini": 5.754,
+"fin": 6.183,
+"esc": "s1"
+},
+{
+"p": "Al",
+"ini": 6.952,
+"fin": 7.134,
+"esc": "s2"
+},
+{
+"p": "sur",
+"ini": 7.147,
+"fin": 7.369,
+"esc": "s2"
+},
+{
+"p": "de",
+"ini": 7.382,
+"fin": 7.447,
+"esc": "s2"
+},
+{
+"p": "Yucatán,",
+"ini": 7.46,
+"fin": 8.007,
+"esc": "s2"
+},
+{
+"p": "entre",
+"ini": 8.332,
+"fin": 8.541,
+"esc": "s2"
+},
+{
+"p": "las",
+"ini": 8.554,
+"fin": 8.723,
+"esc": "s2"
+},
+{
+"p": "colinas",
+"ini": 8.736,
+"fin": 9.166,
+"esc": "s2"
+},
+{
+"p": "de",
+"ini": 9.179,
+"fin": 9.244,
+"esc": "s2"
+},
+{
+"p": "la",
+"ini": 9.257,
+"fin": 9.361,
+"esc": "s2"
+},
+{
+"p": "región",
+"ini": 9.374,
+"fin": 9.752,
+"esc": "s2"
+},
+{
+"p": "Puuc,",
+"ini": 9.765,
+"fin": 10.051,
+"esc": "s2"
+},
+{
+"p": "creció",
+"ini": 10.39,
+"fin": 10.78,
+"esc": "s2"
+},
+{
+"p": "una",
+"ini": 10.793,
+"fin": 10.963,
+"esc": "s2"
+},
+{
+"p": "de",
+"ini": 10.976,
+"fin": 11.067,
+"esc": "s2"
+},
+{
+"p": "las",
+"ini": 11.08,
+"fin": 11.262,
+"esc": "s2"
+},
+{
+"p": "grandes",
+"ini": 11.275,
+"fin": 11.64,
+"esc": "s2"
+},
+{
+"p": "ciudades",
+"ini": 11.653,
+"fin": 12.16,
+"esc": "s2"
+},
+{
+"p": "mayas.",
+"ini": 12.173,
+"fin": 12.759,
+"esc": "s2"
+},
+{
+"p": "Aquí",
+"ini": 13.673,
+"fin": 13.972,
+"esc": "s2"
+},
+{
+"p": "escasea",
+"ini": 13.985,
+"fin": 14.506,
+"esc": "s2"
+},
+{
+"p": "el",
+"ini": 14.519,
+"fin": 14.649,
+"esc": "s2"
+},
+{
+"p": "agua",
+"ini": 14.662,
+"fin": 14.975,
+"esc": "s2"
+},
+{
+"p": "en",
+"ini": 14.988,
+"fin": 15.04,
+"esc": "s2"
+},
+{
+"p": "la",
+"ini": 15.053,
+"fin": 15.131,
+"esc": "s2"
+},
+{
+"p": "superficie.",
+"ini": 15.144,
+"fin": 15.873,
+"esc": "s2"
+},
+{
+"p": "¿Cómo",
+"ini": 16.785,
+"fin": 17.071,
+"esc": "s2"
+},
+{
+"p": "se",
+"ini": 17.084,
+"fin": 17.215,
+"esc": "s2"
+},
+{
+"p": "abastecía",
+"ini": 17.228,
+"fin": 17.892,
+"esc": "s2"
+},
+{
+"p": "tanta",
+"ini": 17.905,
+"fin": 18.269,
+"esc": "s2"
+},
+{
+"p": "gente?",
+"ini": 18.282,
+"fin": 18.79,
+"esc": "s2"
+},
+{
+"p": "Mira",
+"ini": 19.502,
+"fin": 19.828,
+"esc": "s3"
+},
+{
+"p": "cómo",
+"ini": 19.841,
+"fin": 20.101,
+"esc": "s3"
+},
+{
+"p": "funciona",
+"ini": 20.114,
+"fin": 20.687,
+"esc": "s3"
+},
+{
+"p": "un",
+"ini": 20.7,
+"fin": 20.869,
+"esc": "s3"
+},
+{
+"p": "chultún.",
+"ini": 20.882,
+"fin": 21.403,
+"esc": "s3"
+},
+{
+"p": "La",
+"ini": 22.317,
+"fin": 22.473,
+"esc": "s3"
+},
+{
+"p": "lluvia",
+"ini": 22.486,
+"fin": 22.785,
+"esc": "s3"
+},
+{
+"p": "corre",
+"ini": 22.798,
+"fin": 23.098,
+"esc": "s3"
+},
+{
+"p": "por",
+"ini": 23.111,
+"fin": 23.254,
+"esc": "s3"
+},
+{
+"p": "una",
+"ini": 23.267,
+"fin": 23.423,
+"esc": "s3"
+},
+{
+"p": "superficie",
+"ini": 23.436,
+"fin": 24.009,
+"esc": "s3"
+},
+{
+"p": "inclinada",
+"ini": 24.022,
+"fin": 24.634,
+"esc": "s3"
+},
+{
+"p": "y",
+"ini": 24.647,
+"fin": 24.752,
+"esc": "s3"
+},
+{
+"p": "entra",
+"ini": 24.765,
+"fin": 25.012,
+"esc": "s3"
+},
+{
+"p": "por",
+"ini": 25.025,
+"fin": 25.181,
+"esc": "s3"
+},
+{
+"p": "una",
+"ini": 25.194,
+"fin": 25.403,
+"esc": "s3"
+},
+{
+"p": "boca",
+"ini": 25.416,
+"fin": 25.689,
+"esc": "s3"
+},
+{
+"p": "estrecha.",
+"ini": 25.702,
+"fin": 26.288,
+"esc": "s3"
+},
+{
+"p": "Debajo,",
+"ini": 27.2,
+"fin": 27.733,
+"esc": "s3"
+},
+{
+"p": "la",
+"ini": 28.059,
+"fin": 28.137,
+"esc": "s3"
+},
+{
+"p": "cisterna",
+"ini": 28.15,
+"fin": 28.697,
+"esc": "s3"
+},
+{
+"p": "se",
+"ini": 28.71,
+"fin": 28.814,
+"esc": "s3"
+},
+{
+"p": "ensancha",
+"ini": 28.827,
+"fin": 29.322,
+"esc": "s3"
+},
+{
+"p": "como",
+"ini": 29.335,
+"fin": 29.582,
+"esc": "s3"
+},
+{
+"p": "una",
+"ini": 29.595,
+"fin": 29.843,
+"esc": "s3"
+},
+{
+"p": "botella.",
+"ini": 29.856,
+"fin": 30.416,
+"esc": "s3"
+},
+{
+"p": "Los",
+"ini": 31.314,
+"fin": 31.509,
+"esc": "s3"
+},
+{
+"p": "mayas",
+"ini": 31.522,
+"fin": 31.835,
+"esc": "s3"
+},
+{
+"p": "la",
+"ini": 31.848,
+"fin": 31.9,
+"esc": "s3"
+},
+{
+"p": "excavaban",
+"ini": 31.913,
+"fin": 32.382,
+"esc": "s3"
+},
+{
+"p": "en",
+"ini": 32.395,
+"fin": 32.499,
+"esc": "s3"
+},
+{
+"p": "la",
+"ini": 32.512,
+"fin": 32.616,
+"esc": "s3"
+},
+{
+"p": "roca",
+"ini": 32.629,
+"fin": 32.89,
+"esc": "s3"
+},
+{
+"p": "caliza",
+"ini": 32.903,
+"fin": 33.397,
+"esc": "s3"
+},
+{
+"p": "y",
+"ini": 33.41,
+"fin": 33.502,
+"esc": "s3"
+},
+{
+"p": "recubrían",
+"ini": 33.515,
+"fin": 34.074,
+"esc": "s3"
+},
+{
+"p": "el",
+"ini": 34.088,
+"fin": 34.192,
+"esc": "s3"
+},
+{
+"p": "interior",
+"ini": 34.205,
+"fin": 34.647,
+"esc": "s3"
+},
+{
+"p": "con",
+"ini": 34.66,
+"fin": 34.817,
+"esc": "s3"
+},
+{
+"p": "estuco",
+"ini": 34.83,
+"fin": 35.285,
+"esc": "s3"
+},
+{
+"p": "para",
+"ini": 35.298,
+"fin": 35.507,
+"esc": "s3"
+},
+{
+"p": "evitar",
+"ini": 35.52,
+"fin": 35.897,
+"esc": "s3"
+},
+{
+"p": "filtraciones.",
+"ini": 35.91,
+"fin": 36.848,
+"esc": "s3"
+},
+{
+"p": "Algunas",
+"ini": 37.759,
+"fin": 38.163,
+"esc": "s3"
+},
+{
+"p": "de",
+"ini": 38.176,
+"fin": 38.228,
+"esc": "s3"
+},
+{
+"p": "estas",
+"ini": 38.241,
+"fin": 38.476,
+"esc": "s3"
+},
+{
+"p": "cisternas",
+"ini": 38.489,
+"fin": 39.035,
+"esc": "s3"
+},
+{
+"p": "podían",
+"ini": 39.048,
+"fin": 39.426,
+"esc": "s3"
+},
+{
+"p": "almacenar",
+"ini": 39.439,
+"fin": 39.986,
+"esc": "s3"
+},
+{
+"p": "hasta",
+"ini": 39.999,
+"fin": 40.246,
+"esc": "s3"
+},
+{
+"p": "treinta",
+"ini": 40.259,
+"fin": 40.572,
+"esc": "s3"
+},
+{
+"p": "y",
+"ini": 40.585,
+"fin": 40.637,
+"esc": "s3"
+},
+{
+"p": "cinco",
+"ini": 40.65,
+"fin": 40.989,
+"esc": "s3"
+},
+{
+"p": "mil",
+"ini": 41.002,
+"fin": 41.301,
+"esc": "s3"
+},
+{
+"p": "litros",
+"ini": 41.314,
+"fin": 41.666,
+"esc": "s3"
+},
+{
+"p": "de",
+"ini": 41.679,
+"fin": 41.783,
+"esc": "s3"
+},
+{
+"p": "agua.",
+"ini": 41.796,
+"fin": 42.16,
+"esc": "s3"
+},
+{
+"p": "También",
+"ini": 43.002,
+"fin": 43.341,
+"esc": "s4"
+},
+{
+"p": "almacenaban",
+"ini": 43.354,
+"fin": 44.057,
+"esc": "s4"
+},
+{
+"p": "agua",
+"ini": 44.07,
+"fin": 44.317,
+"esc": "s4"
+},
+{
+"p": "de",
+"ini": 44.33,
+"fin": 44.421,
+"esc": "s4"
+},
+{
+"p": "lluvia",
+"ini": 44.434,
+"fin": 44.877,
+"esc": "s4"
+},
+{
+"p": "al",
+"ini": 44.89,
+"fin": 45.007,
+"esc": "s4"
+},
+{
+"p": "aire",
+"ini": 45.02,
+"fin": 45.268,
+"esc": "s4"
+},
+{
+"p": "libre,",
+"ini": 45.281,
+"fin": 45.606,
+"esc": "s4"
+},
+{
+"p": "en",
+"ini": 45.919,
+"fin": 46.049,
+"esc": "s4"
+},
+{
+"p": "depósitos",
+"ini": 46.062,
+"fin": 46.687,
+"esc": "s4"
+},
+{
+"p": "llamados",
+"ini": 46.7,
+"fin": 47.208,
+"esc": "s4"
+},
+{
+"p": "aguadas.",
+"ini": 47.221,
+"fin": 47.885,
+"esc": "s4"
+},
+{
+"p": "Esta",
+"ini": 48.798,
+"fin": 49.15,
+"esc": "s4"
+},
+{
+"p": "es",
+"ini": 49.163,
+"fin": 49.306,
+"esc": "s4"
+},
+{
+"p": "una",
+"ini": 49.319,
+"fin": 49.502,
+"esc": "s4"
+},
+{
+"p": "de",
+"ini": 49.515,
+"fin": 49.762,
+"esc": "s4"
+},
+{
+"p": "ellas,",
+"ini": 49.775,
+"fin": 50.179,
+"esc": "s4"
+},
+{
+"p": "al",
+"ini": 50.4,
+"fin": 50.582,
+"esc": "s4"
+},
+{
+"p": "sur",
+"ini": 50.595,
+"fin": 50.856,
+"esc": "s4"
+},
+{
+"p": "de",
+"ini": 50.869,
+"fin": 50.934,
+"esc": "s4"
+},
+{
+"p": "Uxmal.",
+"ini": 50.947,
+"fin": 51.364,
+"esc": "s4"
+},
+{
+"p": "Ahora",
+"ini": 52.352,
+"fin": 52.769,
+"esc": "s5"
+},
+{
+"p": "levanta",
+"ini": 52.782,
+"fin": 53.264,
+"esc": "s5"
+},
+{
+"p": "la",
+"ini": 53.277,
+"fin": 53.381,
+"esc": "s5"
+},
+{
+"p": "vista.",
+"ini": 53.394,
+"fin": 53.836,
+"esc": "s5"
+},
+{
+"p": "Entre",
+"ini": 54.75,
+"fin": 55.01,
+"esc": "s5"
+},
+{
+"p": "los",
+"ini": 55.023,
+"fin": 55.154,
+"esc": "s5"
+},
+{
+"p": "siglos",
+"ini": 55.167,
+"fin": 55.544,
+"esc": "s5"
+},
+{
+"p": "ocho",
+"ini": 55.557,
+"fin": 55.805,
+"esc": "s5"
+},
+{
+"p": "y",
+"ini": 55.818,
+"fin": 55.857,
+"esc": "s5"
+},
+{
+"p": "diez,",
+"ini": 55.87,
+"fin": 56.208,
+"esc": "s5"
+},
+{
+"p": "los",
+"ini": 56.547,
+"fin": 56.69,
+"esc": "s5"
+},
+{
+"p": "mayas",
+"ini": 56.703,
+"fin": 57.029,
+"esc": "s5"
+},
+{
+"p": "construyeron",
+"ini": 57.042,
+"fin": 57.719,
+"esc": "s5"
+},
+{
+"p": "buena",
+"ini": 57.732,
+"fin": 57.979,
+"esc": "s5"
+},
+{
+"p": "parte",
+"ini": 57.992,
+"fin": 58.331,
+"esc": "s5"
+},
+{
+"p": "de",
+"ini": 58.344,
+"fin": 58.448,
+"esc": "s5"
+},
+{
+"p": "los",
+"ini": 58.461,
+"fin": 58.63,
+"esc": "s5"
+},
+{
+"p": "grandes",
+"ini": 58.643,
+"fin": 59.047,
+"esc": "s5"
+},
+{
+"p": "edificios",
+"ini": 59.06,
+"fin": 59.62,
+"esc": "s5"
+},
+{
+"p": "de",
+"ini": 59.633,
+"fin": 59.698,
+"esc": "s5"
+},
+{
+"p": "Uxmal.",
+"ini": 59.711,
+"fin": 60.115,
+"esc": "s5"
+},
+{
+"p": "La",
+"ini": 61.013,
+"fin": 61.156,
+"esc": "s5"
+},
+{
+"p": "Pirámide",
+"ini": 61.169,
+"fin": 61.651,
+"esc": "s5"
+},
+{
+"p": "del",
+"ini": 61.664,
+"fin": 61.833,
+"esc": "s5"
+},
+{
+"p": "Adivino,",
+"ini": 61.846,
+"fin": 62.367,
+"esc": "s5"
+},
+{
+"p": "con",
+"ini": 62.667,
+"fin": 62.836,
+"esc": "s5"
+},
+{
+"p": "su",
+"ini": 62.849,
+"fin": 62.966,
+"esc": "s5"
+},
+{
+"p": "base",
+"ini": 62.979,
+"fin": 63.227,
+"esc": "s5"
+},
+{
+"p": "ovalada,",
+"ini": 63.24,
+"fin": 63.721,
+"esc": "s5"
+},
+{
+"p": "tomó",
+"ini": 64.034,
+"fin": 64.307,
+"esc": "s5"
+},
+{
+"p": "forma",
+"ini": 64.32,
+"fin": 64.815,
+"esc": "s5"
+},
+{
+"p": "en",
+"ini": 64.828,
+"fin": 64.958,
+"esc": "s5"
+},
+{
+"p": "cinco",
+"ini": 64.971,
+"fin": 65.349,
+"esc": "s5"
+},
+{
+"p": "etapas.",
+"ini": 65.362,
+"fin": 66.039,
+"esc": "s5"
+},
+{
+"p": "En",
+"ini": 67.802,
+"fin": 67.932,
+"esc": "s6"
+},
+{
+"p": "el",
+"ini": 67.945,
+"fin": 68.049,
+"esc": "s6"
+},
+{
+"p": "Cuadrángulo",
+"ini": 68.062,
+"fin": 68.622,
+"esc": "s6"
+},
+{
+"p": "de",
+"ini": 68.635,
+"fin": 68.714,
+"esc": "s6"
+},
+{
+"p": "las",
+"ini": 68.727,
+"fin": 68.922,
+"esc": "s6"
+},
+{
+"p": "Monjas,",
+"ini": 68.935,
+"fin": 69.456,
+"esc": "s6"
+},
+{
+"p": "cuatro",
+"ini": 69.807,
+"fin": 70.107,
+"esc": "s6"
+},
+{
+"p": "edificios",
+"ini": 70.12,
+"fin": 70.758,
+"esc": "s6"
+},
+{
+"p": "rodean",
+"ini": 70.771,
+"fin": 71.201,
+"esc": "s6"
+},
+{
+"p": "un",
+"ini": 71.214,
+"fin": 71.344,
+"esc": "s6"
+},
+{
+"p": "patio.",
+"ini": 71.357,
+"fin": 71.773,
+"esc": "s6"
+},
+{
+"p": "Fíjate",
+"ini": 72.687,
+"fin": 73.234,
+"esc": "s6"
+},
+{
+"p": "en",
+"ini": 73.247,
+"fin": 73.338,
+"esc": "s6"
+},
+{
+"p": "la",
+"ini": 73.351,
+"fin": 73.429,
+"esc": "s6"
+},
+{
+"p": "fachada.",
+"ini": 73.442,
+"fin": 74.028,
+"esc": "s6"
+},
+{
+"p": "Abajo,",
+"ini": 74.927,
+"fin": 75.499,
+"esc": "s6"
+},
+{
+"p": "el",
+"ini": 75.799,
+"fin": 75.994,
+"esc": "s6"
+},
+{
+"p": "muro",
+"ini": 76.007,
+"fin": 76.346,
+"esc": "s6"
+},
+{
+"p": "es",
+"ini": 76.359,
+"fin": 76.502,
+"esc": "s6"
+},
+{
+"p": "liso.",
+"ini": 76.515,
+"fin": 76.932,
+"esc": "s6"
+},
+{
+"p": "Arriba,",
+"ini": 77.83,
+"fin": 78.299,
+"esc": "s6"
+},
+{
+"p": "las",
+"ini": 78.638,
+"fin": 78.794,
+"esc": "s6"
+},
+{
+"p": "piedras",
+"ini": 78.807,
+"fin": 79.171,
+"esc": "s6"
+},
+{
+"p": "talladas",
+"ini": 79.184,
+"fin": 79.64,
+"esc": "s6"
+},
+{
+"p": "encajan",
+"ini": 79.653,
+"fin": 80.122,
+"esc": "s6"
+},
+{
+"p": "para",
+"ini": 80.135,
+"fin": 80.291,
+"esc": "s6"
+},
+{
+"p": "formar",
+"ini": 80.304,
+"fin": 80.695,
+"esc": "s6"
+},
+{
+"p": "grecas,",
+"ini": 80.708,
+"fin": 81.151,
+"esc": "s6"
+},
+{
+"p": "celosías",
+"ini": 81.489,
+"fin": 82.179,
+"esc": "s6"
+},
+{
+"p": "y",
+"ini": 82.192,
+"fin": 82.231,
+"esc": "s6"
+},
+{
+"p": "mascarones.",
+"ini": 82.244,
+"fin": 83.091,
+"esc": "s6"
+},
+{
+"p": "Así",
+"ini": 84.002,
+"fin": 84.276,
+"esc": "s6"
+},
+{
+"p": "puedes",
+"ini": 84.289,
+"fin": 84.627,
+"esc": "s6"
+},
+{
+"p": "reconocer",
+"ini": 84.64,
+"fin": 85.239,
+"esc": "s6"
+},
+{
+"p": "el",
+"ini": 85.252,
+"fin": 85.356,
+"esc": "s6"
+},
+{
+"p": "estilo",
+"ini": 85.369,
+"fin": 85.812,
+"esc": "s6"
+},
+{
+"p": "Puuc.",
+"ini": 85.825,
+"fin": 86.255,
+"esc": "s6"
+},
+{
+"p": "En",
+"ini": 87.152,
+"fin": 87.282,
+"esc": "s7"
+},
+{
+"p": "el",
+"ini": 87.295,
+"fin": 87.413,
+"esc": "s7"
+},
+{
+"p": "Palacio",
+"ini": 87.426,
+"fin": 87.829,
+"esc": "s7"
+},
+{
+"p": "del",
+"ini": 87.842,
+"fin": 87.972,
+"esc": "s7"
+},
+{
+"p": "Gobernador,",
+"ini": 87.985,
+"fin": 88.558,
+"esc": "s7"
+},
+{
+"p": "algunos",
+"ini": 88.91,
+"fin": 89.261,
+"esc": "s7"
+},
+{
+"p": "mascarones",
+"ini": 89.274,
+"fin": 89.86,
+"esc": "s7"
+},
+{
+"p": "se",
+"ini": 89.873,
+"fin": 89.952,
+"esc": "s7"
+},
+{
+"p": "han",
+"ini": 89.965,
+"fin": 90.056,
+"esc": "s7"
+},
+{
+"p": "interpretado",
+"ini": 90.069,
+"fin": 90.746,
+"esc": "s7"
+},
+{
+"p": "como",
+"ini": 90.759,
+"fin": 91.006,
+"esc": "s7"
+},
+{
+"p": "rostros",
+"ini": 91.019,
+"fin": 91.449,
+"esc": "s7"
+},
+{
+"p": "de",
+"ini": 91.462,
+"fin": 91.566,
+"esc": "s7"
+},
+{
+"p": "Chaac,",
+"ini": 91.579,
+"fin": 91.996,
+"esc": "s7"
+},
+{
+"p": "el",
+"ini": 92.295,
+"fin": 92.465,
+"esc": "s7"
+},
+{
+"p": "dios",
+"ini": 92.478,
+"fin": 92.79,
+"esc": "s7"
+},
+{
+"p": "maya",
+"ini": 92.803,
+"fin": 93.155,
+"esc": "s7"
+},
+{
+"p": "de",
+"ini": 93.168,
+"fin": 93.259,
+"esc": "s7"
+},
+{
+"p": "la",
+"ini": 93.272,
+"fin": 93.376,
+"esc": "s7"
+},
+{
+"p": "lluvia.",
+"ini": 93.389,
+"fin": 93.806,
+"esc": "s7"
+},
+{
+"p": "En",
+"ini": 94.719,
+"fin": 94.928,
+"esc": "s7"
+},
+{
+"p": "Uxmal,",
+"ini": 94.941,
+"fin": 95.292,
+"esc": "s7"
+},
+{
+"p": "los",
+"ini": 95.644,
+"fin": 95.774,
+"esc": "s7"
+},
+{
+"p": "mayas",
+"ini": 95.787,
+"fin": 96.139,
+"esc": "s7"
+},
+{
+"p": "tallaron",
+"ini": 96.152,
+"fin": 96.542,
+"esc": "s7"
+},
+{
+"p": "su",
+"ini": 96.555,
+"fin": 96.698,
+"esc": "s7"
+},
+{
+"p": "rostro",
+"ini": 96.711,
+"fin": 97.089,
+"esc": "s7"
+},
+{
+"p": "en",
+"ini": 97.102,
+"fin": 97.154,
+"esc": "s7"
+},
+{
+"p": "lo",
+"ini": 97.167,
+"fin": 97.297,
+"esc": "s7"
+},
+{
+"p": "alto",
+"ini": 97.31,
+"fin": 97.649,
+"esc": "s7"
+},
+{
+"p": "y",
+"ini": 97.662,
+"fin": 97.74,
+"esc": "s7"
+},
+{
+"p": "guardaron",
+"ini": 97.753,
+"fin": 98.274,
+"esc": "s7"
+},
+{
+"p": "el",
+"ini": 98.287,
+"fin": 98.443,
+"esc": "s7"
+},
+{
+"p": "agua",
+"ini": 98.456,
+"fin": 98.704,
+"esc": "s7"
+},
+{
+"p": "bajo",
+"ini": 98.717,
+"fin": 98.964,
+"esc": "s7"
+},
+{
+"p": "sus",
+"ini": 98.977,
+"fin": 99.211,
+"esc": "s7"
+},
+{
+"p": "pies.",
+"ini": 99.225,
+"fin": 99.654,
+"esc": "s7"
+}
+],
+"subs": [
+{
+"ini": 0.41200000000000003,
+"fin": 1.7169999999999999,
+"texto": "¿Dónde guardaban la lluvia"
+},
+{
+"ini": 1.7269999999999999,
+"fin": 3.15,
+"texto": "los mayas de Uxmal?"
+},
+{
+"ini": 3.761,
+"fin": 4.948,
+"texto": "Para descubrirlo,"
+},
+{
+"ini": 4.958,
+"fin": 6.433,
+"texto": "mira hacia el suelo."
+},
+{
+"ini": 6.912,
+"fin": 8.257,
+"texto": "Al sur de Yucatán,"
+},
+{
+"ini": 8.292000000000002,
+"fin": 10.301,
+"texto": "entre las colinas de la región Puuc,"
+},
+{
+"ini": 10.350000000000001,
+"fin": 13.009,
+"texto": "creció una de las grandes ciudades mayas."
+},
+{
+"ini": 13.633000000000001,
+"fin": 16.122999999999998,
+"texto": "Aquí escasea el agua en la superficie."
+},
+{
+"ini": 16.745,
+"fin": 19.04,
+"texto": "¿Cómo se abastecía tanta gente?"
+},
+{
+"ini": 19.462,
+"fin": 21.653,
+"texto": "Mira cómo funciona un chultún."
+},
+{
+"ini": 22.277,
+"fin": 23.971999999999998,
+"texto": "La lluvia corre por una superficie"
+},
+{
+"ini": 23.982,
+"fin": 26.538,
+"texto": "inclinada y entra por una boca estrecha."
+},
+{
+"ini": 27.16,
+"fin": 29.285,
+"texto": "Debajo, la cisterna se ensancha"
+},
+{
+"ini": 29.295,
+"fin": 30.666,
+"texto": "como una botella."
+},
+{
+"ini": 31.274,
+"fin": 33.36,
+"texto": "Los mayas la excavaban en la roca caliza"
+},
+{
+"ini": 33.37,
+"fin": 35.248000000000005,
+"texto": "y recubrían el interior con estuco"
+},
+{
+"ini": 35.258,
+"fin": 37.098,
+"texto": "para evitar filtraciones."
+},
+{
+"ini": 37.719,
+"fin": 38.998000000000005,
+"texto": "Algunas de estas cisternas"
+},
+{
+"ini": 39.008,
+"fin": 39.949000000000005,
+"texto": "podían almacenar"
+},
+{
+"ini": 39.959,
+"fin": 42.41,
+"texto": "hasta treinta y cinco mil litros de agua."
+},
+{
+"ini": 42.962,
+"fin": 44.28,
+"texto": "También almacenaban agua"
+},
+{
+"ini": 44.29,
+"fin": 45.856,
+"texto": "de lluvia al aire libre,"
+},
+{
+"ini": 45.879,
+"fin": 48.135,
+"texto": "en depósitos llamados aguadas."
+},
+{
+"ini": 48.758,
+"fin": 50.35,
+"texto": "Esta es una de ellas,"
+},
+{
+"ini": 50.36,
+"fin": 51.614,
+"texto": "al sur de Uxmal."
+},
+{
+"ini": 52.312,
+"fin": 54.086,
+"texto": "Ahora levanta la vista."
+},
+{
+"ini": 54.71,
+"fin": 56.458,
+"texto": "Entre los siglos ocho y diez,"
+},
+{
+"ini": 56.507,
+"fin": 58.294000000000004,
+"texto": "los mayas construyeron buena parte"
+},
+{
+"ini": 58.304,
+"fin": 60.365,
+"texto": "de los grandes edificios de Uxmal."
+},
+{
+"ini": 60.973,
+"fin": 62.617,
+"texto": "La Pirámide del Adivino,"
+},
+{
+"ini": 62.627,
+"fin": 63.971,
+"texto": "con su base ovalada,"
+},
+{
+"ini": 63.99400000000001,
+"fin": 66.289,
+"texto": "tomó forma en cinco etapas."
+},
+{
+"ini": 67.762,
+"fin": 69.706,
+"texto": "En el Cuadrángulo de las Monjas,"
+},
+{
+"ini": 69.767,
+"fin": 72.023,
+"texto": "cuatro edificios rodean un patio."
+},
+{
+"ini": 72.64699999999999,
+"fin": 74.278,
+"texto": "Fíjate en la fachada."
+},
+{
+"ini": 74.887,
+"fin": 77.182,
+"texto": "Abajo, el muro es liso."
+},
+{
+"ini": 77.78999999999999,
+"fin": 80.08500000000001,
+"texto": "Arriba, las piedras talladas encajan"
+},
+{
+"ini": 80.095,
+"fin": 81.401,
+"texto": "para formar grecas,"
+},
+{
+"ini": 81.449,
+"fin": 83.341,
+"texto": "celosías y mascarones."
+},
+{
+"ini": 83.96199999999999,
+"fin": 86.505,
+"texto": "Así puedes reconocer el estilo Puuc."
+},
+{
+"ini": 87.112,
+"fin": 88.808,
+"texto": "En el Palacio del Gobernador,"
+},
+{
+"ini": 88.86999999999999,
+"fin": 90.709,
+"texto": "algunos mascarones se han interpretado"
+},
+{
+"ini": 90.719,
+"fin": 92.245,
+"texto": "como rostros de Chaac,"
+},
+{
+"ini": 92.255,
+"fin": 94.056,
+"texto": "el dios maya de la lluvia."
+},
+{
+"ini": 94.67899999999999,
+"fin": 96.50500000000001,
+"texto": "En Uxmal, los mayas tallaron"
+},
+{
+"ini": 96.515,
+"fin": 97.61200000000001,
+"texto": "su rostro en lo alto"
+},
+{
+"ini": 97.622,
+"fin": 99.904,
+"texto": "y guardaron el agua bajo sus pies."
+}
+]
+}

@@ -68,8 +68,8 @@ def penumbra(im, y0, y1, op=1.0):
 # ---------- planos ----------
 # (inicio, fin, fundido de entrada, función). Tiempos de referencia. Fundido negativo: paso breve a negro, para no encimar la pieza de Nayarit con el sitio
 def p_apertura(t): x, y, s = va(0, 1.24, PERFIL0, PERFIL1, t, 0); return penumbra(pieza(x, y, s), 985, 1120)
-PANO_CX, PANO_CY = .5045, .402                                        # cima del altar en la panorámica
-LOMA_CX, LOMA_CY = .5042, .419                                        # cima del altar en la foto desde la loma
+PANO_CX, PANO_CY = .4886, .403                                        # cima del altar en la panorámica
+LOMA_CX, LOMA_CY = .5006, .418                                        # cima del altar en la foto desde la loma
 def p_cima(t): u = va(1.2, 3.7, (1.30,), (1.16,), t); return foto("loma", LOMA_CX, LOMA_CY, u[0], W / 2, 770)
 def p_perfil2(t): x, y, s = va(3.5, 7.1, (1890, 1130, 1.52), (1850, 1140, 1.42), t); return penumbra(pieza(x, y, s, 700), 700 + (1385 - y) * s - 20, 700 + (1385 - y) * s + 100)
 def p_loma(t): c = va(12.7, 18.0, (.520, .33, 1.22), (.497, .44, 1.00), t); return foto("loma", c[0], .5 + (c[1] - .5) * (1 - 1 / c[2]) * 2, c[2])
@@ -111,14 +111,14 @@ def p_perfil7(t): x, y, s = va(71.0, 73.6, PERFIL0, (1803, 1188, 1.38), t, 0); r
 POSTE_X, Y_DIV = 1795, 800
 def p_compara(t):
     im = np.zeros((H, W, 3), np.float32) + np.float32([.035, .032, .034]); z = mz(.560, .585, min(max((t - 73.4) / 5, 0), 1)); a = foto("pieza", POSTE_X / PZ_W, 1500 / PZ_H, z * PZ_H / H, 540, 415, W, 780); d = sale((t - 73.35) / .7); im[:780] = a * d + im[:780] * (1 - d)
-    q = sale((t - 73.95) / .7); b = foto("pano", PANO_CX, PANO_CY, mz(.470, .487, min(max((t - 73.4) / 5, 0), 1)), 540, 205, W, 560); y0 = 820 + int((1 - q) * 60); im[y0:y0 + 560] = b * q + im[y0:y0 + 560] * (1 - q); return im
+    q = sale((t - 73.95) / .7); b = foto("pano", PANO_CX, PANO_CY, mz(.470, .487, min(max((t - 73.4) / 5, 0), 1)), 540, 205, W, 735); b = b * (1 - np.clip((np.arange(735, dtype=np.float32) - 560) / 175, 0, 1) ** 2)[:, None, None]; y0 = 820 + int((1 - q) * 60); im[y0:y0 + 735] = b * q + im[y0:y0 + 735] * (1 - q); return im
 
 
 def cam7(t):
     u = suave((t - 78.5) / 1.9); x, y, s, oy = mz(1803, 1795, u), mz(1188, 1390, u), np.exp(mz(np.log(1.38), np.log(1.16), u)), mz(770, 790, u); s *= 1 + .07 * suave((t - 79.7) / 4.0); v = suave((t - 84.15) / 2.3); return x, mz(y, 1900, v), np.exp(mz(np.log(s), np.log(.70), v)), oy
 def p_contacto(t): u = suave((t - 78.5) / 1.9); return penumbra(pieza(*cam7(t)), mz(985, 1700, u), mz(1120, 2100, u), 1 - u)
 def p_campos(t): c = va(86.5, 91.2, (.66, 1.42), (.53, 1.30), t); return foto("loma", c[0], .5 / c[1] + .002, c[1])
-def p_pano8(t): c = va(94.1, 96.5, (.486,), (PANO_CX,), t); return foto("pano", c[0], .5, 1.0)
+def p_pano8(t): c = va(94.1, 96.5, (PANO_CX - .016,), (PANO_CX,), t); return foto("pano", c[0], .5, 1.0)
 def p_cierre(t): u = (t - 96.25) / (FIN_R - 96.25); s = mz(1.20, PERFIL0[2], u); return penumbra(pieza(PERFIL0[0], PERFIL0[1], s), 985, 1120)
 from plan import FIN_REF as FIN_R
 

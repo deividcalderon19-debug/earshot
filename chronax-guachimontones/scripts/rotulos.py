@@ -18,6 +18,7 @@ def dibuja(im, t, M):
 
 
 def s1(im, t, M):
+    G.escribe(im, "CHRONAX", 62, 226, "cg", 58, CREMA, suave((1.15 - t) / .5), 9, "i", .9)      # enlaza con la firma del último cuadro
     o = visible(t, 1.22, 3.72, .14, .25)
     if o > 0: G.revela(im, "GUACHIMONTONES", W / 2, 292, "cg", 97, (t - 1.20) / .42, CREMA, 1.5, o, .95); G.escribe(im, "JALISCO", W / 2, 414, "i6", 42, CREMA, o * suave((t - 1.36) / .25), 15, sombra=.95)
     o2 = visible(t, 1.55, 3.7, .2, .25)
@@ -136,7 +137,7 @@ def s5(im, t, M):
             if o > 0: P = circulo(E[k][0] + .18, E[k][1] + E3.HE * E3.BORD, 361, 20, 380); q, d = pinta(c, P); v = (d > .25) & ~corta_altar(c, P + np.array([0, 0, .16])); G.traza(im, q, AMBAR, 5, o * .9, 1, v)
         for a, b, tx, n0, dt, n in ((47.45, 49.0, "escalones", 47.50, .105, 13), (49.9, 51.3, "escalones más", 49.95, .19, 4)):
             o = visible(t, a, b, .15, .2)
-            if o > 0: k = min(n, 1 + int(max(t - n0, 0) / dt)); G.escribe(im, str(k), 90, 320, "cg", 190, CREMA, o, al="i", sombra=.9); G.escribe(im, tx, 104 + G.ancho(str(n), "cg", 190), 436, "i6", 42, CREMA, o, al="i", sombra=.9)
+            if o > 0: k = min(n, 1 + int(max(t - n0, 0) / dt)); G.escribe(im, str(k), 84 + G.ancho(str(n), "cg", 190), 320, "cg", 190, CREMA, o, al="d", sombra=.9); G.escribe(im, tx, 104 + G.ancho(str(n), "cg", 190), 436, "i6", 42, CREMA, o, al="i", sombra=.9)
         o = visible(t, 49.0, 49.95, .15, .15)
         if o > 0: G.escribe(im, "Descanso", 90, 350, "cg", 130, CREMA, o, al="i", sombra=.9)
     G.ficha(im, t, 52.75, 59.1, "Esquema didáctico en 3D", "Corte del cuerpo superior del altar")
@@ -159,7 +160,7 @@ def s7(im, t, M):
     if 73.3 < t < 78.7:
         o = visible(t, 73.45, 78.5, .4, .3); G.linea(im, (540, 120), (540, 1385), CREMA, 2.2, o * .9, suave((t - 73.9) / 1.3))
         G.escribe(im, "NAYARIT", 62, 178, "i7", 40, CREMA, o, 7, "i", .9); G.escribe(im, "Maqueta: 29 cm", 62, 232, "i5", 28, SUAVE, o, al="i", sombra=.9); G.escribe(im, "Yale 1959.55.18", 62, 270, "i5", 24, SUAVE, o * .9, al="i", sombra=.9)
-        q = o * suave((t - 74.3) / .4); G.escribe(im, "JALISCO", 62, 852, "i7", 40, CREMA, q, 7, "i", .9); G.escribe(im, "Altar de La Iguana: 10 m", 62, 906, "i5", 28, SUAVE, q, al="i", sombra=.9); G.etiqueta(im, 790, 800, "Dos escalas distintas", o * suave((t - 75.2) / .4), 30)
+        q = o * suave((t - 74.3) / .4); G.escribe(im, "JALISCO", 62, 852, "i7", 40, CREMA, q, 7, "i", .9); G.escribe(im, "Altar de La Iguana: 10 m", 62, 906, "i5", 28, SUAVE, q, al="i", sombra=.9); G.escribe(im, "Foto: Tlatollotl, CC BY-SA 4.0", 62, 944, "i5", 24, SUAVE, q * .9, al="i", sombra=.9); G.etiqueta(im, 790, 800, "Dos escalas distintas", o * suave((t - 75.2) / .4), 30)
     G.ficha(im, t, 78.4, 86.9, *NAY); o = visible(t, 81.45, 84.3, .3, .3)
     if o > 0: c = M.cam7(t); x, y = _pz(c, 1795, 1402); s = c[2]; a = np.radians(np.linspace(-198, 18, 50)); G.traza(im, np.c_[x + np.cos(a) * 108 * s, y - np.sin(a) * 26 * s], AMBAR, 3.2, o, suave((t - 81.45) / .5)); G.llamada(im, x + 108 * s * .95, y + 8 * s, "Punto de apoyo", 1, t, 81.75, 84.3, 20, 150, 42)
 
@@ -170,7 +171,7 @@ def s8(im, t, M):
     G.ficha(im, t, 90.95, 94.45, "Reconstrucción digital 3D", "Vista desde el patio, a 1.60 m del suelo"); o = visible(t, 92.7, 95.9, .7, .7) * .62
     if o > 0:
         if t < 94.45: c = camara("patio", t); p, q = pinta(c, [(0, 0, 10.0), (0, 0, 14.0)])[0]
-        else: p, q = np.array([W / 2 + (M.PANO_CX - M.va(94.1, 96.5, (.486,), (M.PANO_CX,), t)[0]) * M.carga("pano").shape[1] * H / M.carga("pano").shape[0], M.PANO_CY * H]), None; q = p - (0, 330)
+        else: p, q = np.array([W / 2 + (M.PANO_CX - M.va(94.1, 96.5, (M.PANO_CX - .016,), (M.PANO_CX,), t)[0]) * M.carga("pano").shape[1] * H / M.carga("pano").shape[0], M.PANO_CY * H]), None; q = p - (0, 330)
         for k in range(14): u = k / 14; G.linea(im, p + (q - p) * u, p + (q - p) * (u + .042), CREMA, 5, o * (1 - u) ** 1.1)
         G.escribe(im, "Posible poste", p[0] + 26, p[1] - 120, "i5", 30, CREMA, o * 1.2, al="i", sombra=.9)
     G.ficha(im, t, 94.45, 96.4, "La Iguana", "Fotografía de 2019 · Tlatollotl, CC BY-SA 4.0"); o = suave((t - 96.55) / .45)

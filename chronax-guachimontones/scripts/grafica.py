@@ -28,7 +28,8 @@ def pega(im, capa, x, y, op=1.0):
 def _capa(img): p = np.asarray(img, np.float32) / 255; a = p[..., 3]; return p[..., 2::-1] * a[..., None], a.copy()
 
 
-def ancho(txt, f, t, tr=0): F = fuente(f, t); return sum(F.getlength(c) for c in txt) + tr * (len(txt) - 1) if tr else F.getlength(txt)
+LNUM = ["lnum"]                                                          # cifras modernas: con las antiguas de Cormorant, 111 parece III
+def ancho(txt, f, t, tr=0): F = fuente(f, t); return sum(F.getlength(c, features=LNUM) for c in txt) + tr * (len(txt) - 1) if tr else F.getlength(txt, features=LNUM)
 
 
 @lru_cache(512)
@@ -37,8 +38,8 @@ def texto(txt, f, t, color=CREMA, tr=0.0, sombra=.75, radio=None):
     F = fuente(f, t); w = int(ancho(txt, f, t, tr)) + 4; as_, de = F.getmetrics(); h = as_ + de; m = int(max(18, t * .45)); g = Image.new("L", (w + 2 * m, h + 2 * m), 0); d = ImageDraw.Draw(g)
     if tr:
         x = m
-        for k, c in enumerate(txt): d.text((x, m), c, font=F, fill=255); x += F.getlength(c) + tr
-    else: d.text((m, m), txt, font=F, fill=255)
+        for k, c in enumerate(txt): d.text((x, m), c, font=F, fill=255, features=LNUM); x += F.getlength(c) + tr
+    else: d.text((m, m), txt, font=F, fill=255, features=LNUM)
     o = Image.new("RGBA", g.size, (*color, 0)); a = np.asarray(g, np.float32) / 255; r = radio or max(5, t * .16)
     s = np.clip(np.asarray(g.filter(ImageFilter.GaussianBlur(r)), np.float32) / 255 * 1.9, 0, 1) * sombra; al = a + s * (1 - a); c = np.zeros((*a.shape, 3), np.float32)
     for i, v in enumerate(color[::-1]): c[..., i] = v / 255 * a

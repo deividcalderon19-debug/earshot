@@ -117,9 +117,9 @@ def compara_medidas(im, t, M):
     """Panorámica real de la cancha en una franja y, debajo, las dos longitudes a la misma escala desde un origen común."""
     o = visible(t, 42.05, 47, .4, .1)
     if o <= 0: return
-    im *= 1 - .86 * o; b = cv2.GaussianBlur(cv2.resize(im, (270, 480)), (0, 0), 5 * o + .1); im *= 1 - o; im += cv2.resize(b, (W, H)) * o; alto, y0 = 430, 330; u = (t - 42.0) / 3.7; d = sale((t - 42.1) / .6)
+    im *= 1 - .86 * o; b = cv2.GaussianBlur(cv2.resize(im, (270, 480)), (0, 0), 5 * o + .1); im *= 1 - o; im += cv2.resize(b, (W, H)) * o; alto, y0 = 480, 372; u = (t - 42.0) / 3.7; d = sale((t - 42.1) / .6)
     f = M.foto("pelota", .615 - .10 * u, .5, alto / H, W / 2, alto / 2, W, alto); x = int((1 - d) * 160); im[y0:y0 + alto, x:] = im[y0:y0 + alto, x:] * (1 - d * o) + f[:, :W - x] * d * o
-    G.ficha(im, t, 42.15, 60, "Juego de Pelota 1", "Fotografía de 2019 · Tlatollotl, CC BY-SA 4.0"); x0, e = 96, 7.35; y1, y2 = 920, 1120; a = suave((t - 42.35) / 1.15); k = o * suave((t - 42.3) / .3)
+    G.ficha(im, t, 42.15, 60, "Juego de Pelota 1", "Fotografía de 2019 · Tlatollotl, CC BY-SA 4.0"); x0, e = 96, 7.35; y1, y2 = 1010, 1214; a = suave((t - 42.35) / 1.15); k = o * suave((t - 42.3) / .3)
     G.linea(im, (x0, y1 - 46), (x0, y2 + 46), CREMA, 2, k * .7)
     for y, m, tx, sub, c in ((y1, 115, "115 m", "La Iguana, de lado a lado", CREMA), (y2, 111, "111 m", "Juego de Pelota 1, con sus extremos", CREMA)):
         L = m * e * a
@@ -167,7 +167,7 @@ def _pz(c, x, y): return W / 2 + (x - c[0]) * c[2], c[3] + (y - c[1]) * c[2]
 def s6(im, t, M):
     G.ficha(im, t, 58.95, 71.3, *NAY); c = M.cam6(t); o = visible(t, 59.35, 62.75, .35, .25)
     if o > 0: ya, yb, x = _pz(c, 0, 829)[1], _pz(c, 0, 3243)[1], 128; u = suave((t - 59.35) / .9); cota(im, (x, yb), (x, ya), o, max(u, .01)); [G.linea(im, (x, yb + (ya - yb) * i / 29), (x + (14 if i % 5 else 24), yb + (ya - yb) * i / 29), CREMA, 2, o * .8) for i in range(30) if i / 29 <= u]; G.escribe(im, "29 cm", x + 46, ya + 62, "cg", 104, CREMA, o * u, al="i"); G.escribe(im, "alto total", x + 50, ya + 176, "i5", 30, SUAVE, o * u, al="i")
-    G.llamada(im, *_pz(c, 1560, 1760), "Casa", -1, t, 63.25, 65.95, 30, -130, 42); G.llamada(im, *_pz(c, 2130, 2230), "Casa", 1, t, 63.55, 65.95, 10, -190, 42); G.llamada(im, *_pz(c, 1690, 2022), "Empieza a trepar", 1, t, 66.85, 68.75, 60, -170, 42); G.llamada(im, *_pz(c, 1640, 1290), "Ya está en la punta", -1, t, 69.75, 71.15, 10, -250, 42)
+    G.llamada(im, *_pz(c, 1560, 1760), "Casa", -1, t, 63.25, 65.95, 30, -48, 42); G.llamada(im, *_pz(c, 2130, 2230), "Casa", 1, t, 63.55, 65.95, 10, -190, 42); G.llamada(im, *_pz(c, 1690, 2022), "Empieza a trepar", 1, t, 66.85, 68.75, 60, -170, 42); G.llamada(im, *_pz(c, 1640, 1290), "Ya está en la punta", -1, t, 69.75, 71.15, 10, -250, 42)
 
 
 def s7(im, t, M):
